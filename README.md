@@ -1970,6 +1970,72 @@ PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep62_gran_final_ap
 ```
 
 ---
-## 👨‍💻 Autor
-**Ing. Juancito Peña Vizcaíno** — Arquitecto Digital.  
-📺 [Playlist Oficial en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) • 🐙 [GitHub @JUANCITOPENA](https://github.com/JUANCITOPENA)
+
+## 👨‍💻 Autor & Creador del Curso
+
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <table>
+        <tr>
+          <td width="100" align="center" valign="middle">
+            <img src="https://avatars.githubusercontent.com/u/38921558?v=4" alt="Ing. Juancito Peña Vizcaíno" width="88" height="88" style="border-radius: 50%;"/>
+          </td>
+          <td valign="middle">
+            <h3>Ing. Juancito Peña Vizcaíno</h3>
+            <p>
+              <img src="https://img.shields.io/badge/Data%20Analyst-000000?style=flat-square&logoColor=white"/>
+              <img src="https://img.shields.io/badge/Full%20Stack%20Dev-DA291C?style=flat-square&logoColor=white"/>
+              <img src="https://img.shields.io/badge/AI%20%26%20API%20Expert-0D6EFD?style=flat-square&logoColor=white"/>
+              <img src="https://img.shields.io/badge/L%C3%ADder%20I%2BD%2Bi-FFC107?style=flat-square&logoColor=black"/>
+            </p>
+          </td>
+        </tr>
+      </table>
+      <p>
+        <strong>Ingeniero en Sistemas y Computación</strong> con Postgrado en <strong>Ingeniería de Software</strong> y Maestría en <strong>Sistemas Mención Gerencial</strong> (<em>Universidad Dominicana O&amp;M</em>). Con más de <strong>15 años de trayectoria</strong>, transformo problemas de alta complejidad en soluciones escalables. Durante el último año, he centrado mi trabajo en <strong>I+D+i (Investigación, Desarrollo e Innovación)</strong>, explorando arquitecturas de <strong>IA Generativa (RAG / LLMs)</strong>, integración de agentes autónomos con bases de datos y orquestación de APIs empresariales.
+      </p>
+      <p>
+        🔬 <strong>Mi motor es el aprendizaje a través de los retos:</strong> me apasionan los <em>casos de uso reales</em>, las <strong>pruebas técnicas rigurosas</strong>, la investigación profunda y el diseño de soluciones directas a problemas de ingeniería. 🎓 Como <strong>docente universitario</strong> y creador del canal educativo <strong>@JuancitoDevV</strong>, comparto este conocimiento práctico mediante ejercicios y proyectos de código abierto para acercar la tecnología a problemas reales. 🚀
+      </p>
+    </td>
+    <td width="40%" valign="top">
+      <h4>🧱 Ecosistema de Tecnologías</h4>
+      <p>
+        <strong>🖥️ Frontend &amp; Web:</strong><br/>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      </p>
+      <p>
+        <strong>⚙️ Backend &amp; Multiplataforma:</strong><br/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
+        <img src="https://img.shields.io/badge/.NET%20%2F%20MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+      </p>
+      <p>
+        <strong>📊 Datos, BI &amp; Bases de Datos:</strong><br/>
+        <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      </p>
+      <h4>🌐 Canales Oficiales</h4>
+      <p>
+        <a href="https://www.linkedin.com/in/juancitope%C3%B1a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+        <a href="https://www.youtube.com/@JuancitoDevV"><img src="https://img.shields.io/badge/YouTube%20@JuancitoDevV-DC2626?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+        <a href="https://github.com/JUANCITOPENA"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
+        <a href="https://twitter.com/JuancitoPenaV"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+        <a href="mailto:juancito.pena@gmail.com"><img src="https://img.shields.io/badge/Email-0D6EFD?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>© 2026 Ing. Juancito Peña Vizcaíno • @JuancitoDevV • Todos los derechos reservados • Open Source Educativo</strong><br/>
+  <a href="https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk">▶️ Ver Playlist Oficial del Curso Python 3.14 (62 Episodios) en YouTube</a>
+</p>
