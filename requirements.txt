@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+pandas
+openpyxl
+matplotlib
+seaborn
+plotly
+pyodbc
+python-dotenv
+fpdf2

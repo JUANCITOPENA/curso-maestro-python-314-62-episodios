@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.log
+*.xlsx
+*.pdf
+*.png
+!assets/banner_curso_python_314.png

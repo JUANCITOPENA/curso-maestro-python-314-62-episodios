@@ -1,0 +1,14 @@
+-- 1) DDL (Data Definition Language): Define estructura
+--    CREATE, ALTER, DROP, TRUNCATE
+-- 2) DML (Data Manipulation Language): Manipula filas
+--    SELECT, INSERT, UPDATE, DELETE
+-- 3) DCL (Data Control Language): Seguridad y permisos
+--    GRANT, REVOKE
+-- 4) TCL (Transaction Control Language): Bloque ACID
+--    BEGIN TRANSACTION, COMMIT, ROLLBACK
+
+-- Ejemplo de Normalizacion 3FN:
+-- MAL:  Ventas(Id, ClienteNombre, ClienteCiudad, ProdNombre, Precio)
+-- BIEN: Clientes(ClienteId, Nombre, Ciudad)
+--       Productos(ProductoId, Nombre, PrecioRD)
+--       Ventas(VentaId, ClienteId, ProductoId, Cantidad)
