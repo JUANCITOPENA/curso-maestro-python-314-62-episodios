@@ -144,6 +144,8 @@ PS C:\CursoPython> python ejercicios/01_fundamentos/ep01_hola_python.py
 [OK] Episodio 01 (Python 3.14 y VS Code desde Cero) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep01_preview.png" alt="Preview VS Code Ep. 01 — Python 3.14 y VS Code desde Cero" width="520"/></p>
+
 #### Episodio 02 — Variables y Tipos de Datos
 - **Qué aprenderás:** Domina int, float, str y bool en memoria con formato monetario.
 - **Archivo:** [`ejercicios/01_fundamentos/ep02_variables_tipos.py`](ejercicios/01_fundamentos/ep02_variables_tipos.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -171,6 +173,8 @@ print(f'Valor en stock: RD$ {total_inv:,.2f}')
 PS C:\CursoPython> python ejercicios/01_fundamentos/ep02_variables_tipos.py
 [OK] Episodio 02 (Variables y Tipos de Datos) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep02_preview.png" alt="Preview VS Code Ep. 02 — Variables y Tipos de Datos" width="520"/></p>
 
 #### Episodio 03 — Input, Conversión y Print (f-strings)
 - **Qué aprenderás:** Captura datos del usuario, convierte tipos con int()/float() y formatea salidas.
@@ -200,6 +204,8 @@ PS C:\CursoPython> python ejercicios/01_fundamentos/ep03_input_conversion.py
 [OK] Episodio 03 (Input, Conversión y Print (f-strings)) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep03_preview.png" alt="Preview VS Code Ep. 03 — Input, Conversión y Print (f-strings)" width="520"/></p>
+
 #### Episodio 04 — Operadores Aritméticos (Calculadora)
 - **Qué aprenderás:** Construye una calculadora real usando suma, potencia, división entera y módulo.
 - **Archivo:** [`ejercicios/01_fundamentos/ep04_aritmetica_calculadora.py`](ejercicios/01_fundamentos/ep04_aritmetica_calculadora.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -226,6 +232,8 @@ print(f'Raiz cuadrada de 81: {raiz:.1f}')
 PS C:\CursoPython> python ejercicios/01_fundamentos/ep04_aritmetica_calculadora.py
 [OK] Episodio 04 (Operadores Aritméticos (Calculadora)) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep04_preview.png" alt="Preview VS Code Ep. 04 — Operadores Aritméticos (Calculadora)" width="520"/></p>
 
 ### 📂 Módulo 2 — Lógica y Control de Flujo (Ep. 05 – 08)
 
@@ -259,6 +267,8 @@ PS C:\CursoPython> python ejercicios/02_logica_control/ep05_comparacion.py
 [OK] Episodio 05 (Operadores de Comparación) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep05_preview.png" alt="Preview VS Code Ep. 05 — Operadores de Comparación" width="520"/></p>
+
 #### Episodio 06 — Operadores Lógicos (and, or, not)
 - **Qué aprenderás:** Combina múltiples condiciones profesionales como un ingeniero senior.
 - **Archivo:** [`ejercicios/02_logica_control/ep06_logica_compuertas.py`](ejercicios/02_logica_control/ep06_logica_compuertas.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -285,6 +295,8 @@ print(f'Estado inverso bloqueo: {not bloqueada}')
 PS C:\CursoPython> python ejercicios/02_logica_control/ep06_logica_compuertas.py
 [OK] Episodio 06 (Operadores Lógicos (and, or, not)) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep06_preview.png" alt="Preview VS Code Ep. 06 — Operadores Lógicos (and, or, not)" width="520"/></p>
 
 #### Episodio 07 — Control de Flujo if / elif / else
 - **Qué aprenderás:** Crea rutas de decisión limpias para validaciones comerciales.
@@ -317,6 +329,8 @@ PS C:\CursoPython> python ejercicios/02_logica_control/ep07_if_elif_else.py
 [OK] Episodio 07 (Control de Flujo if / elif / else) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep07_preview.png" alt="Preview VS Code Ep. 07 — Control de Flujo if / elif / else" width="520"/></p>
+
 #### Episodio 08 — if Anidados y match-case (Python 3.14)
 - **Qué aprenderás:** Reemplaza cadenas largas de if usando pattern matching moderno.
 - **Archivo:** [`ejercicios/02_logica_control/ep08_anidados_match.py`](ejercicios/02_logica_control/ep08_anidados_match.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -348,6 +362,8 @@ PS C:\CursoPython> python ejercicios/02_logica_control/ep08_anidados_match.py
 [OK] Episodio 08 (if Anidados y match-case (Python 3.14)) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep08_preview.png" alt="Preview VS Code Ep. 08 — if Anidados y match-case (Python 3.14)" width="520"/></p>
+
 ### 📂 Módulo 3 — Bucles y Estructuras de Datos (Ep. 09 – 14)
 
 #### Episodio 09 — Bucles for y range()
@@ -376,6 +392,8 @@ PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep09_bucle_for.py
 [OK] Episodio 09 (Bucles for y range()) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep09_preview.png" alt="Preview VS Code Ep. 09 — Bucles for y range()" width="520"/></p>
+
 #### Episodio 10 — for Anidado: Primos y Tablas
 - **Qué aprenderás:** Domina bucles anidados resolviendo tablas de multiplicar y números primos.
 - **Archivo:** [`ejercicios/03_bucles_estructuras/ep10_for_anidado_primos.py`](ejercicios/03_bucles_estructuras/ep10_for_anidado_primos.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -403,6 +421,8 @@ for tabla in range(1, 4):
 PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep10_for_anidado_primos.py
 [OK] Episodio 10 (for Anidado: Primos y Tablas) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep10_preview.png" alt="Preview VS Code Ep. 10 — for Anidado: Primos y Tablas" width="520"/></p>
 
 #### Episodio 11 — while, break y continue
 - **Qué aprenderás:** Controla ciclos interactivos, menús y salidas seguras.
@@ -434,6 +454,8 @@ PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep11_while_dowhile.py
 [OK] Episodio 11 (while, break y continue) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep11_preview.png" alt="Preview VS Code Ep. 11 — while, break y continue" width="520"/></p>
+
 #### Episodio 12 — Listas y Tuplas
 - **Qué aprenderás:** Diferencia colecciones mutables e inmutables con operaciones reales.
 - **Archivo:** [`ejercicios/03_bucles_estructuras/ep12_listas_tuplas.py`](ejercicios/03_bucles_estructuras/ep12_listas_tuplas.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -458,6 +480,8 @@ print(f'Tipo seguro: {type(santo_domingo).__name__}')
 PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep12_listas_tuplas.py
 [OK] Episodio 12 (Listas y Tuplas) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep12_preview.png" alt="Preview VS Code Ep. 12 — Listas y Tuplas" width="520"/></p>
 
 #### Episodio 13 — Conjuntos (set) y Diccionarios (dict)
 - **Qué aprenderás:** Elimina duplicados con set y realiza búsquedas en O(1) con dict.
@@ -484,6 +508,8 @@ PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep13_sets_diccionario
 [OK] Episodio 13 (Conjuntos (set) y Diccionarios (dict)) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep13_preview.png" alt="Preview VS Code Ep. 13 — Conjuntos (set) y Diccionarios (dict)" width="520"/></p>
+
 #### Episodio 14 — Matrices 2D y List Comprehensions
 - **Qué aprenderás:** Escribe código Pythonic elegante en una sola línea.
 - **Archivo:** [`ejercicios/03_bucles_estructuras/ep14_matrices_comprehensions.py`](ejercicios/03_bucles_estructuras/ep14_matrices_comprehensions.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -509,6 +535,8 @@ print(f'Con 10% desc (>=1000): {con_desc}')
 PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep14_matrices_comprehensions.py
 [OK] Episodio 14 (Matrices 2D y List Comprehensions) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep14_preview.png" alt="Preview VS Code Ep. 14 — Matrices 2D y List Comprehensions" width="520"/></p>
 
 ### 📂 Módulo 4 — Funciones y Manejo de Errores (Ep. 15 – 16)
 
@@ -540,6 +568,8 @@ PS C:\CursoPython> python ejercicios/04_funciones_errores/ep15_funciones_p1.py
 [OK] Episodio 15 (Funciones def, return y Scope) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep15_preview.png" alt="Preview VS Code Ep. 15 — Funciones def, return y Scope" width="520"/></p>
+
 #### Episodio 16 — *args, **kwargs, lambda y try/except
 - **Qué aprenderás:** Funciones avanzadas y blindaje profesional contra errores en ejecución.
 - **Archivo:** [`ejercicios/04_funciones_errores/ep16_lambda_try_except.py`](ejercicios/04_funciones_errores/ep16_lambda_try_except.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -567,6 +597,8 @@ print(dividir_seguro(100, 4), '|', dividir_seguro(100, 0))
 PS C:\CursoPython> python ejercicios/04_funciones_errores/ep16_lambda_try_except.py
 [OK] Episodio 16 (*args, **kwargs, lambda y try/except) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep16_preview.png" alt="Preview VS Code Ep. 16 — *args, **kwargs, lambda y try/except" width="520"/></p>
 
 ### 📂 Módulo 5 — Algoritmos y Simulaciones 3D (Ep. 17 – 23)
 
@@ -597,6 +629,8 @@ PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep17_complejidad_big_o.py
 [OK] Episodio 17 (Complejidad Algorítmica (Big O)) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep17_preview.png" alt="Preview VS Code Ep. 17 — Complejidad Algorítmica (Big O)" width="520"/></p>
+
 #### Episodio 18 — Búsqueda Lineal vs Binaria
 - **Qué aprenderás:** Encuentra un dato entre millones en milisegundos con Búsqueda Binaria.
 - **Archivo:** [`ejercicios/05_algoritmos_3d/ep18_busqueda_lineal_binaria.py`](ejercicios/05_algoritmos_3d/ep18_busqueda_lineal_binaria.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -626,6 +660,8 @@ PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep18_busqueda_lineal_binar
 [OK] Episodio 18 (Búsqueda Lineal vs Binaria) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep18_preview.png" alt="Preview VS Code Ep. 18 — Búsqueda Lineal vs Binaria" width="520"/></p>
+
 #### Episodio 19 — Simulación 3D: Búsqueda Binaria
 - **Qué aprenderás:** Visualización paso a paso de la división logarítmica del espacio.
 - **Archivo:** [`ejercicios/05_algoritmos_3d/ep19_busqueda_binaria_3d.py`](ejercicios/05_algoritmos_3d/ep19_busqueda_binaria_3d.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -654,6 +690,8 @@ print(f'Hallado 68 en {binary_search_trace(nums, 68)} pasos!')
 PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep19_busqueda_binaria_3d.py
 [OK] Episodio 19 (Simulación 3D: Búsqueda Binaria) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep19_preview.png" alt="Preview VS Code Ep. 19 — Simulación 3D: Búsqueda Binaria" width="520"/></p>
 
 #### Episodio 20 — Simulación 3D: Bubble Sort Optimizado
 - **Qué aprenderás:** Ordenamiento burbuja clásico con optimización swapped=False.
@@ -685,6 +723,8 @@ PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep20_bubble_sort_3d.py
 [OK] Episodio 20 (Simulación 3D: Bubble Sort Optimizado) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep20_preview.png" alt="Preview VS Code Ep. 20 — Simulación 3D: Bubble Sort Optimizado" width="520"/></p>
+
 #### Episodio 21 — Simulación 3D: Selection Sort
 - **Qué aprenderás:** Selección del mínimo paso a paso en memoria.
 - **Archivo:** [`ejercicios/05_algoritmos_3d/ep21_selection_sort_3d.py`](ejercicios/05_algoritmos_3d/ep21_selection_sort_3d.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -712,6 +752,8 @@ PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep21_selection_sort_3d.py
 [OK] Episodio 21 (Simulación 3D: Selection Sort) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep21_preview.png" alt="Preview VS Code Ep. 21 — Simulación 3D: Selection Sort" width="520"/></p>
+
 #### Episodio 22 — Simulación 3D: Quick Sort O(n log n)
 - **Qué aprenderás:** Divide y vencerás con pivote recursivo de alto rendimiento.
 - **Archivo:** [`ejercicios/05_algoritmos_3d/ep22_quicksort_3d.py`](ejercicios/05_algoritmos_3d/ep22_quicksort_3d.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -737,6 +779,8 @@ print(f'Quick Sort: {quick_sort(datos)}')
 PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep22_quicksort_3d.py
 [OK] Episodio 22 (Simulación 3D: Quick Sort O(n log n)) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep22_preview.png" alt="Preview VS Code Ep. 22 — Simulación 3D: Quick Sort O(n log n)" width="520"/></p>
 
 #### Episodio 23 — Ordenación Profesional sorted() (Timsort)
 - **Qué aprenderás:** Usa el algoritmo híbrido nativo de Python para producción.
@@ -767,6 +811,8 @@ print(f'Mas caro primero: {top[0]["prod"]} -> {top[0]["precio"]}')
 PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep23_ordenacion_sorted_timsort.py
 [OK] Episodio 23 (Ordenación Profesional sorted() (Timsort)) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep23_preview.png" alt="Preview VS Code Ep. 23 — Ordenación Profesional sorted() (Timsort)" width="520"/></p>
 
 ### 📂 Módulo 6 — Programación Orientada a Objetos Profesional (Ep. 24 – 29)
 
@@ -801,6 +847,8 @@ PS C:\CursoPython> python ejercicios/06_poo_profesional/ep24_poo_clases_encapsul
 [OK] Episodio 24 (POO 1/6: Clases, Objetos, __init__ y self) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep24_preview.png" alt="Preview VS Code Ep. 24 — POO 1/6: Clases, Objetos, __init__ y self" width="520"/></p>
+
 #### Episodio 25 — POO 2/6: Encapsulamiento y @property
 - **Qué aprenderás:** Protege atributos privados con getters y setters validados.
 - **Archivo:** [`ejercicios/06_poo_profesional/ep25_poo_encapsulamiento.py`](ejercicios/06_poo_profesional/ep25_poo_encapsulamiento.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -830,6 +878,8 @@ PS C:\CursoPython> python ejercicios/06_poo_profesional/ep25_poo_encapsulamiento
 [OK] Episodio 25 (POO 2/6: Encapsulamiento y @property) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep25_preview.png" alt="Preview VS Code Ep. 25 — POO 2/6: Encapsulamiento y @property" width="520"/></p>
+
 #### Episodio 26 — POO 3/6: Abstracción (ABC)
 - **Qué aprenderás:** Define contratos obligatorios con ABC y @abstractmethod.
 - **Archivo:** [`ejercicios/06_poo_profesional/ep26_poo_abstraccion.py`](ejercicios/06_poo_profesional/ep26_poo_abstraccion.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -856,6 +906,8 @@ for p in [Stripe(), PayPal()]:
 PS C:\CursoPython> python ejercicios/06_poo_profesional/ep26_poo_abstraccion.py
 [OK] Episodio 26 (POO 3/6: Abstracción (ABC)) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep26_preview.png" alt="Preview VS Code Ep. 26 — POO 3/6: Abstracción (ABC)" width="520"/></p>
 
 #### Episodio 27 — POO 4/6: Herencia y super()
 - **Qué aprenderás:** Extiende clases base reutilizando comportamiento limpio.
@@ -887,6 +939,8 @@ PS C:\CursoPython> python ejercicios/06_poo_profesional/ep27_poo_herencia.py
 [OK] Episodio 27 (POO 4/6: Herencia y super()) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep27_preview.png" alt="Preview VS Code Ep. 27 — POO 4/6: Herencia y super()" width="520"/></p>
+
 #### Episodio 28 — POO 5/6: Polimorfismo y Métodos Dunder
 - **Qué aprenderás:** Implementa __str__, __len__ y polimorfismo real.
 - **Archivo:** [`ejercicios/06_poo_profesional/ep28_poo_polimorfismo_dunder.py`](ejercicios/06_poo_profesional/ep28_poo_polimorfismo_dunder.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -915,6 +969,8 @@ PS C:\CursoPython> python ejercicios/06_poo_profesional/ep28_poo_polimorfismo_du
 [OK] Episodio 28 (POO 5/6: Polimorfismo y Métodos Dunder) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep28_preview.png" alt="Preview VS Code Ep. 28 — POO 5/6: Polimorfismo y Métodos Dunder" width="520"/></p>
+
 #### Episodio 29 — POO 6/6: Principios SOLID y Composición
 - **Qué aprenderás:** Aplica Responsabilidad Única (SRP) y composición de objetos.
 - **Archivo:** [`ejercicios/06_poo_profesional/ep29_poo_solid_composicion.py`](ejercicios/06_poo_profesional/ep29_poo_solid_composicion.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -942,6 +998,8 @@ print(f'Cliente del pedido: {p.cli.nombre}')
 PS C:\CursoPython> python ejercicios/06_poo_profesional/ep29_poo_solid_composicion.py
 [OK] Episodio 29 (POO 6/6: Principios SOLID y Composición) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep29_preview.png" alt="Preview VS Code Ep. 29 — POO 6/6: Principios SOLID y Composición" width="520"/></p>
 
 ### 📂 Módulo 7 — Archivos TXT/Logs, CSV, JSON y Excel PRO (Ep. 30 – 32)
 
@@ -1599,6 +1657,8 @@ PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep50_sql_instal
 [OK] Episodio 50 (SQL Server: Instalación Express, SSMS y DCL) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep50_preview.png" alt="Preview VS Code Ep. 50 — SQL Server: Instalación Express, SSMS y DCL" width="520"/></p>
+
 #### Episodio 51 — DDL, DML, DCL, TCL, ACID y Normalización 3FN
 - **Qué aprenderás:** Domina los 4 sublenguajes, garantías ACID y diseño 3FN.
 - **Archivo:** [`ejercicios/11_sql_server_desde_cero/ep51_fundamentos_ddl_dml_acid.sql`](ejercicios/11_sql_server_desde_cero/ep51_fundamentos_ddl_dml_acid.sql)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1625,6 +1685,8 @@ PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep50_sql_instal
 PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep51_fundamentos_ddl_dml_acid.sql
 [OK] Episodio 51 (DDL, DML, DCL, TCL, ACID y Normalización 3FN) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep51_preview.png" alt="Preview VS Code Ep. 51 — DDL, DML, DCL, TCL, ACID y Normalización 3FN" width="520"/></p>
 
 #### Episodio 52 — Crear BD + 3 Tablas (PK IDENTITY, FK, CHECK)
 - **Qué aprenderás:** Crea ComercialJPV con Clientes, Productos y Ventas relacionadas.
@@ -1683,6 +1745,8 @@ PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep53_insert_upd
 [OK] Episodio 53 (SQL INSERT, UPDATE y Transacciones TCL) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep53_preview.png" alt="Preview VS Code Ep. 53 — SQL INSERT, UPDATE y Transacciones TCL" width="520"/></p>
+
 #### Episodio 54 — SQL SELECT Avanzado, JOINs y CTEs
 - **Qué aprenderás:** INNER/LEFT JOIN en 3 tablas, GROUP BY y WITH VentasCTE.
 - **Archivo:** [`ejercicios/11_sql_server_desde_cero/ep54_select_joins_cte.sql`](ejercicios/11_sql_server_desde_cero/ep54_select_joins_cte.sql)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1710,6 +1774,8 @@ PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep54_select_joi
 [OK] Episodio 54 (SQL SELECT Avanzado, JOINs y CTEs) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep54_preview.png" alt="Preview VS Code Ep. 54 — SQL SELECT Avanzado, JOINs y CTEs" width="520"/></p>
+
 #### Episodio 55 — DELETE vs TRUNCATE vs DROP
 - **Qué aprenderás:** Diferencias críticas, reinicio IDENTITY y prácticas seguras.
 - **Archivo:** [`ejercicios/11_sql_server_desde_cero/ep55_delete_truncate_drop.sql`](ejercicios/11_sql_server_desde_cero/ep55_delete_truncate_drop.sql)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1734,6 +1800,8 @@ DROP TABLE #Prueba; -- La tabla deja de existir
 PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep55_delete_truncate_drop.sql
 [OK] Episodio 55 (DELETE vs TRUNCATE vs DROP) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep55_preview.png" alt="Preview VS Code Ep. 55 — DELETE vs TRUNCATE vs DROP" width="520"/></p>
 
 #### Episodio 56 — Orden Lógico SQL y Vista vw_ReporteVentas
 - **Qué aprenderás:** Los 9 pasos del orden lógico y vista comercial para Python.
@@ -1867,6 +1935,8 @@ PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep59_crud_consola_
 [OK] Episodio 59 (CRUD Consola P2: Editar, Eliminar y Blindaje) ejecutado correctamente.
 ```
 
+<p align="center"><img src="assets/previews/ep59_preview.png" alt="Preview VS Code Ep. 59 — CRUD Consola P2: Editar, Eliminar y Blindaje" width="520"/></p>
+
 #### Episodio 60 — Reportes desde Vista SQL: Consola + Excel
 - **Qué aprenderás:** pd.read_sql() sobre vw_ReporteVentas exportando reporte_ventas_sql.xlsx.
 - **Archivo:** [`ejercicios/12_python_sql_crud_final/ep60_reporte_sql_excel.py`](ejercicios/12_python_sql_crud_final/ep60_reporte_sql_excel.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1968,6 +2038,8 @@ root.mainloop()
 PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep62_gran_final_app_crud.py
 [OK] Episodio 62 (GRAN FINAL (62/62): App CRUD Gráfica Tkinter) ejecutado correctamente.
 ```
+
+<p align="center"><img src="assets/previews/ep62_preview.png" alt="Preview VS Code Ep. 62 — GRAN FINAL (62/62): App CRUD Gráfica Tkinter" width="520"/></p>
 
 ---
 
