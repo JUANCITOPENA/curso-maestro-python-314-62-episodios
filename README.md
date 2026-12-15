@@ -36,6 +36,7 @@ Todos los archivos `.txt`, `.csv`, `.json` y `.xlsx` usados en los episodios est
 | `inventario.xlsx` | **Excel** | Ep. 46 | [⬇️ Descargar `recursos/inventario.xlsx`](recursos/inventario.xlsx) |
 | `trafico.json` | **JSON** | Ep. 47 | [⬇️ Descargar `recursos/trafico.json`](recursos/trafico.json) |
 | `ventas_comercial.xlsx` | **Excel** | Ep. 49 | [⬇️ Descargar `recursos/ventas_comercial.xlsx`](recursos/ventas_comercial.xlsx) |
+| `ComercialJPV_BD_Completa_SQLServer.sql` | **SQL Server** | Ep. 50–62 | [⬇️ Descargar `recursos/ComercialJPV_BD_Completa_SQLServer.sql`](recursos/ComercialJPV_BD_Completa_SQLServer.sql) |
 
 ## ⚙️ Instalación Rápida
 
