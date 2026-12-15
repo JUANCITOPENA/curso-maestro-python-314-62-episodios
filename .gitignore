@@ -2,7 +2,6 @@
 __pycache__/
 *.pyc
 *.log
-*.xlsx
-*.pdf
-*.png
+!recursos/**
 !assets/banner_curso_python_314.png
+!assets/previews/*.png

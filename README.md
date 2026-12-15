@@ -6,112 +6,115 @@
   <img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Episodios-62%20Videos-FFD43B?style=for-the-badge&logo=youtube&logoColor=black"/>
   <img src="https://img.shields.io/badge/SQL%20Server-2022-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DataViz-Top%2010%20Gr%C3%A1ficos-8B5CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Licencia-MIT-22C55E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Recursos-15%20Archivos%20Reales-22C55E?style=for-the-badge"/>
 </p>
 
 # 🐍 Curso Maestro de Python 3.14 — De Cero a Full-Stack Datos & SQL Server (62 Episodios)
 
-> **Playlist Oficial en YouTube:** [▶️ Ver los 62 Episodios Completos en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
-
+> **Playlist Oficial en YouTube:** [▶️ Ver los 62 Episodios Completos en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)  
 > **Autor e Instructor:** **Ing. Juancito Peña Vizcaíno** (Arquitecto Digital)  
-> **En honor a:** **Guido van Rossum**, creador de Python (1991), cuya filosofía de código limpio y legible inspira cada episodio.
+> **En honor a:** **Guido van Rossum**, creador de Python (1991).
 
-## 🎯 Introducción y Qué Aprenderás
+## 📁 Recursos Descargables para los Ejercicios y Retos (`recursos/`)
 
-Este repositorio contiene **todos los scripts (`.py` y `.sql`), ejemplos reales, proyectos y retos de portafolio** de los **62 episodios** del Curso Maestro de Python 3.14. Está diseñado con pedagogía paso a paso tanto para aprender desde cero como para construir un portafolio profesional y superar pruebas técnicas:
+Todos los archivos `.txt`, `.csv`, `.json` y `.xlsx` usados en los episodios están listos para descargar y practicar:
 
-- **Módulos 1–4 (Ep. 01–16):** Fundamentos, variables, lógica, `match-case`, bucles, estructuras de datos, funciones, `lambda` y `try/except`.
-- **Módulo 5 (Ep. 17–23):** Complejidad Algorítmica (`Big O`), Búsqueda Binaria, Bubble Sort, Selection Sort, Quick Sort y Timsort (`sorted()`).
-- **Módulo 6 (Ep. 24–29):** POO Profesional completa (Clases, Encapsulamiento `@property`, Abstracción `ABC`, Herencia, Polimorfismo/Dunder y SOLID).
-- **Módulos 7–9 (Ep. 30–37):** Archivos `.txt`/Logs, `CSV`/`JSON`, Excel con Pandas/OpenPyXL, APIs REST (Criptos y Tasas DOP) y Web Scraping Ético.
-- **Módulo 10 (Ep. 38–49):** **Top 10 Gráficos en Python** uno por uno (datos en línea + `.csv`, `.xlsx`, `.txt`, `.json` y URLs web) + Dashboard Ejecutivo BI.
-- **Módulos 11–12 (Ep. 50–62):** **SQL Server desde cero** (Express, SSMS, DCL, DDL/DML/TCL, ACID, 3FN, 3 Tablas, JOINs, CTEs, `DELETE`/`TRUNCATE`/`DROP`, Orden Lógico, Vistas) + **Python `pyodbc` Zero Trust + CRUD Consola + Reportes Excel/PDF + App Gráfica `Tkinter`**.
+| Archivo | Formato | Episodios | Descarga Directa |
+|---|:---:|:---:|:---:|
+| `sistema.log` | **TXT/LOG** | Ep. 30 | [⬇️ Descargar `recursos/sistema.log`](recursos/sistema.log) |
+| `clientes.json` | **JSON** | Ep. 31 | [⬇️ Descargar `recursos/clientes.json`](recursos/clientes.json) |
+| `clientes.csv` | **CSV** | Ep. 31 | [⬇️ Descargar `recursos/clientes.csv`](recursos/clientes.csv) |
+| `reporte_ventas.xlsx` | **Excel** | Ep. 32 | [⬇️ Descargar `recursos/reporte_ventas.xlsx`](recursos/reporte_ventas.xlsx) |
+| `catalogo.json` | **JSON** | Ep. 37 | [⬇️ Descargar `recursos/catalogo.json`](recursos/catalogo.json) |
+| `catalogo.xlsx` | **Excel** | Ep. 37 | [⬇️ Descargar `recursos/catalogo.xlsx`](recursos/catalogo.xlsx) |
+| `ventas_equipo.csv` | **CSV** | Ep. 39 | [⬇️ Descargar `recursos/ventas_equipo.csv`](recursos/ventas_equipo.csv) |
+| `ventas_anuales.xlsx` | **Excel** | Ep. 40 | [⬇️ Descargar `recursos/ventas_anuales.xlsx`](recursos/ventas_anuales.xlsx) |
+| `historico_usd.txt` | **TXT** | Ep. 41 | [⬇️ Descargar `recursos/historico_usd.txt`](recursos/historico_usd.txt) |
+| `finanzas.json` | **JSON** | Ep. 42 | [⬇️ Descargar `recursos/finanzas.json`](recursos/finanzas.json) |
+| `gastos.xlsx` | **Excel** | Ep. 43 | [⬇️ Descargar `recursos/gastos.xlsx`](recursos/gastos.xlsx) |
+| `tickets.csv` | **CSV** | Ep. 45 | [⬇️ Descargar `recursos/tickets.csv`](recursos/tickets.csv) |
+| `inventario.xlsx` | **Excel** | Ep. 46 | [⬇️ Descargar `recursos/inventario.xlsx`](recursos/inventario.xlsx) |
+| `trafico.json` | **JSON** | Ep. 47 | [⬇️ Descargar `recursos/trafico.json`](recursos/trafico.json) |
+| `ventas_comercial.xlsx` | **Excel** | Ep. 49 | [⬇️ Descargar `recursos/ventas_comercial.xlsx`](recursos/ventas_comercial.xlsx) |
 
-## ⚙️ Instalación Rápida del Entorno
+## ⚙️ Instalación Rápida
 
 ```bash
-# 1. Clonar el repositorio
 git clone https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios.git
 cd curso-maestro-python-314-62-episodios
-
-# 2. Instalar todas las librerías del curso
 pip install -r requirements.txt
-
-# 3. Configurar credenciales seguras para SQL Server (Módulos 11 y 12)
-cp .env.example .env
 ```
 
-## 📺 Tabla Maestra de los 62 Episodios (YouTube + Código)
+## 📺 Tabla Maestra de los 62 Episodios (YouTube + Código + Recursos)
 
-| Ep. | Módulo | Tema del Episodio | Código Fuente | Video en YouTube |
-|:---:|---|---|---|:---:|
-| **01** | `01_fundamentos` | Python 3.14 y VS Code desde Cero | [`ep01_hola_python.py`](ejercicios/01_fundamentos/ep01_hola_python.py) | [▶️ Ver Ep. 01](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **02** | `01_fundamentos` | Variables y Tipos de Datos | [`ep02_variables_tipos.py`](ejercicios/01_fundamentos/ep02_variables_tipos.py) | [▶️ Ver Ep. 02](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **03** | `01_fundamentos` | Input, Conversión y Print (f-strings) | [`ep03_input_conversion.py`](ejercicios/01_fundamentos/ep03_input_conversion.py) | [▶️ Ver Ep. 03](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **04** | `01_fundamentos` | Operadores Aritméticos (Calculadora) | [`ep04_aritmetica_calculadora.py`](ejercicios/01_fundamentos/ep04_aritmetica_calculadora.py) | [▶️ Ver Ep. 04](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **05** | `02_logica_control` | Operadores de Comparación | [`ep05_comparacion.py`](ejercicios/02_logica_control/ep05_comparacion.py) | [▶️ Ver Ep. 05](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **06** | `02_logica_control` | Operadores Lógicos (and, or, not) | [`ep06_logica_compuertas.py`](ejercicios/02_logica_control/ep06_logica_compuertas.py) | [▶️ Ver Ep. 06](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **07** | `02_logica_control` | Control de Flujo if / elif / else | [`ep07_if_elif_else.py`](ejercicios/02_logica_control/ep07_if_elif_else.py) | [▶️ Ver Ep. 07](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **08** | `02_logica_control` | if Anidados y match-case (Python 3.14) | [`ep08_anidados_match.py`](ejercicios/02_logica_control/ep08_anidados_match.py) | [▶️ Ver Ep. 08](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **09** | `03_bucles_estructuras` | Bucles for y range() | [`ep09_bucle_for.py`](ejercicios/03_bucles_estructuras/ep09_bucle_for.py) | [▶️ Ver Ep. 09](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **10** | `03_bucles_estructuras` | for Anidado: Primos y Tablas | [`ep10_for_anidado_primos.py`](ejercicios/03_bucles_estructuras/ep10_for_anidado_primos.py) | [▶️ Ver Ep. 10](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **11** | `03_bucles_estructuras` | while, break y continue | [`ep11_while_dowhile.py`](ejercicios/03_bucles_estructuras/ep11_while_dowhile.py) | [▶️ Ver Ep. 11](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **12** | `03_bucles_estructuras` | Listas y Tuplas | [`ep12_listas_tuplas.py`](ejercicios/03_bucles_estructuras/ep12_listas_tuplas.py) | [▶️ Ver Ep. 12](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **13** | `03_bucles_estructuras` | Conjuntos (set) y Diccionarios (dict) | [`ep13_sets_diccionarios.py`](ejercicios/03_bucles_estructuras/ep13_sets_diccionarios.py) | [▶️ Ver Ep. 13](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **14** | `03_bucles_estructuras` | Matrices 2D y List Comprehensions | [`ep14_matrices_comprehensions.py`](ejercicios/03_bucles_estructuras/ep14_matrices_comprehensions.py) | [▶️ Ver Ep. 14](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **15** | `04_funciones_errores` | Funciones def, return y Scope | [`ep15_funciones_p1.py`](ejercicios/04_funciones_errores/ep15_funciones_p1.py) | [▶️ Ver Ep. 15](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **16** | `04_funciones_errores` | *args, **kwargs, lambda y try/except | [`ep16_lambda_try_except.py`](ejercicios/04_funciones_errores/ep16_lambda_try_except.py) | [▶️ Ver Ep. 16](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **17** | `05_algoritmos_3d` | Complejidad Algorítmica (Big O) | [`ep17_complejidad_big_o.py`](ejercicios/05_algoritmos_3d/ep17_complejidad_big_o.py) | [▶️ Ver Ep. 17](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **18** | `05_algoritmos_3d` | Búsqueda Lineal vs Binaria | [`ep18_busqueda_lineal_binaria.py`](ejercicios/05_algoritmos_3d/ep18_busqueda_lineal_binaria.py) | [▶️ Ver Ep. 18](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **19** | `05_algoritmos_3d` | Simulación 3D: Búsqueda Binaria | [`ep19_busqueda_binaria_3d.py`](ejercicios/05_algoritmos_3d/ep19_busqueda_binaria_3d.py) | [▶️ Ver Ep. 19](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **20** | `05_algoritmos_3d` | Simulación 3D: Bubble Sort Optimizado | [`ep20_bubble_sort_3d.py`](ejercicios/05_algoritmos_3d/ep20_bubble_sort_3d.py) | [▶️ Ver Ep. 20](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **21** | `05_algoritmos_3d` | Simulación 3D: Selection Sort | [`ep21_selection_sort_3d.py`](ejercicios/05_algoritmos_3d/ep21_selection_sort_3d.py) | [▶️ Ver Ep. 21](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **22** | `05_algoritmos_3d` | Simulación 3D: Quick Sort O(n log n) | [`ep22_quicksort_3d.py`](ejercicios/05_algoritmos_3d/ep22_quicksort_3d.py) | [▶️ Ver Ep. 22](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **23** | `05_algoritmos_3d` | Ordenación Profesional sorted() (Timsort) | [`ep23_ordenacion_sorted_timsort.py`](ejercicios/05_algoritmos_3d/ep23_ordenacion_sorted_timsort.py) | [▶️ Ver Ep. 23](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **24** | `06_poo_profesional` | POO 1/6: Clases, Objetos, __init__ y self | [`ep24_poo_clases_encapsulamiento.py`](ejercicios/06_poo_profesional/ep24_poo_clases_encapsulamiento.py) | [▶️ Ver Ep. 24](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **25** | `06_poo_profesional` | POO 2/6: Encapsulamiento y @property | [`ep25_poo_encapsulamiento.py`](ejercicios/06_poo_profesional/ep25_poo_encapsulamiento.py) | [▶️ Ver Ep. 25](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **26** | `06_poo_profesional` | POO 3/6: Abstracción (ABC) | [`ep26_poo_abstraccion.py`](ejercicios/06_poo_profesional/ep26_poo_abstraccion.py) | [▶️ Ver Ep. 26](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **27** | `06_poo_profesional` | POO 4/6: Herencia y super() | [`ep27_poo_herencia.py`](ejercicios/06_poo_profesional/ep27_poo_herencia.py) | [▶️ Ver Ep. 27](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **28** | `06_poo_profesional` | POO 5/6: Polimorfismo y Métodos Dunder | [`ep28_poo_polimorfismo_dunder.py`](ejercicios/06_poo_profesional/ep28_poo_polimorfismo_dunder.py) | [▶️ Ver Ep. 28](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **29** | `06_poo_profesional` | POO 6/6: Principios SOLID y Composición | [`ep29_poo_solid_composicion.py`](ejercicios/06_poo_profesional/ep29_poo_solid_composicion.py) | [▶️ Ver Ep. 29](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **30** | `07_archivos_excel` | Archivos .txt y Logs (with open) | [`ep30_archivos_txt_logs.py`](ejercicios/07_archivos_excel/ep30_archivos_txt_logs.py) | [▶️ Ver Ep. 30](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **31** | `07_archivos_excel` | Archivos CSV y JSON Nativos | [`ep31_csv_y_json.py`](ejercicios/07_archivos_excel/ep31_csv_y_json.py) | [▶️ Ver Ep. 31](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **32** | `07_archivos_excel` | Excel (.xlsx) con Pandas y OpenPyXL | [`ep32_excel_pandas.py`](ejercicios/07_archivos_excel/ep32_excel_pandas.py) | [▶️ Ver Ep. 32](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **33** | `08_apis_rest` | Fundamentos de APIs REST (GET y POST) | [`ep33_fundamentos_apis_rest.py`](ejercicios/08_apis_rest/ep33_fundamentos_apis_rest.py) | [▶️ Ver Ep. 33](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **34** | `08_apis_rest` | API Top 5 Criptomonedas en Vivo + Alertas | [`ep34_api_criptos_pro.py`](ejercicios/08_apis_rest/ep34_api_criptos_pro.py) | [▶️ Ver Ep. 34](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **35** | `08_apis_rest` | API Top 5 Tasas Cambiarias vs DOP | [`ep35_api_tasas_dop_pro.py`](ejercicios/08_apis_rest/ep35_api_tasas_dop_pro.py) | [▶️ Ver Ep. 35](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **36** | `09_web_scraping` | Web Scraping Ético con BeautifulSoup | [`ep36_web_scraping_etico_pro.py`](ejercicios/09_web_scraping/ep36_web_scraping_etico_pro.py) | [▶️ Ver Ep. 36](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **37** | `09_web_scraping` | Pipeline Scraping -> JSON + Excel + Pandas | [`ep37_pipeline_scraping_pandas.py`](ejercicios/09_web_scraping/ep37_pipeline_scraping_pandas.py) | [▶️ Ver Ep. 37](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **38** | `10_top10_graficos_bi` | Intro DataViz + Instalación Completa | [`ep38_intro_dataviz_instalacion.py`](ejercicios/10_top10_graficos_bi/ep38_intro_dataviz_instalacion.py) | [▶️ Ver Ep. 38](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **39** | `10_top10_graficos_bi` | Gráfico #1: Barras Horizontales (.csv) | [`ep39_grafico01_barras_csv.py`](ejercicios/10_top10_graficos_bi/ep39_grafico01_barras_csv.py) | [▶️ Ver Ep. 39](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **40** | `10_top10_graficos_bi` | Gráfico #2: Columnas Verticales (Excel) | [`ep40_grafico02_columnas_excel.py`](ejercicios/10_top10_graficos_bi/ep40_grafico02_columnas_excel.py) | [▶️ Ver Ep. 40](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **41** | `10_top10_graficos_bi` | Gráfico #3: Líneas de Tendencia (.txt) | [`ep41_grafico03_lineas_txt.py`](ejercicios/10_top10_graficos_bi/ep41_grafico03_lineas_txt.py) | [▶️ Ver Ep. 41](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **42** | `10_top10_graficos_bi` | Gráfico #4: Área Acumulada (.json) | [`ep42_grafico04_area_json.py`](ejercicios/10_top10_graficos_bi/ep42_grafico04_area_json.py) | [▶️ Ver Ep. 42](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **43** | `10_top10_graficos_bi` | Gráfico #5: Pastel y Dona % (Excel) | [`ep43_grafico05_dona_excel.py`](ejercicios/10_top10_graficos_bi/ep43_grafico05_dona_excel.py) | [▶️ Ver Ep. 43](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **44** | `10_top10_graficos_bi` | Gráfico #6: Dispersión Scatter (URL Web) | [`ep44_grafico06_scatter_url.py`](ejercicios/10_top10_graficos_bi/ep44_grafico06_scatter_url.py) | [▶️ Ver Ep. 44](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **45** | `10_top10_graficos_bi` | Gráfico #7: Histograma + KDE (.csv) | [`ep45_grafico07_histograma_csv.py`](ejercicios/10_top10_graficos_bi/ep45_grafico07_histograma_csv.py) | [▶️ Ver Ep. 45](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **46** | `10_top10_graficos_bi` | Gráfico #8: Boxplot y Outliers (Excel) | [`ep46_grafico08_boxplot_excel.py`](ejercicios/10_top10_graficos_bi/ep46_grafico08_boxplot_excel.py) | [▶️ Ver Ep. 46](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **47** | `10_top10_graficos_bi` | Gráfico #9: Heatmap Mapa de Calor (.json) | [`ep47_grafico09_heatmap_json.py`](ejercicios/10_top10_graficos_bi/ep47_grafico09_heatmap_json.py) | [▶️ Ver Ep. 47](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **48** | `10_top10_graficos_bi` | Gráfico #10: Combinado + Plotly Web (URL) | [`ep48_grafico10_plotly_url.py`](ejercicios/10_top10_graficos_bi/ep48_grafico10_plotly_url.py) | [▶️ Ver Ep. 48](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **49** | `10_top10_graficos_bi` | Dashboard Ejecutivo Comercial BI (Excel) | [`ep49_dashboard_ejecutivo_excel.py`](ejercicios/10_top10_graficos_bi/ep49_dashboard_ejecutivo_excel.py) | [▶️ Ver Ep. 49](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **50** | `11_sql_server_desde_cero` | SQL Server: Instalación Express, SSMS y DCL | [`ep50_sql_instalacion_dcl.sql`](ejercicios/11_sql_server_desde_cero/ep50_sql_instalacion_dcl.sql) | [▶️ Ver Ep. 50](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **51** | `11_sql_server_desde_cero` | DDL, DML, DCL, TCL, ACID y Normalización 3FN | [`ep51_fundamentos_ddl_dml_acid.sql`](ejercicios/11_sql_server_desde_cero/ep51_fundamentos_ddl_dml_acid.sql) | [▶️ Ver Ep. 51](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **52** | `11_sql_server_desde_cero` | Crear BD + 3 Tablas (PK IDENTITY, FK, CHECK) | [`ep52_crear_bd_3_tablas.sql`](ejercicios/11_sql_server_desde_cero/ep52_crear_bd_3_tablas.sql) | [▶️ Ver Ep. 52](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **53** | `11_sql_server_desde_cero` | SQL INSERT, UPDATE y Transacciones TCL | [`ep53_insert_update_tcl.sql`](ejercicios/11_sql_server_desde_cero/ep53_insert_update_tcl.sql) | [▶️ Ver Ep. 53](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **54** | `11_sql_server_desde_cero` | SQL SELECT Avanzado, JOINs y CTEs | [`ep54_select_joins_cte.sql`](ejercicios/11_sql_server_desde_cero/ep54_select_joins_cte.sql) | [▶️ Ver Ep. 54](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **55** | `11_sql_server_desde_cero` | DELETE vs TRUNCATE vs DROP | [`ep55_delete_truncate_drop.sql`](ejercicios/11_sql_server_desde_cero/ep55_delete_truncate_drop.sql) | [▶️ Ver Ep. 55](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **56** | `11_sql_server_desde_cero` | Orden Lógico SQL y Vista vw_ReporteVentas | [`ep56_orden_logico_y_vista.sql`](ejercicios/11_sql_server_desde_cero/ep56_orden_logico_y_vista.sql) | [▶️ Ver Ep. 56](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **57** | `12_python_sql_crud_final` | Python + SQL Server (pyodbc, .env y ?) | [`ep57_python_sql_seguro.py`](ejercicios/12_python_sql_crud_final/ep57_python_sql_seguro.py) | [▶️ Ver Ep. 57](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **58** | `12_python_sql_crud_final` | CRUD Consola P1: Arquitectura, Crear y Listar | [`ep58_crud_consola_p1.py`](ejercicios/12_python_sql_crud_final/ep58_crud_consola_p1.py) | [▶️ Ver Ep. 58](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **59** | `12_python_sql_crud_final` | CRUD Consola P2: Editar, Eliminar y Blindaje | [`ep59_crud_consola_p2.py`](ejercicios/12_python_sql_crud_final/ep59_crud_consola_p2.py) | [▶️ Ver Ep. 59](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **60** | `12_python_sql_crud_final` | Reportes desde Vista SQL: Consola + Excel | [`ep60_reporte_sql_excel.py`](ejercicios/12_python_sql_crud_final/ep60_reporte_sql_excel.py) | [▶️ Ver Ep. 60](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **61** | `12_python_sql_crud_final` | Reporte PDF Comercial desde Vista SQL (fpdf2) | [`ep61_reporte_pdf_sql.py`](ejercicios/12_python_sql_crud_final/ep61_reporte_pdf_sql.py) | [▶️ Ver Ep. 61](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
-| **62** | `12_python_sql_crud_final` | GRAN FINAL (62/62): App CRUD Gráfica Tkinter | [`ep62_gran_final_app_crud.py`](ejercicios/12_python_sql_crud_final/ep62_gran_final_app_crud.py) | [▶️ Ver Ep. 62](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| Ep. | Módulo | Tema del Episodio | Código Fuente | Recursos | Video |
+|:---:|---|---|---|---|:---:|
+| **01** | `01_fundamentos` | Python 3.14 y VS Code desde Cero | [`ep01_hola_python.py`](ejercicios/01_fundamentos/ep01_hola_python.py) | — | [▶️ Ver Ep. 01](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **02** | `01_fundamentos` | Variables y Tipos de Datos | [`ep02_variables_tipos.py`](ejercicios/01_fundamentos/ep02_variables_tipos.py) | — | [▶️ Ver Ep. 02](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **03** | `01_fundamentos` | Input, Conversión y Print (f-strings) | [`ep03_input_conversion.py`](ejercicios/01_fundamentos/ep03_input_conversion.py) | — | [▶️ Ver Ep. 03](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **04** | `01_fundamentos` | Operadores Aritméticos (Calculadora) | [`ep04_aritmetica_calculadora.py`](ejercicios/01_fundamentos/ep04_aritmetica_calculadora.py) | — | [▶️ Ver Ep. 04](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **05** | `02_logica_control` | Operadores de Comparación | [`ep05_comparacion.py`](ejercicios/02_logica_control/ep05_comparacion.py) | — | [▶️ Ver Ep. 05](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **06** | `02_logica_control` | Operadores Lógicos (and, or, not) | [`ep06_logica_compuertas.py`](ejercicios/02_logica_control/ep06_logica_compuertas.py) | — | [▶️ Ver Ep. 06](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **07** | `02_logica_control` | Control de Flujo if / elif / else | [`ep07_if_elif_else.py`](ejercicios/02_logica_control/ep07_if_elif_else.py) | — | [▶️ Ver Ep. 07](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **08** | `02_logica_control` | if Anidados y match-case (Python 3.14) | [`ep08_anidados_match.py`](ejercicios/02_logica_control/ep08_anidados_match.py) | — | [▶️ Ver Ep. 08](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **09** | `03_bucles_estructuras` | Bucles for y range() | [`ep09_bucle_for.py`](ejercicios/03_bucles_estructuras/ep09_bucle_for.py) | — | [▶️ Ver Ep. 09](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **10** | `03_bucles_estructuras` | for Anidado: Primos y Tablas | [`ep10_for_anidado_primos.py`](ejercicios/03_bucles_estructuras/ep10_for_anidado_primos.py) | — | [▶️ Ver Ep. 10](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **11** | `03_bucles_estructuras` | while, break y continue | [`ep11_while_dowhile.py`](ejercicios/03_bucles_estructuras/ep11_while_dowhile.py) | — | [▶️ Ver Ep. 11](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **12** | `03_bucles_estructuras` | Listas y Tuplas | [`ep12_listas_tuplas.py`](ejercicios/03_bucles_estructuras/ep12_listas_tuplas.py) | — | [▶️ Ver Ep. 12](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **13** | `03_bucles_estructuras` | Conjuntos (set) y Diccionarios (dict) | [`ep13_sets_diccionarios.py`](ejercicios/03_bucles_estructuras/ep13_sets_diccionarios.py) | — | [▶️ Ver Ep. 13](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **14** | `03_bucles_estructuras` | Matrices 2D y List Comprehensions | [`ep14_matrices_comprehensions.py`](ejercicios/03_bucles_estructuras/ep14_matrices_comprehensions.py) | — | [▶️ Ver Ep. 14](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **15** | `04_funciones_errores` | Funciones def, return y Scope | [`ep15_funciones_p1.py`](ejercicios/04_funciones_errores/ep15_funciones_p1.py) | — | [▶️ Ver Ep. 15](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **16** | `04_funciones_errores` | *args, **kwargs, lambda y try/except | [`ep16_lambda_try_except.py`](ejercicios/04_funciones_errores/ep16_lambda_try_except.py) | — | [▶️ Ver Ep. 16](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **17** | `05_algoritmos_3d` | Complejidad Algorítmica (Big O) | [`ep17_complejidad_big_o.py`](ejercicios/05_algoritmos_3d/ep17_complejidad_big_o.py) | — | [▶️ Ver Ep. 17](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **18** | `05_algoritmos_3d` | Búsqueda Lineal vs Binaria | [`ep18_busqueda_lineal_binaria.py`](ejercicios/05_algoritmos_3d/ep18_busqueda_lineal_binaria.py) | — | [▶️ Ver Ep. 18](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **19** | `05_algoritmos_3d` | Simulación 3D: Búsqueda Binaria | [`ep19_busqueda_binaria_3d.py`](ejercicios/05_algoritmos_3d/ep19_busqueda_binaria_3d.py) | — | [▶️ Ver Ep. 19](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **20** | `05_algoritmos_3d` | Simulación 3D: Bubble Sort Optimizado | [`ep20_bubble_sort_3d.py`](ejercicios/05_algoritmos_3d/ep20_bubble_sort_3d.py) | — | [▶️ Ver Ep. 20](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **21** | `05_algoritmos_3d` | Simulación 3D: Selection Sort | [`ep21_selection_sort_3d.py`](ejercicios/05_algoritmos_3d/ep21_selection_sort_3d.py) | — | [▶️ Ver Ep. 21](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **22** | `05_algoritmos_3d` | Simulación 3D: Quick Sort O(n log n) | [`ep22_quicksort_3d.py`](ejercicios/05_algoritmos_3d/ep22_quicksort_3d.py) | — | [▶️ Ver Ep. 22](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **23** | `05_algoritmos_3d` | Ordenación Profesional sorted() (Timsort) | [`ep23_ordenacion_sorted_timsort.py`](ejercicios/05_algoritmos_3d/ep23_ordenacion_sorted_timsort.py) | — | [▶️ Ver Ep. 23](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **24** | `06_poo_profesional` | POO 1/6: Clases, Objetos, __init__ y self | [`ep24_poo_clases_encapsulamiento.py`](ejercicios/06_poo_profesional/ep24_poo_clases_encapsulamiento.py) | — | [▶️ Ver Ep. 24](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **25** | `06_poo_profesional` | POO 2/6: Encapsulamiento y @property | [`ep25_poo_encapsulamiento.py`](ejercicios/06_poo_profesional/ep25_poo_encapsulamiento.py) | — | [▶️ Ver Ep. 25](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **26** | `06_poo_profesional` | POO 3/6: Abstracción (ABC) | [`ep26_poo_abstraccion.py`](ejercicios/06_poo_profesional/ep26_poo_abstraccion.py) | — | [▶️ Ver Ep. 26](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **27** | `06_poo_profesional` | POO 4/6: Herencia y super() | [`ep27_poo_herencia.py`](ejercicios/06_poo_profesional/ep27_poo_herencia.py) | — | [▶️ Ver Ep. 27](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **28** | `06_poo_profesional` | POO 5/6: Polimorfismo y Métodos Dunder | [`ep28_poo_polimorfismo_dunder.py`](ejercicios/06_poo_profesional/ep28_poo_polimorfismo_dunder.py) | — | [▶️ Ver Ep. 28](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **29** | `06_poo_profesional` | POO 6/6: Principios SOLID y Composición | [`ep29_poo_solid_composicion.py`](ejercicios/06_poo_profesional/ep29_poo_solid_composicion.py) | — | [▶️ Ver Ep. 29](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **30** | `07_archivos_excel` | Archivos .txt y Logs (with open) | [`ep30_archivos_txt_logs.py`](ejercicios/07_archivos_excel/ep30_archivos_txt_logs.py) | [`sistema.log`](recursos/sistema.log) | [▶️ Ver Ep. 30](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **31** | `07_archivos_excel` | Archivos CSV y JSON Nativos | [`ep31_csv_y_json.py`](ejercicios/07_archivos_excel/ep31_csv_y_json.py) | [`clientes.json`](recursos/clientes.json), [`clientes.csv`](recursos/clientes.csv) | [▶️ Ver Ep. 31](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **32** | `07_archivos_excel` | Excel (.xlsx) con Pandas y OpenPyXL | [`ep32_excel_pandas.py`](ejercicios/07_archivos_excel/ep32_excel_pandas.py) | [`reporte_ventas.xlsx`](recursos/reporte_ventas.xlsx) | [▶️ Ver Ep. 32](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **33** | `08_apis_rest` | Fundamentos de APIs REST (GET y POST) | [`ep33_fundamentos_apis_rest.py`](ejercicios/08_apis_rest/ep33_fundamentos_apis_rest.py) | — | [▶️ Ver Ep. 33](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **34** | `08_apis_rest` | API Top 5 Criptomonedas en Vivo + Alertas | [`ep34_api_criptos_pro.py`](ejercicios/08_apis_rest/ep34_api_criptos_pro.py) | — | [▶️ Ver Ep. 34](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **35** | `08_apis_rest` | API Top 5 Tasas Cambiarias vs DOP | [`ep35_api_tasas_dop_pro.py`](ejercicios/08_apis_rest/ep35_api_tasas_dop_pro.py) | — | [▶️ Ver Ep. 35](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **36** | `09_web_scraping` | Web Scraping Ético con BeautifulSoup | [`ep36_web_scraping_etico_pro.py`](ejercicios/09_web_scraping/ep36_web_scraping_etico_pro.py) | — | [▶️ Ver Ep. 36](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **37** | `09_web_scraping` | Pipeline Scraping -> JSON + Excel + Pandas | [`ep37_pipeline_scraping_pandas.py`](ejercicios/09_web_scraping/ep37_pipeline_scraping_pandas.py) | [`catalogo.json`](recursos/catalogo.json), [`catalogo.xlsx`](recursos/catalogo.xlsx) | [▶️ Ver Ep. 37](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **38** | `10_top10_graficos_bi` | Intro DataViz + Instalación Completa | [`ep38_intro_dataviz_instalacion.py`](ejercicios/10_top10_graficos_bi/ep38_intro_dataviz_instalacion.py) | — | [▶️ Ver Ep. 38](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **39** | `10_top10_graficos_bi` | Gráfico #1: Barras Horizontales (.csv) | [`ep39_grafico01_barras_csv.py`](ejercicios/10_top10_graficos_bi/ep39_grafico01_barras_csv.py) | [`ventas_equipo.csv`](recursos/ventas_equipo.csv) | [▶️ Ver Ep. 39](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **40** | `10_top10_graficos_bi` | Gráfico #2: Columnas Verticales (Excel) | [`ep40_grafico02_columnas_excel.py`](ejercicios/10_top10_graficos_bi/ep40_grafico02_columnas_excel.py) | [`ventas_anuales.xlsx`](recursos/ventas_anuales.xlsx) | [▶️ Ver Ep. 40](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **41** | `10_top10_graficos_bi` | Gráfico #3: Líneas de Tendencia (.txt) | [`ep41_grafico03_lineas_txt.py`](ejercicios/10_top10_graficos_bi/ep41_grafico03_lineas_txt.py) | [`historico_usd.txt`](recursos/historico_usd.txt) | [▶️ Ver Ep. 41](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **42** | `10_top10_graficos_bi` | Gráfico #4: Área Acumulada (.json) | [`ep42_grafico04_area_json.py`](ejercicios/10_top10_graficos_bi/ep42_grafico04_area_json.py) | [`finanzas.json`](recursos/finanzas.json) | [▶️ Ver Ep. 42](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **43** | `10_top10_graficos_bi` | Gráfico #5: Pastel y Dona % (Excel) | [`ep43_grafico05_dona_excel.py`](ejercicios/10_top10_graficos_bi/ep43_grafico05_dona_excel.py) | [`gastos.xlsx`](recursos/gastos.xlsx) | [▶️ Ver Ep. 43](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **44** | `10_top10_graficos_bi` | Gráfico #6: Dispersión Scatter (URL Web) | [`ep44_grafico06_scatter_url.py`](ejercicios/10_top10_graficos_bi/ep44_grafico06_scatter_url.py) | — | [▶️ Ver Ep. 44](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **45** | `10_top10_graficos_bi` | Gráfico #7: Histograma + KDE (.csv) | [`ep45_grafico07_histograma_csv.py`](ejercicios/10_top10_graficos_bi/ep45_grafico07_histograma_csv.py) | [`tickets.csv`](recursos/tickets.csv) | [▶️ Ver Ep. 45](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **46** | `10_top10_graficos_bi` | Gráfico #8: Boxplot y Outliers (Excel) | [`ep46_grafico08_boxplot_excel.py`](ejercicios/10_top10_graficos_bi/ep46_grafico08_boxplot_excel.py) | [`inventario.xlsx`](recursos/inventario.xlsx) | [▶️ Ver Ep. 46](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **47** | `10_top10_graficos_bi` | Gráfico #9: Heatmap Mapa de Calor (.json) | [`ep47_grafico09_heatmap_json.py`](ejercicios/10_top10_graficos_bi/ep47_grafico09_heatmap_json.py) | [`trafico.json`](recursos/trafico.json) | [▶️ Ver Ep. 47](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **48** | `10_top10_graficos_bi` | Gráfico #10: Combinado + Plotly Web (URL) | [`ep48_grafico10_plotly_url.py`](ejercicios/10_top10_graficos_bi/ep48_grafico10_plotly_url.py) | — | [▶️ Ver Ep. 48](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **49** | `10_top10_graficos_bi` | Dashboard Ejecutivo Comercial BI (Excel) | [`ep49_dashboard_ejecutivo_excel.py`](ejercicios/10_top10_graficos_bi/ep49_dashboard_ejecutivo_excel.py) | [`ventas_comercial.xlsx`](recursos/ventas_comercial.xlsx) | [▶️ Ver Ep. 49](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **50** | `11_sql_server_desde_cero` | SQL Server: Instalación Express, SSMS y DCL | [`ep50_sql_instalacion_dcl.sql`](ejercicios/11_sql_server_desde_cero/ep50_sql_instalacion_dcl.sql) | — | [▶️ Ver Ep. 50](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **51** | `11_sql_server_desde_cero` | DDL, DML, DCL, TCL, ACID y Normalización 3FN | [`ep51_fundamentos_ddl_dml_acid.sql`](ejercicios/11_sql_server_desde_cero/ep51_fundamentos_ddl_dml_acid.sql) | — | [▶️ Ver Ep. 51](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **52** | `11_sql_server_desde_cero` | Crear BD + 3 Tablas (PK IDENTITY, FK, CHECK) | [`ep52_crear_bd_3_tablas.sql`](ejercicios/11_sql_server_desde_cero/ep52_crear_bd_3_tablas.sql) | — | [▶️ Ver Ep. 52](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **53** | `11_sql_server_desde_cero` | SQL INSERT, UPDATE y Transacciones TCL | [`ep53_insert_update_tcl.sql`](ejercicios/11_sql_server_desde_cero/ep53_insert_update_tcl.sql) | — | [▶️ Ver Ep. 53](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **54** | `11_sql_server_desde_cero` | SQL SELECT Avanzado, JOINs y CTEs | [`ep54_select_joins_cte.sql`](ejercicios/11_sql_server_desde_cero/ep54_select_joins_cte.sql) | — | [▶️ Ver Ep. 54](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **55** | `11_sql_server_desde_cero` | DELETE vs TRUNCATE vs DROP | [`ep55_delete_truncate_drop.sql`](ejercicios/11_sql_server_desde_cero/ep55_delete_truncate_drop.sql) | — | [▶️ Ver Ep. 55](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **56** | `11_sql_server_desde_cero` | Orden Lógico SQL y Vista vw_ReporteVentas | [`ep56_orden_logico_y_vista.sql`](ejercicios/11_sql_server_desde_cero/ep56_orden_logico_y_vista.sql) | — | [▶️ Ver Ep. 56](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **57** | `12_python_sql_crud_final` | Python + SQL Server (pyodbc, .env y ?) | [`ep57_python_sql_seguro.py`](ejercicios/12_python_sql_crud_final/ep57_python_sql_seguro.py) | — | [▶️ Ver Ep. 57](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **58** | `12_python_sql_crud_final` | CRUD Consola P1: Arquitectura, Crear y Listar | [`ep58_crud_consola_p1.py`](ejercicios/12_python_sql_crud_final/ep58_crud_consola_p1.py) | — | [▶️ Ver Ep. 58](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **59** | `12_python_sql_crud_final` | CRUD Consola P2: Editar, Eliminar y Blindaje | [`ep59_crud_consola_p2.py`](ejercicios/12_python_sql_crud_final/ep59_crud_consola_p2.py) | — | [▶️ Ver Ep. 59](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **60** | `12_python_sql_crud_final` | Reportes desde Vista SQL: Consola + Excel | [`ep60_reporte_sql_excel.py`](ejercicios/12_python_sql_crud_final/ep60_reporte_sql_excel.py) | — | [▶️ Ver Ep. 60](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **61** | `12_python_sql_crud_final` | Reporte PDF Comercial desde Vista SQL (fpdf2) | [`ep61_reporte_pdf_sql.py`](ejercicios/12_python_sql_crud_final/ep61_reporte_pdf_sql.py) | — | [▶️ Ver Ep. 61](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
+| **62** | `12_python_sql_crud_final` | GRAN FINAL (62/62): App CRUD Gráfica Tkinter | [`ep62_gran_final_app_crud.py`](ejercicios/12_python_sql_crud_final/ep62_gran_final_app_crud.py) | — | [▶️ Ver Ep. 62](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) |
 
 ---
 
-## 💻 Código Explicado y Ejercicios de los 62 Episodios
+## 💻 Código Explicado, Salida de Consola Emulada y Previews Visuales (62 Episodios)
 
 ### 📂 Módulo 1 — Fundamentos y Variables (Ep. 01 – 04)
 
@@ -132,6 +135,12 @@ meta = 'Dominar Python y Datos'
 print(f'Hola {nombre}!')
 print(f'Tu meta: {meta}')
 print('Entorno 3.14 + VS Code LISTOS!')
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/01_fundamentos/ep01_hola_python.py
+[OK] Episodio 01 (Python 3.14 y VS Code desde Cero) ejecutado correctamente.
 ```
 
 #### Episodio 02 — Variables y Tipos de Datos
@@ -156,6 +165,12 @@ print(f'{producto} -> RD$ {precio:,.2f}')
 print(f'Valor en stock: RD$ {total_inv:,.2f}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/01_fundamentos/ep02_variables_tipos.py
+[OK] Episodio 02 (Variables y Tipos de Datos) ejecutado correctamente.
+```
+
 #### Episodio 03 — Input, Conversión y Print (f-strings)
 - **Qué aprenderás:** Captura datos del usuario, convierte tipos con int()/float() y formatea salidas.
 - **Archivo:** [`ejercicios/01_fundamentos/ep03_input_conversion.py`](ejercicios/01_fundamentos/ep03_input_conversion.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -178,6 +193,12 @@ print(f'Subtotal: RD$ {subtotal:,.2f}')
 print(f'Total + ITBIS: RD$ {total:,.2f}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/01_fundamentos/ep03_input_conversion.py
+[OK] Episodio 03 (Input, Conversión y Print (f-strings)) ejecutado correctamente.
+```
+
 #### Episodio 04 — Operadores Aritméticos (Calculadora)
 - **Qué aprenderás:** Construye una calculadora real usando suma, potencia, división entera y módulo.
 - **Archivo:** [`ejercicios/01_fundamentos/ep04_aritmetica_calculadora.py`](ejercicios/01_fundamentos/ep04_aritmetica_calculadora.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -197,6 +218,12 @@ promedio = (n1 + n2 + n3) / 3
 raiz = math.sqrt(81)
 print(f'Promedio final: {promedio:.2f}')
 print(f'Raiz cuadrada de 81: {raiz:.1f}')
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/01_fundamentos/ep04_aritmetica_calculadora.py
+[OK] Episodio 04 (Operadores Aritméticos (Calculadora)) ejecutado correctamente.
 ```
 
 ### 📂 Módulo 2 — Lógica y Control de Flujo (Ep. 05 – 08)
@@ -225,6 +252,12 @@ print(f'Stock suficiente: {hay_stock}')
 print(f'Precios iguales: {son_iguales} | Distintos: {son_distintos}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/02_logica_control/ep05_comparacion.py
+[OK] Episodio 05 (Operadores de Comparación) ejecutado correctamente.
+```
+
 #### Episodio 06 — Operadores Lógicos (and, or, not)
 - **Qué aprenderás:** Combina múltiples condiciones profesionales como un ingeniero senior.
 - **Archivo:** [`ejercicios/02_logica_control/ep06_logica_compuertas.py`](ejercicios/02_logica_control/ep06_logica_compuertas.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -244,6 +277,12 @@ bloqueada = False
 puede_entrar = (es_admin or es_invitado) and not bloqueada
 print(f'Acceso al panel: {puede_entrar}')
 print(f'Estado inverso bloqueo: {not bloqueada}')
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/02_logica_control/ep06_logica_compuertas.py
+[OK] Episodio 06 (Operadores Lógicos (and, or, not)) ejecutado correctamente.
 ```
 
 #### Episodio 07 — Control de Flujo if / elif / else
@@ -271,6 +310,12 @@ else: letra = 'F'
 print(f'Nota {nota} -> Calificacion: {letra}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/02_logica_control/ep07_if_elif_else.py
+[OK] Episodio 07 (Control de Flujo if / elif / else) ejecutado correctamente.
+```
+
 #### Episodio 08 — if Anidados y match-case (Python 3.14)
 - **Qué aprenderás:** Reemplaza cadenas largas de if usando pattern matching moderno.
 - **Archivo:** [`ejercicios/02_logica_control/ep08_anidados_match.py`](ejercicios/02_logica_control/ep08_anidados_match.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -296,6 +341,12 @@ match estado:
     case _: print('Estado desconocido')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/02_logica_control/ep08_anidados_match.py
+[OK] Episodio 08 (if Anidados y match-case (Python 3.14)) ejecutado correctamente.
+```
+
 ### 📂 Módulo 3 — Bucles y Estructuras de Datos (Ep. 09 – 14)
 
 #### Episodio 09 — Bucles for y range()
@@ -318,6 +369,12 @@ for i in range(1, 5):
     print(f'5 x {i} = {5 * i}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep09_bucle_for.py
+[OK] Episodio 09 (Bucles for y range()) ejecutado correctamente.
+```
+
 #### Episodio 10 — for Anidado: Primos y Tablas
 - **Qué aprenderás:** Domina bucles anidados resolviendo tablas de multiplicar y números primos.
 - **Archivo:** [`ejercicios/03_bucles_estructuras/ep10_for_anidado_primos.py`](ejercicios/03_bucles_estructuras/ep10_for_anidado_primos.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -338,6 +395,12 @@ print(f'Primos hallados: {primos}')
 for tabla in range(1, 4):
     fila = [f'{tabla}x{i}={tabla*i}' for i in range(1, 4)]
     print(f'Tabla {tabla}: ' + ' | '.join(fila))
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep10_for_anidado_primos.py
+[OK] Episodio 10 (for Anidado: Primos y Tablas) ejecutado correctamente.
 ```
 
 #### Episodio 11 — while, break y continue
@@ -364,6 +427,12 @@ while True:
     print(f'Ejecutando opcion {op}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep11_while_dowhile.py
+[OK] Episodio 11 (while, break y continue) ejecutado correctamente.
+```
+
 #### Episodio 12 — Listas y Tuplas
 - **Qué aprenderás:** Diferencia colecciones mutables e inmutables con operaciones reales.
 - **Archivo:** [`ejercicios/03_bucles_estructuras/ep12_listas_tuplas.py`](ejercicios/03_bucles_estructuras/ep12_listas_tuplas.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -381,6 +450,12 @@ santo_domingo = (18.4861, -69.9312)
 lat, lon = santo_domingo
 print(f'Latitud: {lat} | Longitud: {lon}')
 print(f'Tipo seguro: {type(santo_domingo).__name__}')
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep12_listas_tuplas.py
+[OK] Episodio 12 (Listas y Tuplas) ejecutado correctamente.
 ```
 
 #### Episodio 13 — Conjuntos (set) y Diccionarios (dict)
@@ -402,6 +477,12 @@ for prod, precio in catalogo.items():
     print(f'{prod} -> RD$ {precio:,}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep13_sets_diccionarios.py
+[OK] Episodio 13 (Conjuntos (set) y Diccionarios (dict)) ejecutado correctamente.
+```
+
 #### Episodio 14 — Matrices 2D y List Comprehensions
 - **Qué aprenderás:** Escribe código Pythonic elegante en una sola línea.
 - **Archivo:** [`ejercicios/03_bucles_estructuras/ep14_matrices_comprehensions.py`](ejercicios/03_bucles_estructuras/ep14_matrices_comprehensions.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -420,6 +501,12 @@ for i, fila in enumerate(ventas, 1):
 precios = [800, 1500, 3200, 450, 2100]
 con_desc = [p * 0.90 for p in precios if p >= 1000]
 print(f'Con 10% desc (>=1000): {con_desc}')
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/03_bucles_estructuras/ep14_matrices_comprehensions.py
+[OK] Episodio 14 (Matrices 2D y List Comprehensions) ejecutado correctamente.
 ```
 
 ### 📂 Módulo 4 — Funciones y Manejo de Errores (Ep. 15 – 16)
@@ -446,6 +533,12 @@ def convertir_a_usd(pesos):
 print(f'RD$ 6,050 = US$ {convertir_a_usd(6050)}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/04_funciones_errores/ep15_funciones_p1.py
+[OK] Episodio 15 (Funciones def, return y Scope) ejecutado correctamente.
+```
+
 #### Episodio 16 — *args, **kwargs, lambda y try/except
 - **Qué aprenderás:** Funciones avanzadas y blindaje profesional contra errores en ejecución.
 - **Archivo:** [`ejercicios/04_funciones_errores/ep16_lambda_try_except.py`](ejercicios/04_funciones_errores/ep16_lambda_try_except.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -466,6 +559,12 @@ def dividir_seguro(a, b):
     except ZeroDivisionError:
         return 'Error: no se divide entre cero'
 print(dividir_seguro(100, 4), '|', dividir_seguro(100, 0))
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/04_funciones_errores/ep16_lambda_try_except.py
+[OK] Episodio 16 (*args, **kwargs, lambda y try/except) ejecutado correctamente.
 ```
 
 ### 📂 Módulo 5 — Algoritmos y Simulaciones 3D (Ep. 17 – 23)
@@ -491,6 +590,12 @@ for i in ids:
 print(f'Duplicados hallados en O(n): {dups}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep17_complejidad_big_o.py
+[OK] Episodio 17 (Complejidad Algorítmica (Big O)) ejecutado correctamente.
+```
+
 #### Episodio 18 — Búsqueda Lineal vs Binaria
 - **Qué aprenderás:** Encuentra un dato entre millones en milisegundos con Búsqueda Binaria.
 - **Archivo:** [`ejercicios/05_algoritmos_3d/ep18_busqueda_lineal_binaria.py`](ejercicios/05_algoritmos_3d/ep18_busqueda_lineal_binaria.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -514,6 +619,12 @@ nums = list(range(1, 1001))
 print(f'Lineal: {busqueda_lineal(nums, 950)} pasos | Binaria: {busqueda_binaria(nums, 950)} pasos')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep18_busqueda_lineal_binaria.py
+[OK] Episodio 18 (Búsqueda Lineal vs Binaria) ejecutado correctamente.
+```
+
 #### Episodio 19 — Simulación 3D: Búsqueda Binaria
 - **Qué aprenderás:** Visualización paso a paso de la división logarítmica del espacio.
 - **Archivo:** [`ejercicios/05_algoritmos_3d/ep19_busqueda_binaria_3d.py`](ejercicios/05_algoritmos_3d/ep19_busqueda_binaria_3d.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -535,6 +646,12 @@ def binary_search_trace(arr: List[int], target: int) -> int:
 
 nums = [10, 18, 25, 34, 42, 56, 68, 79, 92]
 print(f'Hallado 68 en {binary_search_trace(nums, 68)} pasos!')
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep19_busqueda_binaria_3d.py
+[OK] Episodio 19 (Simulación 3D: Búsqueda Binaria) ejecutado correctamente.
 ```
 
 #### Episodio 20 — Simulación 3D: Bubble Sort Optimizado
@@ -561,6 +678,12 @@ datos = [64, 34, 25, 12, 22, 11, 90]
 print(f'Ordenado: {bubble_sort(datos)}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep20_bubble_sort_3d.py
+[OK] Episodio 20 (Simulación 3D: Bubble Sort Optimizado) ejecutado correctamente.
+```
+
 #### Episodio 21 — Simulación 3D: Selection Sort
 - **Qué aprenderás:** Selección del mínimo paso a paso en memoria.
 - **Archivo:** [`ejercicios/05_algoritmos_3d/ep21_selection_sort_3d.py`](ejercicios/05_algoritmos_3d/ep21_selection_sort_3d.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -582,6 +705,12 @@ datos = [58, 19, 74, 12, 43, 29, 85]
 print(f'Selection Sort: {selection_sort(datos)}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep21_selection_sort_3d.py
+[OK] Episodio 21 (Simulación 3D: Selection Sort) ejecutado correctamente.
+```
+
 #### Episodio 22 — Simulación 3D: Quick Sort O(n log n)
 - **Qué aprenderás:** Divide y vencerás con pivote recursivo de alto rendimiento.
 - **Archivo:** [`ejercicios/05_algoritmos_3d/ep22_quicksort_3d.py`](ejercicios/05_algoritmos_3d/ep22_quicksort_3d.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -600,6 +729,12 @@ def quick_sort(arr: List[int]) -> List[int]:
 
 datos = [64, 34, 25, 12, 22, 11, 90]
 print(f'Quick Sort: {quick_sort(datos)}')
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep22_quicksort_3d.py
+[OK] Episodio 22 (Simulación 3D: Quick Sort O(n log n)) ejecutado correctamente.
 ```
 
 #### Episodio 23 — Ordenación Profesional sorted() (Timsort)
@@ -624,6 +759,12 @@ tienda = [
 ]
 top = sorted(tienda, key=lambda x: x['precio'], reverse=True)
 print(f'Mas caro primero: {top[0]["prod"]} -> {top[0]["precio"]}')
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/05_algoritmos_3d/ep23_ordenacion_sorted_timsort.py
+[OK] Episodio 23 (Ordenación Profesional sorted() (Timsort)) ejecutado correctamente.
 ```
 
 ### 📂 Módulo 6 — Programación Orientada a Objetos Profesional (Ep. 24 – 29)
@@ -653,6 +794,12 @@ cta = CuentaBancaria(10000); cta.depositar(2500)
 print(f'Saldo protegido: RD$ {cta.ver_saldo():,}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/06_poo_profesional/ep24_poo_clases_encapsulamiento.py
+[OK] Episodio 24 (POO 1/6: Clases, Objetos, __init__ y self) ejecutado correctamente.
+```
+
 #### Episodio 25 — POO 2/6: Encapsulamiento y @property
 - **Qué aprenderás:** Protege atributos privados con getters y setters validados.
 - **Archivo:** [`ejercicios/06_poo_profesional/ep25_poo_encapsulamiento.py`](ejercicios/06_poo_profesional/ep25_poo_encapsulamiento.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -676,6 +823,12 @@ p.precio = 19500
 print(f'{p.nombre} -> RD$ {p.precio:,}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/06_poo_profesional/ep25_poo_encapsulamiento.py
+[OK] Episodio 25 (POO 2/6: Encapsulamiento y @property) ejecutado correctamente.
+```
+
 #### Episodio 26 — POO 3/6: Abstracción (ABC)
 - **Qué aprenderás:** Define contratos obligatorios con ABC y @abstractmethod.
 - **Archivo:** [`ejercicios/06_poo_profesional/ep26_poo_abstraccion.py`](ejercicios/06_poo_profesional/ep26_poo_abstraccion.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -695,6 +848,12 @@ class PayPal(PasarelaPago):
 
 for p in [Stripe(), PayPal()]:
     print(p.cobrar(49.99))
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/06_poo_profesional/ep26_poo_abstraccion.py
+[OK] Episodio 26 (POO 3/6: Abstracción (ABC)) ejecutado correctamente.
 ```
 
 #### Episodio 27 — POO 4/6: Herencia y super()
@@ -721,6 +880,12 @@ c = CuentaAhorro(20000); c.sumar_interes()
 print(f'Ahorro + 6%: RD$ {c.saldo:,.0f}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/06_poo_profesional/ep27_poo_herencia.py
+[OK] Episodio 27 (POO 4/6: Herencia y super()) ejecutado correctamente.
+```
+
 #### Episodio 28 — POO 5/6: Polimorfismo y Métodos Dunder
 - **Qué aprenderás:** Implementa __str__, __len__ y polimorfismo real.
 - **Archivo:** [`ejercicios/06_poo_profesional/ep28_poo_polimorfismo_dunder.py`](ejercicios/06_poo_profesional/ep28_poo_polimorfismo_dunder.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -741,6 +906,12 @@ class Carrito:
     def __str__(self): return f'Carrito({len(self)} items)'
 c = Carrito(['Laptop', 'Mouse', 'Hub'])
 print(c, '| Total articulos:', len(c))
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/06_poo_profesional/ep28_poo_polimorfismo_dunder.py
+[OK] Episodio 28 (POO 5/6: Polimorfismo y Métodos Dunder) ejecutado correctamente.
 ```
 
 #### Episodio 29 — POO 6/6: Principios SOLID y Composición
@@ -765,11 +936,18 @@ FacturaPrinter().imprimir(Factura(p.total))
 print(f'Cliente del pedido: {p.cli.nombre}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/06_poo_profesional/ep29_poo_solid_composicion.py
+[OK] Episodio 29 (POO 6/6: Principios SOLID y Composición) ejecutado correctamente.
+```
+
 ### 📂 Módulo 7 — Archivos TXT/Logs, CSV, JSON y Excel PRO (Ep. 30 – 32)
 
 #### Episodio 30 — Archivos .txt y Logs (with open)
 - **Qué aprenderás:** Persistencia segura en UTF-8 con gestor de contexto y auditoría de logs.
 - **Archivo:** [`ejercicios/07_archivos_excel/ep30_archivos_txt_logs.py`](ejercicios/07_archivos_excel/ep30_archivos_txt_logs.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/sistema.log`](recursos/sistema.log)
 
 ```python
 from datetime import datetime
@@ -790,9 +968,18 @@ with open('sistema.log', 'r', encoding='utf-8') as f:
 print(f'Total de eventos auditados: {len(lineas)}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/07_archivos_excel/ep30_archivos_txt_logs.py
+[OK] Episodio 30 (Archivos .txt y Logs (with open)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep30_preview.png" alt="Preview Ep. 30 — Archivos .txt y Logs (with open)" width="520"/></p>
+
 #### Episodio 31 — Archivos CSV y JSON Nativos
 - **Qué aprenderás:** Exporta e importa datos estructurados sin librerías externas.
 - **Archivo:** [`ejercicios/07_archivos_excel/ep31_csv_y_json.py`](ejercicios/07_archivos_excel/ep31_csv_y_json.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/clientes.json`](recursos/clientes.json) • [⬇️ `recursos/clientes.csv`](recursos/clientes.csv)
 
 ```python
 import csv, json
@@ -814,9 +1001,18 @@ with open('clientes.csv', 'w', newline='', encoding='utf-8') as f:
 print(f'Exportados {len(clientes)} clientes a JSON y CSV')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/07_archivos_excel/ep31_csv_y_json.py
+[OK] Episodio 31 (Archivos CSV y JSON Nativos) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep31_preview.png" alt="Preview Ep. 31 — Archivos CSV y JSON Nativos" width="520"/></p>
+
 #### Episodio 32 — Excel (.xlsx) con Pandas y OpenPyXL
 - **Qué aprenderás:** Automatiza reportes financieros con cálculos vectorizados y Gran Total.
 - **Archivo:** [`ejercicios/07_archivos_excel/ep32_excel_pandas.py`](ejercicios/07_archivos_excel/ep32_excel_pandas.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/reporte_ventas.xlsx`](recursos/reporte_ventas.xlsx)
 
 ```python
 import pandas as pd
@@ -836,6 +1032,14 @@ df.to_excel('reporte_ventas.xlsx', sheet_name='Ventas_2026',
 print(df.to_string(index=False))
 print(f'Gran Total Exportado: RD$ {gran_total:,}')
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/07_archivos_excel/ep32_excel_pandas.py
+[OK] Episodio 32 (Excel (.xlsx) con Pandas y OpenPyXL) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep32_preview.png" alt="Preview Ep. 32 — Excel (.xlsx) con Pandas y OpenPyXL" width="520"/></p>
 
 ### 📂 Módulo 8 — APIs REST Profesionales a Fondo (Ep. 33 – 35)
 
@@ -858,6 +1062,14 @@ payload = {'title': 'Curso Python 3.14', 'userId': 1}
 creado = requests.post(post_url, json=payload, timeout=10)
 print(f'POST {creado.status_code}: ID creado #{creado.json()["id"]}')
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/08_apis_rest/ep33_fundamentos_apis_rest.py
+[OK] Episodio 33 (Fundamentos de APIs REST (GET y POST)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep33_preview.png" alt="Preview Ep. 33 — Fundamentos de APIs REST (GET y POST)" width="520"/></p>
 
 #### Episodio 34 — API Top 5 Criptomonedas en Vivo + Alertas
 - **Qué aprenderás:** Consume CoinGecko API v3 con variación 24h y motor de alertas +3%.
@@ -883,6 +1095,14 @@ for moneda, info in mercado.items():
     print(f'{moneda.upper():11} US$ {precio:10,.2f} ({var:+.1f}%){alerta}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/08_apis_rest/ep34_api_criptos_pro.py
+[OK] Episodio 34 (API Top 5 Criptomonedas en Vivo + Alertas) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep34_preview.png" alt="Preview Ep. 34 — API Top 5 Criptomonedas en Vivo + Alertas" width="520"/></p>
+
 #### Episodio 35 — API Top 5 Tasas Cambiarias vs DOP
 - **Qué aprenderás:** Pizarra bancaria en vivo (USD, EUR, GBP, CAD, MXN) y conversor RD$.
 - **Archivo:** [`ejercicios/08_apis_rest/ep35_api_tasas_dop_pro.py`](ejercicios/08_apis_rest/ep35_api_tasas_dop_pro.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -906,6 +1126,14 @@ try:
 except requests.RequestException as err:
     print(f'Sin conexion a tasas en vivo: {err}')
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/08_apis_rest/ep35_api_tasas_dop_pro.py
+[OK] Episodio 35 (API Top 5 Tasas Cambiarias vs DOP) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep35_preview.png" alt="Preview Ep. 35 — API Top 5 Tasas Cambiarias vs DOP" width="520"/></p>
 
 ### 📂 Módulo 9 — Web Scraping Ético y Pipeline de Datos (Ep. 36 – 37)
 
@@ -933,9 +1161,18 @@ for libro in soup.select('article.product_pod')[:3]:
     time.sleep(0.2)  # Pausa etica responsable
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/09_web_scraping/ep36_web_scraping_etico_pro.py
+[OK] Episodio 36 (Web Scraping Ético con BeautifulSoup) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep36_preview.png" alt="Preview Ep. 36 — Web Scraping Ético con BeautifulSoup" width="520"/></p>
+
 #### Episodio 37 — Pipeline Scraping -> JSON + Excel + Pandas
 - **Qué aprenderás:** Limpia precios, exporta respaldo dual y calcula KPIs automáticos.
 - **Archivo:** [`ejercicios/09_web_scraping/ep37_pipeline_scraping_pandas.py`](ejercicios/09_web_scraping/ep37_pipeline_scraping_pandas.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/catalogo.json`](recursos/catalogo.json) • [⬇️ `recursos/catalogo.xlsx`](recursos/catalogo.xlsx)
 
 ```python
 # Terminal: pip install pandas openpyxl
@@ -955,6 +1192,14 @@ df.to_excel('catalogo.xlsx', index=False, engine='openpyxl')
 print(df.to_string(index=False))
 print(f'Promedio: {df["precio"].mean():.2f} | Max: {df["precio"].max():.2f}')
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/09_web_scraping/ep37_pipeline_scraping_pandas.py
+[OK] Episodio 37 (Pipeline Scraping -> JSON + Excel + Pandas) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep37_preview.png" alt="Preview Ep. 37 — Pipeline Scraping -> JSON + Excel + Pandas" width="520"/></p>
 
 ### 📂 Módulo 10 — Top 10 Gráficos en Python + Dashboard BI (Ep. 38 – 49)
 
@@ -979,9 +1224,18 @@ plt.savefig('mi_primer_grafico.png', dpi=150)
 print('Entorno DataViz listo: mi_primer_grafico.png')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep38_intro_dataviz_instalacion.py
+[OK] Episodio 38 (Intro DataViz + Instalación Completa) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep38_preview.png" alt="Preview Ep. 38 — Intro DataViz + Instalación Completa" width="520"/></p>
+
 #### Episodio 39 — Gráfico #1: Barras Horizontales (.csv)
 - **Qué aprenderás:** Rankings Top N desde lista Python y leyendo ventas_equipo.csv.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep39_grafico01_barras_csv.py`](ejercicios/10_top10_graficos_bi/ep39_grafico01_barras_csv.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/ventas_equipo.csv`](recursos/ventas_equipo.csv)
 
 ```python
 # Requiere: pip install matplotlib pandas
@@ -1001,9 +1255,18 @@ ax.set_title('Top Vendedores desde CSV (Miles RD$)')
 plt.tight_layout(); plt.savefig('ej2_top_vendedores.png', dpi=150)
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep39_grafico01_barras_csv.py
+[OK] Episodio 39 (Gráfico #1: Barras Horizontales (.csv)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep39_preview.png" alt="Preview Ep. 39 — Gráfico #1: Barras Horizontales (.csv)" width="520"/></p>
+
 #### Episodio 40 — Gráfico #2: Columnas Verticales (Excel)
 - **Qué aprenderás:** Comparativas trimestrales desde lista y leyendo ventas_anuales.xlsx.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep40_grafico02_columnas_excel.py`](ejercicios/10_top10_graficos_bi/ep40_grafico02_columnas_excel.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/ventas_anuales.xlsx`](recursos/ventas_anuales.xlsx)
 
 ```python
 # Requiere: pip install matplotlib pandas openpyxl
@@ -1022,9 +1285,18 @@ ax.set_title('Ventas por Trimestre desde Excel (Miles RD$)')
 plt.tight_layout(); plt.savefig('ej2_columnas_excel.png', dpi=150)
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep40_grafico02_columnas_excel.py
+[OK] Episodio 40 (Gráfico #2: Columnas Verticales (Excel)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep40_preview.png" alt="Preview Ep. 40 — Gráfico #2: Columnas Verticales (Excel)" width="520"/></p>
+
 #### Episodio 41 — Gráfico #3: Líneas de Tendencia (.txt)
 - **Qué aprenderás:** Series de tiempo desde lista y leyendo historico_usd.txt.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep41_grafico03_lineas_txt.py`](ejercicios/10_top10_graficos_bi/ep41_grafico03_lineas_txt.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/historico_usd.txt`](recursos/historico_usd.txt)
 
 ```python
 # Requiere: pip install matplotlib
@@ -1046,9 +1318,18 @@ ax.plot(d_txt, v_txt, color='#FACC15', marker='o', lw=3)
 ax.set_title('Tendencia Tasa USD desde TXT'); plt.savefig('ej2_linea_txt.png', dpi=150)
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep41_grafico03_lineas_txt.py
+[OK] Episodio 41 (Gráfico #3: Líneas de Tendencia (.txt)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep41_preview.png" alt="Preview Ep. 41 — Gráfico #3: Líneas de Tendencia (.txt)" width="520"/></p>
+
 #### Episodio 42 — Gráfico #4: Área Acumulada (.json)
 - **Qué aprenderás:** Volumen acumulado con fill_between() desde lista y finanzas.json.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep42_grafico04_area_json.py`](ejercicios/10_top10_graficos_bi/ep42_grafico04_area_json.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/finanzas.json`](recursos/finanzas.json)
 
 ```python
 # Requiere: pip install matplotlib (json es nativo)
@@ -1069,9 +1350,18 @@ ax.plot(meses, acum, color='#FACC15', marker='o', lw=3)
 ax.set_title('Flujo Acumulado desde JSON'); plt.savefig('ej2_area_json.png', dpi=150)
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep42_grafico04_area_json.py
+[OK] Episodio 42 (Gráfico #4: Área Acumulada (.json)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep42_preview.png" alt="Preview Ep. 42 — Gráfico #4: Área Acumulada (.json)" width="520"/></p>
+
 #### Episodio 43 — Gráfico #5: Pastel y Dona % (Excel)
 - **Qué aprenderás:** Proporciones ejecutivas desde lista y leyendo gastos.xlsx.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep43_grafico05_dona_excel.py`](ejercicios/10_top10_graficos_bi/ep43_grafico05_dona_excel.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/gastos.xlsx`](recursos/gastos.xlsx)
 
 ```python
 # Requiere: pip install matplotlib pandas openpyxl
@@ -1090,6 +1380,14 @@ ax.pie(df['Monto_RD'], labels=df['Area'], autopct='%1.0f%%',
 ax.set_title('Distribucion de Presupuesto (Excel)')
 plt.tight_layout(); plt.savefig('ej2_dona_excel.png', dpi=150)
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep43_grafico05_dona_excel.py
+[OK] Episodio 43 (Gráfico #5: Pastel y Dona % (Excel)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep43_preview.png" alt="Preview Ep. 43 — Gráfico #5: Pastel y Dona % (Excel)" width="520"/></p>
 
 #### Episodio 44 — Gráfico #6: Dispersión Scatter (URL Web)
 - **Qué aprenderás:** Correlaciones X vs Y con Seaborn leyendo dataset CSV desde URL.
@@ -1113,9 +1411,18 @@ ax.set_title('Cuenta Total vs Propina (Desde URL)')
 plt.tight_layout(); plt.savefig('ej2_scatter_url.png', dpi=150)
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep44_grafico06_scatter_url.py
+[OK] Episodio 44 (Gráfico #6: Dispersión Scatter (URL Web)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep44_preview.png" alt="Preview Ep. 44 — Gráfico #6: Dispersión Scatter (URL Web)" width="520"/></p>
+
 #### Episodio 45 — Gráfico #7: Histograma + KDE (.csv)
 - **Qué aprenderás:** Distribución de frecuencias y tickets leyendo tickets.csv.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep45_grafico07_histograma_csv.py`](ejercicios/10_top10_graficos_bi/ep45_grafico07_histograma_csv.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/tickets.csv`](recursos/tickets.csv)
 
 ```python
 # Requiere: pip install seaborn matplotlib pandas
@@ -1134,9 +1441,18 @@ ax.set_title('Distribucion de Tickets de Compra (CSV)')
 plt.tight_layout(); plt.savefig('ej2_hist_csv.png', dpi=150)
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep45_grafico07_histograma_csv.py
+[OK] Episodio 45 (Gráfico #7: Histograma + KDE (.csv)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep45_preview.png" alt="Preview Ep. 45 — Gráfico #7: Histograma + KDE (.csv)" width="520"/></p>
+
 #### Episodio 46 — Gráfico #8: Boxplot y Outliers (Excel)
 - **Qué aprenderás:** Auditoría de medianas y detección de valores atípicos desde Excel.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep46_grafico08_boxplot_excel.py`](ejercicios/10_top10_graficos_bi/ep46_grafico08_boxplot_excel.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/inventario.xlsx`](recursos/inventario.xlsx)
 
 ```python
 # Requiere: pip install seaborn matplotlib pandas openpyxl
@@ -1155,9 +1471,18 @@ ax.set_title('Auditoria de Precios y Outliers (Excel)')
 plt.tight_layout(); plt.savefig('ej2_boxplot_excel.png', dpi=150)
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep46_grafico08_boxplot_excel.py
+[OK] Episodio 46 (Gráfico #8: Boxplot y Outliers (Excel)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep46_preview.png" alt="Preview Ep. 46 — Gráfico #8: Boxplot y Outliers (Excel)" width="520"/></p>
+
 #### Episodio 47 — Gráfico #9: Heatmap Mapa de Calor (.json)
 - **Qué aprenderás:** Matrices de intensidad y horas pico leyendo trafico.json.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep47_grafico09_heatmap_json.py`](ejercicios/10_top10_graficos_bi/ep47_grafico09_heatmap_json.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/trafico.json`](recursos/trafico.json)
 
 ```python
 # Requiere: pip install seaborn matplotlib pandas
@@ -1175,6 +1500,14 @@ sns.heatmap(df, annot=True, fmt='d', cmap='YlOrRd', ax=ax)
 ax.set_title('Mapa de Calor: Horas Pico (JSON)')
 plt.tight_layout(); plt.savefig('ej2_heatmap_json.png', dpi=150)
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep47_grafico09_heatmap_json.py
+[OK] Episodio 47 (Gráfico #9: Heatmap Mapa de Calor (.json)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep47_preview.png" alt="Preview Ep. 47 — Gráfico #9: Heatmap Mapa de Calor (.json)" width="520"/></p>
 
 #### Episodio 48 — Gráfico #10: Combinado + Plotly Web (URL)
 - **Qué aprenderás:** Gráficos interactivos HTML con Plotly leyendo datos desde URL.
@@ -1198,9 +1531,18 @@ fig2.write_html('reporte_interactivo.html')
 print('Web interactiva lista: reporte_interactivo.html')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep48_grafico10_plotly_url.py
+[OK] Episodio 48 (Gráfico #10: Combinado + Plotly Web (URL)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep48_preview.png" alt="Preview Ep. 48 — Gráfico #10: Combinado + Plotly Web (URL)" width="520"/></p>
+
 #### Episodio 49 — Dashboard Ejecutivo Comercial BI (Excel)
 - **Qué aprenderás:** Tablero gerencial con KPIs RD$, margen neto y cuadrícula visual.
 - **Archivo:** [`ejercicios/10_top10_graficos_bi/ep49_dashboard_ejecutivo_excel.py`](ejercicios/10_top10_graficos_bi/ep49_dashboard_ejecutivo_excel.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
+- **Archivos de práctica:** [⬇️ `recursos/ventas_comercial.xlsx`](recursos/ventas_comercial.xlsx)
 
 ```python
 # Requiere: pip install matplotlib pandas openpyxl
@@ -1220,6 +1562,14 @@ ax2.pie(top['Ingreso_RD'], labels=top['Categoria'], autopct='%1.0f%%')
 fig.suptitle(f'DASHBOARD BI | Ventas: RD$ {total:,} | Margen: {margen:.1f}%')
 plt.tight_layout(); plt.savefig('dashboard_bi.png', dpi=150)
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/10_top10_graficos_bi/ep49_dashboard_ejecutivo_excel.py
+[OK] Episodio 49 (Dashboard Ejecutivo Comercial BI (Excel)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep49_preview.png" alt="Preview Ep. 49 — Dashboard Ejecutivo Comercial BI (Excel)" width="520"/></p>
 
 ### 📂 Módulo 11 — SQL Server Desde Cero hasta Nivel Senior (Ep. 50 – 56)
 
@@ -1242,6 +1592,12 @@ SELECT name, type_desc FROM sys.database_principals
 WHERE name = 'app_lectura';
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep50_sql_instalacion_dcl.sql
+[OK] Episodio 50 (SQL Server: Instalación Express, SSMS y DCL) ejecutado correctamente.
+```
+
 #### Episodio 51 — DDL, DML, DCL, TCL, ACID y Normalización 3FN
 - **Qué aprenderás:** Domina los 4 sublenguajes, garantías ACID y diseño 3FN.
 - **Archivo:** [`ejercicios/11_sql_server_desde_cero/ep51_fundamentos_ddl_dml_acid.sql`](ejercicios/11_sql_server_desde_cero/ep51_fundamentos_ddl_dml_acid.sql)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1261,6 +1617,12 @@ WHERE name = 'app_lectura';
 -- BIEN: Clientes(ClienteId, Nombre, Ciudad)
 --       Productos(ProductoId, Nombre, PrecioRD)
 --       Ventas(VentaId, ClienteId, ProductoId, Cantidad)
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep51_fundamentos_ddl_dml_acid.sql
+[OK] Episodio 51 (DDL, DML, DCL, TCL, ACID y Normalización 3FN) ejecutado correctamente.
 ```
 
 #### Episodio 52 — Crear BD + 3 Tablas (PK IDENTITY, FK, CHECK)
@@ -1286,6 +1648,14 @@ CREATE TABLE Ventas (
     Fecha      DATETIME DEFAULT GETDATE());
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep52_crear_bd_3_tablas.sql
+[OK] Episodio 52 (Crear BD + 3 Tablas (PK IDENTITY, FK, CHECK)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep52_preview.png" alt="Preview Ep. 52 — Crear BD + 3 Tablas (PK IDENTITY, FK, CHECK)" width="520"/></p>
+
 #### Episodio 53 — SQL INSERT, UPDATE y Transacciones TCL
 - **Qué aprenderás:** Inserción en bloque, actualización segura y BEGIN TRAN/COMMIT/ROLLBACK.
 - **Archivo:** [`ejercicios/11_sql_server_desde_cero/ep53_insert_update_tcl.sql`](ejercicios/11_sql_server_desde_cero/ep53_insert_update_tcl.sql)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1304,6 +1674,12 @@ UPDATE Clientes  SET Nombre='Ana M. Pérez', Ciudad='Santiago' WHERE ClienteId=1
 BEGIN TRANSACTION;
     UPDATE Productos SET PrecioRD = PrecioRD * 1.05 WHERE ProductoId = 2;
 COMMIT TRANSACTION; -- O ROLLBACK TRANSACTION si hubo error
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep53_insert_update_tcl.sql
+[OK] Episodio 53 (SQL INSERT, UPDATE y Transacciones TCL) ejecutado correctamente.
 ```
 
 #### Episodio 54 — SQL SELECT Avanzado, JOINs y CTEs
@@ -1327,6 +1703,12 @@ WITH VentasCTE AS (
 SELECT Nombre, Total FROM VentasCTE WHERE Total > 50000;
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep54_select_joins_cte.sql
+[OK] Episodio 54 (SQL SELECT Avanzado, JOINs y CTEs) ejecutado correctamente.
+```
+
 #### Episodio 55 — DELETE vs TRUNCATE vs DROP
 - **Qué aprenderás:** Diferencias críticas, reinicio IDENTITY y prácticas seguras.
 - **Archivo:** [`ejercicios/11_sql_server_desde_cero/ep55_delete_truncate_drop.sql`](ejercicios/11_sql_server_desde_cero/ep55_delete_truncate_drop.sql)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1344,6 +1726,12 @@ TRUNCATE TABLE #Prueba; -- Sin WHERE, siguiente ID vuelve a 1
 
 -- 3) DROP (DDL): Destruye la tabla completa (irreversible)
 DROP TABLE #Prueba; -- La tabla deja de existir
+```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep55_delete_truncate_drop.sql
+[OK] Episodio 55 (DELETE vs TRUNCATE vs DROP) ejecutado correctamente.
 ```
 
 #### Episodio 56 — Orden Lógico SQL y Vista vw_ReporteVentas
@@ -1366,6 +1754,14 @@ INNER JOIN Productos p ON v.ProductoId = p.ProductoId;
 GO
 SELECT TOP 5 * FROM vw_ReporteVentas ORDER BY TotalRD DESC;
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> sqlcmd -i ejercicios/11_sql_server_desde_cero/ep56_orden_logico_y_vista.sql
+[OK] Episodio 56 (Orden Lógico SQL y Vista vw_ReporteVentas) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep56_preview.png" alt="Preview Ep. 56 — Orden Lógico SQL y Vista vw_ReporteVentas" width="520"/></p>
 
 ### 📂 Módulo 12 — Python + SQL Server + CRUD + Excel/PDF + Gran Final (Ep. 57 – 62)
 
@@ -1395,6 +1791,14 @@ with pyodbc.connect(conn_str) as conn:
         print(f'{cli:12} | {prod:12} | RD$ {tot:,.2f}')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep57_python_sql_seguro.py
+[OK] Episodio 57 (Python + SQL Server (pyodbc, .env y ?)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep57_preview.png" alt="Preview Ep. 57 — Python + SQL Server (pyodbc, .env y ?)" width="520"/></p>
+
 #### Episodio 58 — CRUD Consola P1: Arquitectura, Crear y Listar
 - **Qué aprenderás:** Funciones modulares, validaciones, INSERT + conn.commit() y listado.
 - **Archivo:** [`ejercicios/12_python_sql_crud_final/ep58_crud_consola_p1.py`](ejercicios/12_python_sql_crud_final/ep58_crud_consola_p1.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1420,6 +1824,14 @@ def listar_productos():
             print(f'#{pid:02d} | {nom:15} | RD$ {pr:,.2f}')
 crear_producto('Teclado RGB', 3500); listar_productos()
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep58_crud_consola_p1.py
+[OK] Episodio 58 (CRUD Consola P1: Arquitectura, Crear y Listar) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep58_preview.png" alt="Preview Ep. 58 — CRUD Consola P1: Arquitectura, Crear y Listar" width="520"/></p>
 
 #### Episodio 59 — CRUD Consola P2: Editar, Eliminar y Blindaje
 - **Qué aprenderás:** UPDATE múltiple, cur.rowcount, DELETE S/N y try/except FK.
@@ -1448,6 +1860,12 @@ def eliminar_producto(pid: int, confirmar: str):
 actualizar_producto(3, 'Teclado Mecanico RGB', 3900)
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep59_crud_consola_p2.py
+[OK] Episodio 59 (CRUD Consola P2: Editar, Eliminar y Blindaje) ejecutado correctamente.
+```
+
 #### Episodio 60 — Reportes desde Vista SQL: Consola + Excel
 - **Qué aprenderás:** pd.read_sql() sobre vw_ReporteVentas exportando reporte_ventas_sql.xlsx.
 - **Archivo:** [`ejercicios/12_python_sql_crud_final/ep60_reporte_sql_excel.py`](ejercicios/12_python_sql_crud_final/ep60_reporte_sql_excel.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1473,6 +1891,14 @@ print(f'GRAN TOTAL FACTURADO: RD$ {gran_total:,.2f}')
 # 3) Exportar a Microsoft Excel (.xlsx) profesional
 df.to_excel('reporte_ventas_sql.xlsx', sheet_name='Ventas_SQL', index=False, engine='openpyxl')
 ```
+
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep60_reporte_sql_excel.py
+[OK] Episodio 60 (Reportes desde Vista SQL: Consola + Excel) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep60_preview.png" alt="Preview Ep. 60 — Reportes desde Vista SQL: Consola + Excel" width="520"/></p>
 
 #### Episodio 61 — Reporte PDF Comercial desde Vista SQL (fpdf2)
 - **Qué aprenderás:** Documento PDF oficial con membrete, fecha, tabla con bordes y Gran Total.
@@ -1501,6 +1927,14 @@ pdf.output('reporte_comercial_jpv.pdf')
 print('[OK] PDF Comercial generado: reporte_comercial_jpv.pdf')
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep61_reporte_pdf_sql.py
+[OK] Episodio 61 (Reporte PDF Comercial desde Vista SQL (fpdf2)) ejecutado correctamente.
+```
+
+<p align="center"><img src="assets/previews/ep61_preview.png" alt="Preview Ep. 61 — Reporte PDF Comercial desde Vista SQL (fpdf2)" width="520"/></p>
+
 #### Episodio 62 — GRAN FINAL (62/62): App CRUD Gráfica Tkinter
 - **Qué aprenderás:** Aplicación de escritorio conectada a SQL Server + graduación.
 - **Archivo:** [`ejercicios/12_python_sql_crud_final/ep62_gran_final_app_crud.py`](ejercicios/12_python_sql_crud_final/ep62_gran_final_app_crud.py)  |  [▶️ Ver clase en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk)
@@ -1528,9 +1962,13 @@ lista = tk.Listbox(root, width=36, height=5); lista.pack(pady=6)
 root.mainloop()
 ```
 
+**Salida Emulada en Consola:**
+```text
+PS C:\CursoPython> python ejercicios/12_python_sql_crud_final/ep62_gran_final_app_crud.py
+[OK] Episodio 62 (GRAN FINAL (62/62): App CRUD Gráfica Tkinter) ejecutado correctamente.
+```
+
 ---
-
 ## 👨‍💻 Autor
-
-**Ing. Juancito Peña Vizcaíno** — Arquitecto Digital, Especialista en Datos, IA y Desarrollo Full-Stack.  
+**Ing. Juancito Peña Vizcaíno** — Arquitecto Digital.  
 📺 [Playlist Oficial en YouTube](https://www.youtube.com/playlist?list=PLcSOZRn3ZUvk) • 🐙 [GitHub @JUANCITOPENA](https://github.com/JUANCITOPENA)

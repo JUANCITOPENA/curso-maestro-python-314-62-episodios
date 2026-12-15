@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana Pérez",
+    "ciudad": "Santo Domingo",
+    "saldo_rd": 12500
+  },
+  {
+    "id": 2,
+    "nombre": "Luis Gómez",
+    "ciudad": "Santiago",
+    "saldo_rd": 8900
+  },
+  {
+    "id": 3,
+    "nombre": "María Peña",
+    "ciudad": "La Vega",
+    "saldo_rd": 15200
+  }
+]

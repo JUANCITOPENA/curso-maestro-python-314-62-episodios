@@ -1,0 +1,17 @@
+[
+  {
+    "titulo": "A Light in the Attic",
+    "precio": 51.77,
+    "stock": "En Stock"
+  },
+  {
+    "titulo": "Tipping the Velvet",
+    "precio": 53.74,
+    "stock": "En Stock"
+  },
+  {
+    "titulo": "Soumission",
+    "precio": 50.1,
+    "stock": "En Stock"
+  }
+]

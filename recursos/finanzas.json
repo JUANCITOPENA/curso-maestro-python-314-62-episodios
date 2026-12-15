@@ -1,0 +1,22 @@
+[
+  {
+    "mes": "Ene",
+    "acumulado": 150
+  },
+  {
+    "mes": "Feb",
+    "acumulado": 220
+  },
+  {
+    "mes": "Mar",
+    "acumulado": 310
+  },
+  {
+    "mes": "Abr",
+    "acumulado": 410
+  },
+  {
+    "mes": "May",
+    "acumulado": 540
+  }
+]
