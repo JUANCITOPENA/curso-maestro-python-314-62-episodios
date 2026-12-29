@@ -1,9 +1,0 @@
-🤯 SQL NO se ejecuta de arriba hacia abajo: El orden lógico real + Vistas
-
-Descubre por qué WHERE va antes que SELECT y crea una Vista Comercial lista para conectar a Python y Power BI.
-
-💾 Guárdalo, esto cambia cómo escribes SQL.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#OrdenLogicoSQL #VistasSQL #SQLServer #BusinessIntelligence #SQL #Data

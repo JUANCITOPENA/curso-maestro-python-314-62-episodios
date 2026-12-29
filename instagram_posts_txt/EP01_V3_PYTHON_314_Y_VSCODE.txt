@@ -1,9 +1,0 @@
-🚨 ¡No empieces a programar sin instalar ESTO en 2026! (Python 3.14 + VS Code)
-
-El 90% falla en el día 1 por configurar mal su entorno. Aquí lo dejas listo en 60 segundos.
-
-👇 Comenta "PYTHON" si arrancas este curso de 62 episodios conmigo y guarda este Reel.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Python #VSCode #AprenderAProgramar #Programacion #DesarrolloSoftware #TechLatam #Codigo

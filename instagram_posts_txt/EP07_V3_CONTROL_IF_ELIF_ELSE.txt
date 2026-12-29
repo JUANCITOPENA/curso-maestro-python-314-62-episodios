@@ -1,9 +1,0 @@
-🚀 Dale "cerebro" a tu código con if, elif y else
-
-Deja de escribir programas planos y haz que tu código tome decisiones inteligentes en tiempo real.
-
-💾 Guárdalo en tu carpeta de estudio y comenta "EP07" para seguir la serie.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Python #IfElse #EstructurasDeControl #Programacion #CursoGratis #DevCommunity

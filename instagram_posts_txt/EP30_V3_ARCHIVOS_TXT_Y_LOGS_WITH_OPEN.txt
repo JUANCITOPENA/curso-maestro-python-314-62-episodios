@@ -1,9 +1,0 @@
-📄 Deja de perder datos al cerrar tu programa: Archivos TXT y Logs con with open
-
-Aprende a leer, escribir y guardar registros profesionales sin dejar archivos abiertos en memoria.
-
-💾 Guárdalo para tus próximos scripts de automatización.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#ArchivosPython #Automatizacion #Python #Logs #Programacion #DevTips

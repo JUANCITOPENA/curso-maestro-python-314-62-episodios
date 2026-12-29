@@ -1,9 +1,0 @@
-⚡ Domina JOINs y CTEs en SQL Server y escribe consultas de Senior
-
-Deja de sufrir con subconsultas ilegibles: usa INNER/LEFT JOIN y WITH (CTE) para análisis limpios y rápidos.
-
-💾 Guárdalo en tu biblioteca SQL.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#SQLAvanzado #Joins #CTE #SQLServer #AnalisisDeDatos #DataAnalytics

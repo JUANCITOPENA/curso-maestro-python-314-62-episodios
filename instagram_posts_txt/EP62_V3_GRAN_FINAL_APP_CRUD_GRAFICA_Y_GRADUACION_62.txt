@@ -1,9 +1,0 @@
-🎓 ¡GRAN FINAL! App CRUD Gráfica con Python + SQL Server (62/62 Completados)
-
-De 0 a construir una aplicación de escritorio real conectada a SQL Server con reportes y gráficos.
-
-🏆 Si llegaste hasta aquí, comenta "GRADUADO 62/62" y comparte este logro.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#CursoPython #Graduacion #PythonGUI #SQLServer #FullStackPython #PortafolioDev #Programacion

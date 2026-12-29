@@ -1,9 +1,0 @@
-⚠️ El error #1 que rompe los programas de principiantes en Python
-
-Todo lo que entra por input() es texto... ¡y por eso te da error al sumar! Aprende a convertir datos como un pro.
-
-🔥 Comenta "LISTO" si ya te había pasado este bug.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#PythonTips #ErroresDeProgramacion #InputPython #Coding #Programadores #CursoPython

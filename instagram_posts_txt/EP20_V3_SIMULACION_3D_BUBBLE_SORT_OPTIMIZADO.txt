@@ -1,9 +1,0 @@
-🫧 Bubble Sort en 3D: ¿El peor algoritmo o el mejor para aprender?
-
-Mira cómo "flotan" los valores más grandes en 3D y cómo optimizarlo para que no haga pasadas innecesarias.
-
-💾 Guárdalo y comparte con tu grupo de estudio.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#BubbleSort #Algoritmos3D #Ordenamiento #Python #Programacion #EstudiantesDeSistemas

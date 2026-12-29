@@ -1,9 +1,0 @@
-🚨 Caza valores atípicos (Outliers) al instante con Boxplot en Python
-
-Los outliers arruinan tus promedios y modelos. Aprende a detectarlos visualmente desde Excel con diagramas de caja.
-
-💾 Guárdalo, es clave en Data Science.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Boxplot #Outliers #DataScience #Python #AnalisisDeDatos #Estadistica

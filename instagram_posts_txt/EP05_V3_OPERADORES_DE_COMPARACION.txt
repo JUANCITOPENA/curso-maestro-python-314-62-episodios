@@ -1,9 +1,0 @@
-🧠 Así "piensa" y compara decisiones Python (¡Deja de confundir = con ==!)
-
-Un solo signo de igual puede arruinar tu código entero. Domina los operadores de comparación hoy mismo.
-
-🔖 Guarda este Reel y etiquétale esto a tu amigo que siempre confunde = y ==.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#PythonBasico #LogicaDeProgramacion #Programacion #TipsDeCodigo #Tech #AprenderPython

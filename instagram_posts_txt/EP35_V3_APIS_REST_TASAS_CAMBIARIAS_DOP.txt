@@ -1,9 +1,0 @@
-💵 Automatiza las tasas de cambio (USD/EUR a DOP) en vivo con Python
-
-Conecta Python a una API de divisas y calcula conversiones actualizadas al instante para negocios reales.
-
-🔥 Guárdalo y compártelo con emprendedores y devs.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#TasasDeCambio #Python #APIRest #Finanzas #Automatizacion #TechRD #Programacion

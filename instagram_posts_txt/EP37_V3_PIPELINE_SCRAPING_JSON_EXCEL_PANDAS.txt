@@ -1,9 +1,0 @@
-⚙️ Pipeline REAL: De Web Scraping a JSON y Excel automático con Pandas
-
-Esto ya es Ingeniería de Datos real: extrae, limpia y exporta un reporte listo para gerencia con un solo script.
-
-💾 Guárdalo para tu portafolio.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#DataPipeline #IngenieriaDeDatos #WebScraping #Pandas #Python #PortafolioTech

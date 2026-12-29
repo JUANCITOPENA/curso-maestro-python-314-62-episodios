@@ -1,9 +1,0 @@
-😱 ¡Deja de hacer 10 if anidados! Usa match-case en Python moderno
-
-Tu código se ve sucio cuando anidas demasiados if. Descubre match-case y programa como un Senior.
-
-👇 ¿Team if-elif o Team match-case? Te leo.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#CleanCode #PythonModerno #MatchCase #Programacion #SeniorDev #TipsPython

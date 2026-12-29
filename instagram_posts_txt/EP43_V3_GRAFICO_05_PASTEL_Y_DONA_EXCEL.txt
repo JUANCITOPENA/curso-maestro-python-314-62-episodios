@@ -1,9 +1,0 @@
-🍩 ¡Deja de arruinar gráficos de pastel! Haz Donas ejecutivas en Python
-
-Cuándo sí y cuándo NO usar pastel o dona, y cómo crearlos desde Excel con diseño limpio y profesional.
-
-🔥 Comenta "DONA" si prefieres el gráfico de dona.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#GraficoDeDona #DataViz #Python #Excel #BusinessIntelligence #Storytelling

@@ -1,9 +1,0 @@
-🌐 ¿Qué es una API REST y cómo conectarte desde Python en 5 líneas?
-
-GET, POST, Status Codes y JSON explicados sin rodeos para que conectes tu código con el mundo real.
-
-💾 Guarda este Reel, es oro puro.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#APIRest #Python #Backend #RequestsPython #DesarrolloWeb #Programacion

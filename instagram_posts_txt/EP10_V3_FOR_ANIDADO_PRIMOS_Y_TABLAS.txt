@@ -1,9 +1,0 @@
-🧩 El ejercicio de entrevista técnica que el 70% falla: Bucles anidados y Primos
-
-Tablas de multiplicar y números primos en segundos. Así es como realmente entrenas tu lógica algorítmica.
-
-👇 ¿Podrías programarlo sin mirar? Comenta "RETO ACEPTADO".
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Algoritmos #EntrevistaTecnica #Python #Logica #Programacion #CodingInterview

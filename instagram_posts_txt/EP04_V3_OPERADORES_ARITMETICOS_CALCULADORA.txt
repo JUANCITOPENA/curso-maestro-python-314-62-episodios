@@ -1,9 +1,0 @@
-🔥 Crea tu primera Calculadora en Python en menos de 1 minuto
-
-Domina +, -, *, /, //, % y ** construyendo algo real desde ya. ¿Sabías para qué sirve el operador %?
-
-👇 Déjalo en los comentarios y guarda este video.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#CalculadoraPython #Python3 #ProgramacionFacil #DesarrolloDeSoftware #ReelsTech #Codigo

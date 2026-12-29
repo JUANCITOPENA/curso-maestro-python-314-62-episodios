@@ -1,9 +1,0 @@
-🧩 Abstracción y Clases ABC: Cómo diseñan software los Arquitectos
-
-Crea contratos obligatorios en tu código usando ABC y @abstractmethod para evitar errores en equipos grandes.
-
-💾 Guárdalo para subir de nivel.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#ArquitecturaDeSoftware #Abstraccion #POO #PythonAvanzado #Tech #DevSenior

@@ -1,9 +1,0 @@
-🤯 Reduce 6 líneas de código a UNA SOLA con List Comprehensions
-
-Así escriben código los programadores que ganan bien en Python. Además, domina matrices 2D sin enredarte.
-
-🔥 Comenta "BRUTAL" si no conocías este truco.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#ListComprehension #Pythonic #PythonAvanzado #CleanCode #Programadores #Codigo

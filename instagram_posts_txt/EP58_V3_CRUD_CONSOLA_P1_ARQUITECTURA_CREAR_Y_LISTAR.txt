@@ -1,9 +1,0 @@
-💻 Construye un sistema CRUD real en Python + SQL Server (Parte 1)
-
-Arquitectura limpia en consola: crea registros con consultas parametrizadas (cero SQL Injection) y lístalos en vivo.
-
-🔥 Guarda este proyecto para tu GitHub.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#CRUD #Python #SQLServer #ProyectoReal #DesarrolloSoftware #GitHub

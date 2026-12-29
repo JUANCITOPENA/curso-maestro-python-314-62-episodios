@@ -1,9 +1,0 @@
-🔒 ¡Protege tus datos! Deja de usar getters/setters estilo Java en Python
-
-En Python profesional se usa @property para encapsular y validar atributos con elegancia.
-
-🔥 Guarda este Reel y mejora tu código hoy mismo.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Encapsulamiento #Pythonic #PropertyPython #POO #CleanCode #Programadores

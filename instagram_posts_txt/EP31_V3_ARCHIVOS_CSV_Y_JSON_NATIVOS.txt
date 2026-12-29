@@ -1,9 +1,0 @@
-📦 Domina CSV y JSON en Python sin instalar NADA externo
-
-El 80% de los datos del mundo viven en CSV y JSON. Aprende a procesarlos de forma nativa en segundos.
-
-👇 ¿Con cuál trabajas más: CSV o JSON?
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#JSON #CSV #Python #DataEngineering #Programacion #Automatizacion

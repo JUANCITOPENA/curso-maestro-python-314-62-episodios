@@ -1,9 +1,0 @@
-🛑 ¡Cuidado con el bucle infinito! Domina while, break y continue
-
-Aprende a controlar ciclos sin colgar tu PC y cómo simular un do-while en Python como un experto.
-
-💾 Guárdalo antes de tu próximo examen o proyecto.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#BucleWhile #PythonTips #Programacion #DesarrolloSoftware #TechReels #AprenderPython

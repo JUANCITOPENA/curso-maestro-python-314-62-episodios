@@ -1,9 +1,0 @@
-🏗️ Si no sabes POO, no podrás trabajar en proyectos reales (Clases y Objetos)
-
-Aprende Programación Orientada a Objetos en Python sin dolor de cabeza: clases, __init__, self y objetos reales.
-
-👇 Comenta "POO" si quieres dominar este bloque.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#POO #OOP #Python #ProgramacionOrientadaAObjetos #DesarrolloSoftware #Coding

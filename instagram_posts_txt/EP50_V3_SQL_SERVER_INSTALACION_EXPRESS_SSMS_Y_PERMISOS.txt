@@ -1,9 +1,0 @@
-🗄️ Instala SQL Server Express + SSMS SIN errores en 2026 (Paso a paso)
-
-Arrancamos el bloque de Bases de Datos Enterprise: deja SQL Server y permisos configurados correctamente a la primera.
-
-💾 Guárdalo para cuando formatees tu PC.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#SQLServer #SSMS #BasesDeDatos #SQL #Backend #IngenieriaDeDatos

@@ -1,9 +1,0 @@
-🔥 Gráfico #9: Mapas de Calor (Heatmaps) en Python que parecen de revista
-
-Visualiza matrices y patrones complejos con colores inteligentes leyendo datos desde JSON.
-
-👀 ¿Te gustaría usar esto en tu trabajo? Comenta "HEATMAP".
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Heatmap #Seaborn #DataViz #Python #AnalisisDeDatos #DataScience

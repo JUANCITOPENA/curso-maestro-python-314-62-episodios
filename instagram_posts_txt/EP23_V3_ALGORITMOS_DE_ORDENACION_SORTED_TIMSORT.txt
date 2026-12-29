@@ -1,9 +1,0 @@
-🤯 El algoritmo SECRETO que usa Python por dentro: TimSort (sorted())
-
-No reinventes la rueda en producción: descubre cómo funciona TimSort y cómo ordenar diccionarios complejos con key=lambda.
-
-💾 Guarda este tip de oro.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#TimSort #PythonPro #Algoritmos #SortedPython #DesarrolloSoftware #Programacion

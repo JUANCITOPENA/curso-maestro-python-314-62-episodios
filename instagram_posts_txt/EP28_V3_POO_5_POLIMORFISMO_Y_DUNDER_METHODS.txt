@@ -1,9 +1,0 @@
-✨ La "magia" de Python: Polimorfismo y Dunder Methods (__str__, __eq__)
-
-Haz que tus propios objetos funcionen con print(), + y len() como si fueran nativos de Python.
-
-🤯 Guarda este Reel porque esto impresiona en cualquier entrevista.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Polimorfismo #DunderMethods #PythonPro #POO #Programacion #CodingReels

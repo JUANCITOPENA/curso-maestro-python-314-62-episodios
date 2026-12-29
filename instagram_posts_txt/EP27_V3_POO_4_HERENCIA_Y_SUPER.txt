@@ -1,9 +1,0 @@
-🧬 Reutiliza código como un experto con Herencia y super() en Python
-
-No repitas atributos ni métodos entre clases. Aprende cómo heredar comportamiento limpiamente con super().
-
-👇 ¿Ya usabas super() correctamente? Comenta.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#HerenciaPOO #Python #Programacion #SoftwareDesign #AprenderPython #Codigo

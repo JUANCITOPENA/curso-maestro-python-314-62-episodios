@@ -1,9 +1,0 @@
-⏱️ ¿Por qué tu código es LENTO? Notación Big O explicada sin matemática aburrida
-
-La diferencia entre que tu app tarde 1 milisegundo o 10 horas está en Big O. Tema obligado en Google, Meta y Amazon.
-
-💾 Guárdalo para tu próxima entrevista técnica.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#BigO #Algoritmos #EntrevistasTech #CienciasDeLaComputacion #Python #Programacion

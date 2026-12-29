@@ -1,9 +1,0 @@
-🏔️ Gráfico #4: Gráfico de Área Acumulada desde JSON (Impacto visual puro)
-
-Muestra volumen y crecimiento acumulado de forma elegante leyendo datos directamente desde JSON.
-
-👇 ¿Conocías cuándo usar área en vez de líneas?
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#GraficoDeArea #JSON #Python #DataScience #VisualizacionDeDatos #Analytics

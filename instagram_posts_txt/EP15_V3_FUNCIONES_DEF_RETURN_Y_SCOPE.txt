@@ -1,9 +1,0 @@
-🧱 Deja de copiar y pegar código: Domina Funciones y Scope en Python
-
-def, return y por qué tus variables "desaparecen" fuera de una función explicado en 60 segundos.
-
-💾 Guárdalo y etiqueta a quien todavía escribe todo en un solo bloque.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#FuncionesPython #ProgramacionModular #Python #AprenderAProgramar #DevLife #Tech

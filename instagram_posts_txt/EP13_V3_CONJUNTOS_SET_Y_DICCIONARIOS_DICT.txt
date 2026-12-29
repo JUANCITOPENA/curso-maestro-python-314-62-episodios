@@ -1,9 +1,0 @@
-🚀 Elimina duplicados en 1 línea y busca datos al instante (set y dict)
-
-Los diccionarios y conjuntos son el arma secreta de los desarrolladores Python más rápidos.
-
-🔖 Guarda este Reel porque lo vas a usar en el 99% de tus proyectos.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#DiccionariosPython #SetsPython #PythonPro #EstructurasDeDatos #Programacion #Tech

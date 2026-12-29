@@ -1,9 +1,0 @@
-⚡ El secreto de la lógica de programación: and, or y not explicados FÁCIL
-
-Si dominas estas 3 palabras, puedes construir cualquier regla de negocio. ¿Qué devuelve True and not False?
-
-👇 Responde en comentarios sin ejecutarlo.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#LogicaDeProgramacion #PythonTips #OperadoresLogicos #Programadores #CodingChallenge #Tech

@@ -1,9 +1,0 @@
-📊 Exporta reportes de SQL Server directo a Excel con 1 clic en Python
-
-Conectamos nuestra Vista Comercial de SQL Server a Python para generar reportes ejecutivos en consola y Excel automáticamente.
-
-🔥 Comenta "REPORTE" si te ahorra horas.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#ReportesAutomaticos #Python #SQLServer #Excel #BusinessIntelligence #Automatizacion

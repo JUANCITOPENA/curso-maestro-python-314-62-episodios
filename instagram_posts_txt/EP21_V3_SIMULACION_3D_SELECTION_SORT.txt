@@ -1,9 +1,0 @@
-🎯 Selection Sort en 3D: Menos intercambios, pura precisión visual
-
-Entiende en segundos cómo Selection Sort busca siempre el mínimo y lo coloca en su lugar exacto.
-
-👇 ¿Prefieres Bubble Sort o Selection Sort? Te leo.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#SelectionSort #Algoritmos #Simulacion3D #Python #Programacion #Tech

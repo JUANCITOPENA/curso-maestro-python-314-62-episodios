@@ -1,9 +1,0 @@
-📊 ¡Adiós trabajo manual en Excel! Automatízalo con Python, Pandas y OpenPyXL
-
-Lee, transforma y genera reportes de Excel en segundos mientras otros tardan horas.
-
-🔥 Etiqueta a tu compañero de oficina que vive atrapado en Excel.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#ExcelConPython #Pandas #OpenPyXL #Automatizacion #AnalisisDeDatos #Python

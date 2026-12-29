@@ -1,9 +1,0 @@
-🏆 Principios SOLID en 60 segundos: El estándar que exigen las empresas Top
-
-Aprende por qué "Composición sobre Herencia" y los 5 principios SOLID hacen tu código mantenible y escalable.
-
-🔥 Comenta "SOLID" si quieres más arquitectura.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#PrincipiosSOLID #ArquitecturaSoftware #CleanCode #Python #SeniorDeveloper #Tech

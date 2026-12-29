@@ -1,9 +1,0 @@
-🏗️ Diseña una Base de Datos profesional en SQL Server (PK, FK e Integridad)
-
-Creamos 3 tablas relacionales reales con llaves primarias, foráneas e integridad referencial desde cero.
-
-👇 Comenta "SQL" si estás haciendo el proyecto completo.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#SQLServer #ModeladoDeDatos #PrimaryKey #ForeignKey #BasesDeDatos #Backend

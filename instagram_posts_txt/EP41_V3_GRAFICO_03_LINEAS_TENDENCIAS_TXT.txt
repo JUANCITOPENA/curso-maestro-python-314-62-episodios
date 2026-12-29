@@ -1,9 +1,0 @@
-📉 Gráfico #3: Detecta tendencias ocultas con Gráficos de Líneas en Python
-
-Ideal para ventas, tráfico y series de tiempo. Aquí leemos datos desde TXT y revelamos la historia detrás de los números.
-
-💾 Guárdalo en tu colección.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#SeriesDeTiempo #Tendencias #DataViz #Python #AnalisisDeDatos #Tech

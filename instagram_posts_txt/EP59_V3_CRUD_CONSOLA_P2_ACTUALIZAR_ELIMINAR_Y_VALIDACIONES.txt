@@ -1,9 +1,0 @@
-🛠️ CRUD Profesional en Python + SQL Server (Parte 2: Actualizar y Eliminar)
-
-Validaciones estrictas, actualización segura y eliminación controlada para que tu app no falle ante ningún usuario.
-
-💾 Guárdalo y sígueme para los reportes.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#PythonProject #CRUD #SQLServer #CleanCode #Programacion #Backend

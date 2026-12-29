@@ -1,9 +1,0 @@
-🔁 Automatiza 1,000 tareas en 3 líneas de código con el bucle for
-
-Si sigues repitiendo código a mano, necesitas ver esto YA. Domina for y range() de una vez por todas.
-
-🔥 Guarda este Reel y compártelo con alguien que esté aprendiendo Python.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#BucleFor #Automatizacion #Python #Programacion #AprenderAProgramar #CodigoLimpio

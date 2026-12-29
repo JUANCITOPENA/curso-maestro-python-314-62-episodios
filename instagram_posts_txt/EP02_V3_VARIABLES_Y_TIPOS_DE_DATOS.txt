@@ -1,9 +1,0 @@
-🤯 Si NO entiendes esto, NUNCA dominarás Python (Variables y Tipos)
-
-La base de todo software profesional explicada sin relleno. ¿Sabes diferenciar int, float, str y bool sin dudar?
-
-💾 Guárdalo para repasar y comenta cuál te costó más al inicio.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#PythonDesdecero #VariablesPython #Programacion #CodingReels #DevLife #AprenderPython

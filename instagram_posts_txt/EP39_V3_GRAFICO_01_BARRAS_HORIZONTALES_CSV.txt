@@ -1,9 +1,0 @@
-📊 Gráfico #1: Barras Horizontales desde CSV (El favorito de los rankings)
-
-Cuando tienes etiquetas largas, las barras horizontales ganan siempre. Aprende a diseñarlo limpio y ejecutivo.
-
-💾 Guárdalo para tus reportes.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#GraficosPython #DataViz #CSV #AnalisisDeDatos #Python #StorytellingConDatos

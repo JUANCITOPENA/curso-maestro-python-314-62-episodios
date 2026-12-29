@@ -1,9 +1,0 @@
-⏪ ¡Nunca hagas un UPDATE sin BEGIN TRAN! Transacciones en SQL Server
-
-Aprende INSERT, UPDATE, COMMIT y ROLLBACK para salvar tu empleo cuando te equivoques en producción.
-
-😱 Etiqueta al que hizo un UPDATE sin WHERE.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#SQLTips #TransaccionesSQL #SQLServer #Rollback #BasesDeDatos #DevHumor

@@ -1,9 +1,0 @@
-🎨 Convierte números aburridos en gráficos de alto impacto con Python
-
-Arrancamos el módulo de DataViz: instala Matplotlib/Seaborn y entiende la anatomía de un gráfico profesional.
-
-👇 Comenta "DATAVIZ" si amas el análisis de datos.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#DataViz #AnalisisDeDatos #Matplotlib #Python #DataAnalytics #BusinessIntelligence

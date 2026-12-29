@@ -1,9 +1,0 @@
-🏆 Crea un Dashboard Ejecutivo Comercial 100% en Python (Nivel BI)
-
-Unimos KPIs, múltiples gráficos y datos de Excel en un tablero gerencial listo para presentar en junta directiva.
-
-👇 Comenta "DASHBOARD" si quieres construir el tuyo.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Dashboard #BusinessIntelligence #Python #DataAnalytics #KPIs #PortafolioData

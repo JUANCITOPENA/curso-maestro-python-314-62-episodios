@@ -1,9 +1,0 @@
-🕷️ Extrae datos de cualquier web con Python (Web Scraping Ético)
-
-Aprende a usar BeautifulSoup respetando robots.txt para recolectar información pública automáticamente.
-
-👇 ¿Qué página te gustaría scrapear? Comenta abajo.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#WebScraping #BeautifulSoup #Python #DataScience #Automatizacion #Programacion

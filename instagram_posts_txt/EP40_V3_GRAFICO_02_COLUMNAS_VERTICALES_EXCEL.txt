@@ -1,9 +1,0 @@
-📈 Gráfico #2: Columnas Verticales desde Excel listas para presentación
-
-Conecta un archivo Excel a Python y genera comparativas visuales con etiquetas claras y cero ruido visual.
-
-🔥 Dale like si usas Excel todos los días.
-
-🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
-
-#Excel #Python #DataAnalytics #VisualizacionDeDatos #Matplotlib #BI
