@@ -1,0 +1,15 @@
+VIDEO: EP02_V3_VARIABLES_Y_TIPOS_DE_DATOS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🤯 Si NO entiendes esto, NUNCA dominarás Python (Variables y Tipos)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+La base de todo software profesional explicada sin relleno. ¿Sabes diferenciar int, float, str y bool sin dudar?
+
+💾 Guárdalo para repasar y comenta cuál te costó más al inicio.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonDesdecero #VariablesPython #Programacion #CodingReels #DevLife #AprenderPython

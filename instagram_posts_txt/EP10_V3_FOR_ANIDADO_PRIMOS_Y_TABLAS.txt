@@ -1,0 +1,15 @@
+VIDEO: EP10_V3_FOR_ANIDADO_PRIMOS_Y_TABLAS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧩 El ejercicio de entrevista técnica que el 70% falla: Bucles anidados y Primos
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Tablas de multiplicar y números primos en segundos. Así es como realmente entrenas tu lógica algorítmica.
+
+👇 ¿Podrías programarlo sin mirar? Comenta "RETO ACEPTADO".
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Algoritmos #EntrevistaTecnica #Python #Logica #Programacion #CodingInterview

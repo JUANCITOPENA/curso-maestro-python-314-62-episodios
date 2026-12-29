@@ -1,0 +1,15 @@
+VIDEO: EP27_V3_POO_4_HERENCIA_Y_SUPER.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧬 Reutiliza código como un experto con Herencia y super() en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+No repitas atributos ni métodos entre clases. Aprende cómo heredar comportamiento limpiamente con super().
+
+👇 ¿Ya usabas super() correctamente? Comenta.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#HerenciaPOO #Python #Programacion #SoftwareDesign #AprenderPython #Codigo

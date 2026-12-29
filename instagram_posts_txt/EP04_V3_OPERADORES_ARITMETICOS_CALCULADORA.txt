@@ -1,0 +1,15 @@
+VIDEO: EP04_V3_OPERADORES_ARITMETICOS_CALCULADORA.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔥 Crea tu primera Calculadora en Python en menos de 1 minuto
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Domina +, -, *, /, //, % y ** construyendo algo real desde ya. ¿Sabías para qué sirve el operador %?
+
+👇 Déjalo en los comentarios y guarda este video.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#CalculadoraPython #Python3 #ProgramacionFacil #DesarrolloDeSoftware #ReelsTech #Codigo

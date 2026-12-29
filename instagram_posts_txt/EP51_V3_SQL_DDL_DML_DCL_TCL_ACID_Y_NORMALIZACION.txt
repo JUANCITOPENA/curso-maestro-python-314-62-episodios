@@ -1,0 +1,15 @@
+VIDEO: EP51_V3_SQL_DDL_DML_DCL_TCL_ACID_Y_NORMALIZACION.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧠 Todo lo que te preguntan en entrevistas de SQL en 1 solo video (ACID, DDL, DML)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Domina DDL, DML, DCL, TCL, propiedades ACID y Normalización sin memorizar definiciones aburridas.
+
+🔥 Guarda este Reel antes de tu próxima entrevista.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SQL #EntrevistaSQL #BasesDeDatos #ACID #Normalizacion #DataEngineering

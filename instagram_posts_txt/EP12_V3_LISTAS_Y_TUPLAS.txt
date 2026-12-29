@@ -1,0 +1,15 @@
+VIDEO: EP12_V3_LISTAS_Y_TUPLAS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚖️ ¿Lista o Tupla en Python? Si eliges mal, pierdes rendimiento
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Ambas guardan datos, pero una puede cambiarse y la otra protege tu información. Descubre cuándo usar cada una.
+
+👇 Comenta "LISTA" o "TUPLA" según la que más usas.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#EstructurasDeDatos #ListasPython #Tuplas #Python #Programacion #DevTips

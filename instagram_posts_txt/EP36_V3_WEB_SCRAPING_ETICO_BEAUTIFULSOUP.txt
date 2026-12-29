@@ -1,0 +1,15 @@
+VIDEO: EP36_V3_WEB_SCRAPING_ETICO_BEAUTIFULSOUP.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🕷️ Extrae datos de cualquier web con Python (Web Scraping Ético)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende a usar BeautifulSoup respetando robots.txt para recolectar información pública automáticamente.
+
+👇 ¿Qué página te gustaría scrapear? Comenta abajo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#WebScraping #BeautifulSoup #Python #DataScience #Automatizacion #Programacion

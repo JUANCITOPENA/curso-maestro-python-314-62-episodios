@@ -1,0 +1,15 @@
+VIDEO: EP49_V3_DASHBOARD_EJECUTIVO_COMERCIAL_EXCEL_BI.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🏆 Crea un Dashboard Ejecutivo Comercial 100% en Python (Nivel BI)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Unimos KPIs, múltiples gráficos y datos de Excel en un tablero gerencial listo para presentar en junta directiva.
+
+👇 Comenta "DASHBOARD" si quieres construir el tuyo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Dashboard #BusinessIntelligence #Python #DataAnalytics #KPIs #PortafolioData

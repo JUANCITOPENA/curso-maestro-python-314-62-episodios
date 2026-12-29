@@ -1,0 +1,15 @@
+VIDEO: EP61_V3_REPORTE_PDF_COMERCIAL_DESDE_VISTA_SQL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📑 Genera Reportes PDF Comerciales automáticos desde SQL Server con Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Olvídate de diseñar PDFs a mano: extrae datos en vivo de tu base de datos y genera un PDF profesional listo para enviar al cliente.
+
+💾 Guárdalo para tus proyectos freelance.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PDFConPython #Automatizacion #SQLServer #Python #FreelanceTech #DesarrolloSoftware

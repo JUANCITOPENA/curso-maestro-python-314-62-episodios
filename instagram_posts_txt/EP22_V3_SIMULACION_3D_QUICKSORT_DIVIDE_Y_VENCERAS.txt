@@ -1,0 +1,15 @@
+VIDEO: EP22_V3_SIMULACION_3D_QUICKSORT_DIVIDE_Y_VENCERAS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚡ QuickSort en 3D: El rey del "Divide y Vencerás" en acción
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Así ordenan datos los sistemas de alto rendimiento usando pivotes y recursividad. ¡Míralo hasta el final!
+
+🔥 Dale like y guarda esta joya visual.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#QuickSort #DivideYVenceras #Algoritmos3D #Python #ComputerScience #Coding

@@ -1,0 +1,15 @@
+VIDEO: EP42_V3_GRAFICO_04_AREA_ACUMULADA_JSON.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🏔️ Gráfico #4: Gráfico de Área Acumulada desde JSON (Impacto visual puro)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Muestra volumen y crecimiento acumulado de forma elegante leyendo datos directamente desde JSON.
+
+👇 ¿Conocías cuándo usar área en vez de líneas?
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#GraficoDeArea #JSON #Python #DataScience #VisualizacionDeDatos #Analytics

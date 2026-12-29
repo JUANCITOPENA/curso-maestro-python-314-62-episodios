@@ -1,0 +1,15 @@
+VIDEO: EP48_V3_GRAFICO_10_COMBINADO_Y_PLOTLY_INTERACTIVO_URL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🖱️ ¡Gráficos INTERACTIVOS con Zoom y Hover en Python usando Plotly!
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Pasa de imágenes estáticas a gráficos combinados interactivos listos para web y ejecutivos.
+
+🔥 Guarda este Reel y compártelo con tu equipo de datos.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Plotly #GraficosInteractivos #Python #DataViz #BusinessIntelligence #Tech

@@ -1,0 +1,15 @@
+VIDEO: EP11_V3_WHILE_DOWHILE_BREAK_CONTINUE.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🛑 ¡Cuidado con el bucle infinito! Domina while, break y continue
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende a controlar ciclos sin colgar tu PC y cómo simular un do-while en Python como un experto.
+
+💾 Guárdalo antes de tu próximo examen o proyecto.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#BucleWhile #PythonTips #Programacion #DesarrolloSoftware #TechReels #AprenderPython

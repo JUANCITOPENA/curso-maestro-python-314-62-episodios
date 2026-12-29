@@ -1,0 +1,15 @@
+VIDEO: EP19_V3_SIMULACION_3D_BUSQUEDA_BINARIA.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🎮 Así se VE la Búsqueda Binaria en 3D en tiempo real (¡Hipnótico!)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Olvídate de la teoría aburrida: mira en 3D cómo el algoritmo descarta la mitad del universo en cada paso.
+
+👀 ¿Quieres más simulaciones 3D? Comenta "MÁS 3D".
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Simulacion3D #AlgoritmosVisuales #BusquedaBinaria #Python #ComputerScience #ReelsTech

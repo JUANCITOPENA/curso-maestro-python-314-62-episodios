@@ -1,0 +1,15 @@
+VIDEO: EP26_V3_POO_3_ABSTRACCION_Y_CLASES_ABC.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧩 Abstracción y Clases ABC: Cómo diseñan software los Arquitectos
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Crea contratos obligatorios en tu código usando ABC y @abstractmethod para evitar errores en equipos grandes.
+
+💾 Guárdalo para subir de nivel.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ArquitecturaDeSoftware #Abstraccion #POO #PythonAvanzado #Tech #DevSenior

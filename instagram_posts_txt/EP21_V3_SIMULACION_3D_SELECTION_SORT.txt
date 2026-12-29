@@ -1,0 +1,15 @@
+VIDEO: EP21_V3_SIMULACION_3D_SELECTION_SORT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🎯 Selection Sort en 3D: Menos intercambios, pura precisión visual
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Entiende en segundos cómo Selection Sort busca siempre el mínimo y lo coloca en su lugar exacto.
+
+👇 ¿Prefieres Bubble Sort o Selection Sort? Te leo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SelectionSort #Algoritmos #Simulacion3D #Python #Programacion #Tech

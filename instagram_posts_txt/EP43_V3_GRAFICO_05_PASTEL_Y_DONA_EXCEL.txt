@@ -1,0 +1,15 @@
+VIDEO: EP43_V3_GRAFICO_05_PASTEL_Y_DONA_EXCEL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🍩 ¡Deja de arruinar gráficos de pastel! Haz Donas ejecutivas en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Cuándo sí y cuándo NO usar pastel o dona, y cómo crearlos desde Excel con diseño limpio y profesional.
+
+🔥 Comenta "DONA" si prefieres el gráfico de dona.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#GraficoDeDona #DataViz #Python #Excel #BusinessIntelligence #Storytelling

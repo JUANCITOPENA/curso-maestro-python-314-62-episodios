@@ -1,0 +1,15 @@
+VIDEO: EP50_V3_SQL_SERVER_INSTALACION_EXPRESS_SSMS_Y_PERMISOS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🗄️ Instala SQL Server Express + SSMS SIN errores en 2026 (Paso a paso)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Arrancamos el bloque de Bases de Datos Enterprise: deja SQL Server y permisos configurados correctamente a la primera.
+
+💾 Guárdalo para cuando formatees tu PC.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SQLServer #SSMS #BasesDeDatos #SQL #Backend #IngenieriaDeDatos

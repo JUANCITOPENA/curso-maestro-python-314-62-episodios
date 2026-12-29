@@ -1,0 +1,15 @@
+VIDEO: EP47_V3_GRAFICO_09_HEATMAP_MAPA_DE_CALOR_JSON.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔥 Gráfico #9: Mapas de Calor (Heatmaps) en Python que parecen de revista
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Visualiza matrices y patrones complejos con colores inteligentes leyendo datos desde JSON.
+
+👀 ¿Te gustaría usar esto en tu trabajo? Comenta "HEATMAP".
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Heatmap #Seaborn #DataViz #Python #AnalisisDeDatos #DataScience

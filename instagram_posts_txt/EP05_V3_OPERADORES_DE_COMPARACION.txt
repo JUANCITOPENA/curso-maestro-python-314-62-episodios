@@ -1,0 +1,15 @@
+VIDEO: EP05_V3_OPERADORES_DE_COMPARACION.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧠 Así "piensa" y compara decisiones Python (¡Deja de confundir = con ==!)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Un solo signo de igual puede arruinar tu código entero. Domina los operadores de comparación hoy mismo.
+
+🔖 Guarda este Reel y etiquétale esto a tu amigo que siempre confunde = y ==.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonBasico #LogicaDeProgramacion #Programacion #TipsDeCodigo #Tech #AprenderPython

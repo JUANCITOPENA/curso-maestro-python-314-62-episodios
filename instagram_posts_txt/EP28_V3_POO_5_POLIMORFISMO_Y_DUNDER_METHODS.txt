@@ -1,0 +1,15 @@
+VIDEO: EP28_V3_POO_5_POLIMORFISMO_Y_DUNDER_METHODS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+✨ La "magia" de Python: Polimorfismo y Dunder Methods (__str__, __eq__)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Haz que tus propios objetos funcionen con print(), + y len() como si fueran nativos de Python.
+
+🤯 Guarda este Reel porque esto impresiona en cualquier entrevista.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Polimorfismo #DunderMethods #PythonPro #POO #Programacion #CodingReels

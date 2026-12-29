@@ -1,0 +1,15 @@
+VIDEO: EP60_V3_REPORTES_DESDE_VISTA_SQL_CONSOLA_Y_EXCEL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📊 Exporta reportes de SQL Server directo a Excel con 1 clic en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Conectamos nuestra Vista Comercial de SQL Server a Python para generar reportes ejecutivos en consola y Excel automáticamente.
+
+🔥 Comenta "REPORTE" si te ahorra horas.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ReportesAutomaticos #Python #SQLServer #Excel #BusinessIntelligence #Automatizacion

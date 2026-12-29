@@ -1,0 +1,15 @@
+VIDEO: EP39_V3_GRAFICO_01_BARRAS_HORIZONTALES_CSV.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📊 Gráfico #1: Barras Horizontales desde CSV (El favorito de los rankings)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Cuando tienes etiquetas largas, las barras horizontales ganan siempre. Aprende a diseñarlo limpio y ejecutivo.
+
+💾 Guárdalo para tus reportes.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#GraficosPython #DataViz #CSV #AnalisisDeDatos #Python #StorytellingConDatos

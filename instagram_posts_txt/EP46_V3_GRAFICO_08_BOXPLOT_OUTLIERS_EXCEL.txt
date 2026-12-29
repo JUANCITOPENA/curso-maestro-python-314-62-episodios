@@ -1,0 +1,15 @@
+VIDEO: EP46_V3_GRAFICO_08_BOXPLOT_OUTLIERS_EXCEL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🚨 Caza valores atípicos (Outliers) al instante con Boxplot en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Los outliers arruinan tus promedios y modelos. Aprende a detectarlos visualmente desde Excel con diagramas de caja.
+
+💾 Guárdalo, es clave en Data Science.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Boxplot #Outliers #DataScience #Python #AnalisisDeDatos #Estadistica

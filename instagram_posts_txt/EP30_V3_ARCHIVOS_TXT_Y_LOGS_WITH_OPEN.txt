@@ -1,0 +1,15 @@
+VIDEO: EP30_V3_ARCHIVOS_TXT_Y_LOGS_WITH_OPEN.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📄 Deja de perder datos al cerrar tu programa: Archivos TXT y Logs con with open
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende a leer, escribir y guardar registros profesionales sin dejar archivos abiertos en memoria.
+
+💾 Guárdalo para tus próximos scripts de automatización.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ArchivosPython #Automatizacion #Python #Logs #Programacion #DevTips

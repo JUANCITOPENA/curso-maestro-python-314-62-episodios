@@ -1,0 +1,15 @@
+VIDEO: EP14_V3_MATRICES_2D_Y_LIST_COMPREHENSIONS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🤯 Reduce 6 líneas de código a UNA SOLA con List Comprehensions
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Así escriben código los programadores que ganan bien en Python. Además, domina matrices 2D sin enredarte.
+
+🔥 Comenta "BRUTAL" si no conocías este truco.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ListComprehension #Pythonic #PythonAvanzado #CleanCode #Programadores #Codigo

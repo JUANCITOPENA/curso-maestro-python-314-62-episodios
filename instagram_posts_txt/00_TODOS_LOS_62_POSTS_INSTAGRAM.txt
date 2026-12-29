@@ -1,0 +1,1120 @@
+========================================================================
+INSTAGRAM REELS - TITULOS, DESCRIPCIONES Y HASHTAGS (62 EPISODIOS)
+Repositorio oficial: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+========================================================================
+
+VIDEO: EP01_V3_PYTHON_314_Y_VSCODE.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🚨 ¡No empieces a programar sin instalar ESTO en 2026! (Python 3.14 + VS Code)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+El 90% falla en el día 1 por configurar mal su entorno. Aquí lo dejas listo en 60 segundos.
+
+👇 Comenta "PYTHON" si arrancas este curso de 62 episodios conmigo y guarda este Reel.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Python #VSCode #AprenderAProgramar #Programacion #DesarrolloSoftware #TechLatam #Codigo
+
+----------------------------------------------------------------------
+
+VIDEO: EP02_V3_VARIABLES_Y_TIPOS_DE_DATOS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🤯 Si NO entiendes esto, NUNCA dominarás Python (Variables y Tipos)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+La base de todo software profesional explicada sin relleno. ¿Sabes diferenciar int, float, str y bool sin dudar?
+
+💾 Guárdalo para repasar y comenta cuál te costó más al inicio.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonDesdecero #VariablesPython #Programacion #CodingReels #DevLife #AprenderPython
+
+----------------------------------------------------------------------
+
+VIDEO: EP03_V3_INPUT_CONVERSION_Y_PRINT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚠️ El error #1 que rompe los programas de principiantes en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Todo lo que entra por input() es texto... ¡y por eso te da error al sumar! Aprende a convertir datos como un pro.
+
+🔥 Comenta "LISTO" si ya te había pasado este bug.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonTips #ErroresDeProgramacion #InputPython #Coding #Programadores #CursoPython
+
+----------------------------------------------------------------------
+
+VIDEO: EP04_V3_OPERADORES_ARITMETICOS_CALCULADORA.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔥 Crea tu primera Calculadora en Python en menos de 1 minuto
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Domina +, -, *, /, //, % y ** construyendo algo real desde ya. ¿Sabías para qué sirve el operador %?
+
+👇 Déjalo en los comentarios y guarda este video.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#CalculadoraPython #Python3 #ProgramacionFacil #DesarrolloDeSoftware #ReelsTech #Codigo
+
+----------------------------------------------------------------------
+
+VIDEO: EP05_V3_OPERADORES_DE_COMPARACION.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧠 Así "piensa" y compara decisiones Python (¡Deja de confundir = con ==!)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Un solo signo de igual puede arruinar tu código entero. Domina los operadores de comparación hoy mismo.
+
+🔖 Guarda este Reel y etiquétale esto a tu amigo que siempre confunde = y ==.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonBasico #LogicaDeProgramacion #Programacion #TipsDeCodigo #Tech #AprenderPython
+
+----------------------------------------------------------------------
+
+VIDEO: EP06_V3_OPERADORES_LOGICOS_AND_OR_NOT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚡ El secreto de la lógica de programación: and, or y not explicados FÁCIL
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Si dominas estas 3 palabras, puedes construir cualquier regla de negocio. ¿Qué devuelve True and not False?
+
+👇 Responde en comentarios sin ejecutarlo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#LogicaDeProgramacion #PythonTips #OperadoresLogicos #Programadores #CodingChallenge #Tech
+
+----------------------------------------------------------------------
+
+VIDEO: EP07_V3_CONTROL_IF_ELIF_ELSE.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🚀 Dale "cerebro" a tu código con if, elif y else
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Deja de escribir programas planos y haz que tu código tome decisiones inteligentes en tiempo real.
+
+💾 Guárdalo en tu carpeta de estudio y comenta "EP07" para seguir la serie.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Python #IfElse #EstructurasDeControl #Programacion #CursoGratis #DevCommunity
+
+----------------------------------------------------------------------
+
+VIDEO: EP08_V3_IF_ANIDADOS_Y_MATCH_CASE.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+😱 ¡Deja de hacer 10 if anidados! Usa match-case en Python moderno
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Tu código se ve sucio cuando anidas demasiados if. Descubre match-case y programa como un Senior.
+
+👇 ¿Team if-elif o Team match-case? Te leo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#CleanCode #PythonModerno #MatchCase #Programacion #SeniorDev #TipsPython
+
+----------------------------------------------------------------------
+
+VIDEO: EP09_V3_BUCLES_FOR_RANGE_FOREACH.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔁 Automatiza 1,000 tareas en 3 líneas de código con el bucle for
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Si sigues repitiendo código a mano, necesitas ver esto YA. Domina for y range() de una vez por todas.
+
+🔥 Guarda este Reel y compártelo con alguien que esté aprendiendo Python.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#BucleFor #Automatizacion #Python #Programacion #AprenderAProgramar #CodigoLimpio
+
+----------------------------------------------------------------------
+
+VIDEO: EP10_V3_FOR_ANIDADO_PRIMOS_Y_TABLAS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧩 El ejercicio de entrevista técnica que el 70% falla: Bucles anidados y Primos
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Tablas de multiplicar y números primos en segundos. Así es como realmente entrenas tu lógica algorítmica.
+
+👇 ¿Podrías programarlo sin mirar? Comenta "RETO ACEPTADO".
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Algoritmos #EntrevistaTecnica #Python #Logica #Programacion #CodingInterview
+
+----------------------------------------------------------------------
+
+VIDEO: EP11_V3_WHILE_DOWHILE_BREAK_CONTINUE.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🛑 ¡Cuidado con el bucle infinito! Domina while, break y continue
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende a controlar ciclos sin colgar tu PC y cómo simular un do-while en Python como un experto.
+
+💾 Guárdalo antes de tu próximo examen o proyecto.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#BucleWhile #PythonTips #Programacion #DesarrolloSoftware #TechReels #AprenderPython
+
+----------------------------------------------------------------------
+
+VIDEO: EP12_V3_LISTAS_Y_TUPLAS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚖️ ¿Lista o Tupla en Python? Si eliges mal, pierdes rendimiento
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Ambas guardan datos, pero una puede cambiarse y la otra protege tu información. Descubre cuándo usar cada una.
+
+👇 Comenta "LISTA" o "TUPLA" según la que más usas.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#EstructurasDeDatos #ListasPython #Tuplas #Python #Programacion #DevTips
+
+----------------------------------------------------------------------
+
+VIDEO: EP13_V3_CONJUNTOS_SET_Y_DICCIONARIOS_DICT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🚀 Elimina duplicados en 1 línea y busca datos al instante (set y dict)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Los diccionarios y conjuntos son el arma secreta de los desarrolladores Python más rápidos.
+
+🔖 Guarda este Reel porque lo vas a usar en el 99% de tus proyectos.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#DiccionariosPython #SetsPython #PythonPro #EstructurasDeDatos #Programacion #Tech
+
+----------------------------------------------------------------------
+
+VIDEO: EP14_V3_MATRICES_2D_Y_LIST_COMPREHENSIONS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🤯 Reduce 6 líneas de código a UNA SOLA con List Comprehensions
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Así escriben código los programadores que ganan bien en Python. Además, domina matrices 2D sin enredarte.
+
+🔥 Comenta "BRUTAL" si no conocías este truco.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ListComprehension #Pythonic #PythonAvanzado #CleanCode #Programadores #Codigo
+
+----------------------------------------------------------------------
+
+VIDEO: EP15_V3_FUNCIONES_DEF_RETURN_Y_SCOPE.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧱 Deja de copiar y pegar código: Domina Funciones y Scope en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+def, return y por qué tus variables "desaparecen" fuera de una función explicado en 60 segundos.
+
+💾 Guárdalo y etiqueta a quien todavía escribe todo en un solo bloque.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#FuncionesPython #ProgramacionModular #Python #AprenderAProgramar #DevLife #Tech
+
+----------------------------------------------------------------------
+
+VIDEO: EP16_V3_ARGS_KWARGS_LAMBDA_TRY_EXCEPT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🛡️ 4 poderes ocultos de Python que te separan de un novato (*args, lambda, try)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Evita que tu programa explote con try/except y crea funciones flexibles con *args, **kwargs y lambda.
+
+👇 ¿Cuál de estos 4 te parece más útil? Comenta abajo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonIntermedio #LambdaPython #TryExcept #Programacion #CodingTips #SoftwareEngineer
+
+----------------------------------------------------------------------
+
+VIDEO: EP17_V3_COMPLEJIDAD_ALGORITMICA_BIG_O.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⏱️ ¿Por qué tu código es LENTO? Notación Big O explicada sin matemática aburrida
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+La diferencia entre que tu app tarde 1 milisegundo o 10 horas está en Big O. Tema obligado en Google, Meta y Amazon.
+
+💾 Guárdalo para tu próxima entrevista técnica.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#BigO #Algoritmos #EntrevistasTech #CienciasDeLaComputacion #Python #Programacion
+
+----------------------------------------------------------------------
+
+VIDEO: EP18_V3_BUSQUEDA_LINEAL_VS_BINARIA.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚡ Encuentra 1 dato entre 1 MILLÓN en solo 20 pasos (Lineal vs Binaria)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Buscar uno por uno es cosa del pasado. Mira cómo la Búsqueda Binaria destroza a la Búsqueda Lineal en velocidad.
+
+🔥 Comenta "BINARIA" si te voló la mente.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#BusquedaBinaria #Algoritmos #Python #Optimizacion #Programacion #TechLatam
+
+----------------------------------------------------------------------
+
+VIDEO: EP19_V3_SIMULACION_3D_BUSQUEDA_BINARIA.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🎮 Así se VE la Búsqueda Binaria en 3D en tiempo real (¡Hipnótico!)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Olvídate de la teoría aburrida: mira en 3D cómo el algoritmo descarta la mitad del universo en cada paso.
+
+👀 ¿Quieres más simulaciones 3D? Comenta "MÁS 3D".
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Simulacion3D #AlgoritmosVisuales #BusquedaBinaria #Python #ComputerScience #ReelsTech
+
+----------------------------------------------------------------------
+
+VIDEO: EP20_V3_SIMULACION_3D_BUBBLE_SORT_OPTIMIZADO.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🫧 Bubble Sort en 3D: ¿El peor algoritmo o el mejor para aprender?
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Mira cómo "flotan" los valores más grandes en 3D y cómo optimizarlo para que no haga pasadas innecesarias.
+
+💾 Guárdalo y comparte con tu grupo de estudio.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#BubbleSort #Algoritmos3D #Ordenamiento #Python #Programacion #EstudiantesDeSistemas
+
+----------------------------------------------------------------------
+
+VIDEO: EP21_V3_SIMULACION_3D_SELECTION_SORT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🎯 Selection Sort en 3D: Menos intercambios, pura precisión visual
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Entiende en segundos cómo Selection Sort busca siempre el mínimo y lo coloca en su lugar exacto.
+
+👇 ¿Prefieres Bubble Sort o Selection Sort? Te leo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SelectionSort #Algoritmos #Simulacion3D #Python #Programacion #Tech
+
+----------------------------------------------------------------------
+
+VIDEO: EP22_V3_SIMULACION_3D_QUICKSORT_DIVIDE_Y_VENCERAS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚡ QuickSort en 3D: El rey del "Divide y Vencerás" en acción
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Así ordenan datos los sistemas de alto rendimiento usando pivotes y recursividad. ¡Míralo hasta el final!
+
+🔥 Dale like y guarda esta joya visual.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#QuickSort #DivideYVenceras #Algoritmos3D #Python #ComputerScience #Coding
+
+----------------------------------------------------------------------
+
+VIDEO: EP23_V3_ALGORITMOS_DE_ORDENACION_SORTED_TIMSORT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🤯 El algoritmo SECRETO que usa Python por dentro: TimSort (sorted())
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+No reinventes la rueda en producción: descubre cómo funciona TimSort y cómo ordenar diccionarios complejos con key=lambda.
+
+💾 Guarda este tip de oro.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#TimSort #PythonPro #Algoritmos #SortedPython #DesarrolloSoftware #Programacion
+
+----------------------------------------------------------------------
+
+VIDEO: EP24_V3_POO_CLASES_OBJETOS_ENCAPSULAMIENTO.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🏗️ Si no sabes POO, no podrás trabajar en proyectos reales (Clases y Objetos)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende Programación Orientada a Objetos en Python sin dolor de cabeza: clases, __init__, self y objetos reales.
+
+👇 Comenta "POO" si quieres dominar este bloque.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#POO #OOP #Python #ProgramacionOrientadaAObjetos #DesarrolloSoftware #Coding
+
+----------------------------------------------------------------------
+
+VIDEO: EP25_V3_POO_2_ENCAPSULAMIENTO_Y_PROPERTY.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔒 ¡Protege tus datos! Deja de usar getters/setters estilo Java en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+En Python profesional se usa @property para encapsular y validar atributos con elegancia.
+
+🔥 Guarda este Reel y mejora tu código hoy mismo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Encapsulamiento #Pythonic #PropertyPython #POO #CleanCode #Programadores
+
+----------------------------------------------------------------------
+
+VIDEO: EP26_V3_POO_3_ABSTRACCION_Y_CLASES_ABC.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧩 Abstracción y Clases ABC: Cómo diseñan software los Arquitectos
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Crea contratos obligatorios en tu código usando ABC y @abstractmethod para evitar errores en equipos grandes.
+
+💾 Guárdalo para subir de nivel.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ArquitecturaDeSoftware #Abstraccion #POO #PythonAvanzado #Tech #DevSenior
+
+----------------------------------------------------------------------
+
+VIDEO: EP27_V3_POO_4_HERENCIA_Y_SUPER.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧬 Reutiliza código como un experto con Herencia y super() en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+No repitas atributos ni métodos entre clases. Aprende cómo heredar comportamiento limpiamente con super().
+
+👇 ¿Ya usabas super() correctamente? Comenta.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#HerenciaPOO #Python #Programacion #SoftwareDesign #AprenderPython #Codigo
+
+----------------------------------------------------------------------
+
+VIDEO: EP28_V3_POO_5_POLIMORFISMO_Y_DUNDER_METHODS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+✨ La "magia" de Python: Polimorfismo y Dunder Methods (__str__, __eq__)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Haz que tus propios objetos funcionen con print(), + y len() como si fueran nativos de Python.
+
+🤯 Guarda este Reel porque esto impresiona en cualquier entrevista.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Polimorfismo #DunderMethods #PythonPro #POO #Programacion #CodingReels
+
+----------------------------------------------------------------------
+
+VIDEO: EP29_V3_POO_6_PRINCIPIOS_SOLID_Y_COMPOSICION.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🏆 Principios SOLID en 60 segundos: El estándar que exigen las empresas Top
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende por qué "Composición sobre Herencia" y los 5 principios SOLID hacen tu código mantenible y escalable.
+
+🔥 Comenta "SOLID" si quieres más arquitectura.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PrincipiosSOLID #ArquitecturaSoftware #CleanCode #Python #SeniorDeveloper #Tech
+
+----------------------------------------------------------------------
+
+VIDEO: EP30_V3_ARCHIVOS_TXT_Y_LOGS_WITH_OPEN.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📄 Deja de perder datos al cerrar tu programa: Archivos TXT y Logs con with open
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende a leer, escribir y guardar registros profesionales sin dejar archivos abiertos en memoria.
+
+💾 Guárdalo para tus próximos scripts de automatización.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ArchivosPython #Automatizacion #Python #Logs #Programacion #DevTips
+
+----------------------------------------------------------------------
+
+VIDEO: EP31_V3_ARCHIVOS_CSV_Y_JSON_NATIVOS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📦 Domina CSV y JSON en Python sin instalar NADA externo
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+El 80% de los datos del mundo viven en CSV y JSON. Aprende a procesarlos de forma nativa en segundos.
+
+👇 ¿Con cuál trabajas más: CSV o JSON?
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#JSON #CSV #Python #DataEngineering #Programacion #Automatizacion
+
+----------------------------------------------------------------------
+
+VIDEO: EP32_V3_EXCEL_CON_PANDAS_Y_OPENPYXL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📊 ¡Adiós trabajo manual en Excel! Automatízalo con Python, Pandas y OpenPyXL
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Lee, transforma y genera reportes de Excel en segundos mientras otros tardan horas.
+
+🔥 Etiqueta a tu compañero de oficina que vive atrapado en Excel.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ExcelConPython #Pandas #OpenPyXL #Automatizacion #AnalisisDeDatos #Python
+
+----------------------------------------------------------------------
+
+VIDEO: EP33_V3_FUNDAMENTOS_APIS_REST_PRO.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🌐 ¿Qué es una API REST y cómo conectarte desde Python en 5 líneas?
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+GET, POST, Status Codes y JSON explicados sin rodeos para que conectes tu código con el mundo real.
+
+💾 Guarda este Reel, es oro puro.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#APIRest #Python #Backend #RequestsPython #DesarrolloWeb #Programacion
+
+----------------------------------------------------------------------
+
+VIDEO: EP34_V3_APIS_REST_TOP5_CRIPTOMONEDAS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+💰 Trae el precio de las TOP 5 Criptomonedas en vivo con Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Proyecto real consumiendo una API financiera en tiempo real para monitorear Bitcoin, Ethereum y más.
+
+👇 Comenta "CRIPTO" si quieres el código en el repo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Criptomonedas #PythonProyecto #APIs #FinanzasTech #Programacion #Data
+
+----------------------------------------------------------------------
+
+VIDEO: EP35_V3_APIS_REST_TASAS_CAMBIARIAS_DOP.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+💵 Automatiza las tasas de cambio (USD/EUR a DOP) en vivo con Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Conecta Python a una API de divisas y calcula conversiones actualizadas al instante para negocios reales.
+
+🔥 Guárdalo y compártelo con emprendedores y devs.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#TasasDeCambio #Python #APIRest #Finanzas #Automatizacion #TechRD #Programacion
+
+----------------------------------------------------------------------
+
+VIDEO: EP36_V3_WEB_SCRAPING_ETICO_BEAUTIFULSOUP.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🕷️ Extrae datos de cualquier web con Python (Web Scraping Ético)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende a usar BeautifulSoup respetando robots.txt para recolectar información pública automáticamente.
+
+👇 ¿Qué página te gustaría scrapear? Comenta abajo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#WebScraping #BeautifulSoup #Python #DataScience #Automatizacion #Programacion
+
+----------------------------------------------------------------------
+
+VIDEO: EP37_V3_PIPELINE_SCRAPING_JSON_EXCEL_PANDAS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚙️ Pipeline REAL: De Web Scraping a JSON y Excel automático con Pandas
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Esto ya es Ingeniería de Datos real: extrae, limpia y exporta un reporte listo para gerencia con un solo script.
+
+💾 Guárdalo para tu portafolio.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#DataPipeline #IngenieriaDeDatos #WebScraping #Pandas #Python #PortafolioTech
+
+----------------------------------------------------------------------
+
+VIDEO: EP38_V3_INTRO_DATAVIZ_INSTALACION_Y_ANATOMIA.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🎨 Convierte números aburridos en gráficos de alto impacto con Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Arrancamos el módulo de DataViz: instala Matplotlib/Seaborn y entiende la anatomía de un gráfico profesional.
+
+👇 Comenta "DATAVIZ" si amas el análisis de datos.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#DataViz #AnalisisDeDatos #Matplotlib #Python #DataAnalytics #BusinessIntelligence
+
+----------------------------------------------------------------------
+
+VIDEO: EP39_V3_GRAFICO_01_BARRAS_HORIZONTALES_CSV.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📊 Gráfico #1: Barras Horizontales desde CSV (El favorito de los rankings)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Cuando tienes etiquetas largas, las barras horizontales ganan siempre. Aprende a diseñarlo limpio y ejecutivo.
+
+💾 Guárdalo para tus reportes.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#GraficosPython #DataViz #CSV #AnalisisDeDatos #Python #StorytellingConDatos
+
+----------------------------------------------------------------------
+
+VIDEO: EP40_V3_GRAFICO_02_COLUMNAS_VERTICALES_EXCEL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📈 Gráfico #2: Columnas Verticales desde Excel listas para presentación
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Conecta un archivo Excel a Python y genera comparativas visuales con etiquetas claras y cero ruido visual.
+
+🔥 Dale like si usas Excel todos los días.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Excel #Python #DataAnalytics #VisualizacionDeDatos #Matplotlib #BI
+
+----------------------------------------------------------------------
+
+VIDEO: EP41_V3_GRAFICO_03_LINEAS_TENDENCIAS_TXT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📉 Gráfico #3: Detecta tendencias ocultas con Gráficos de Líneas en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Ideal para ventas, tráfico y series de tiempo. Aquí leemos datos desde TXT y revelamos la historia detrás de los números.
+
+💾 Guárdalo en tu colección.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SeriesDeTiempo #Tendencias #DataViz #Python #AnalisisDeDatos #Tech
+
+----------------------------------------------------------------------
+
+VIDEO: EP42_V3_GRAFICO_04_AREA_ACUMULADA_JSON.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🏔️ Gráfico #4: Gráfico de Área Acumulada desde JSON (Impacto visual puro)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Muestra volumen y crecimiento acumulado de forma elegante leyendo datos directamente desde JSON.
+
+👇 ¿Conocías cuándo usar área en vez de líneas?
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#GraficoDeArea #JSON #Python #DataScience #VisualizacionDeDatos #Analytics
+
+----------------------------------------------------------------------
+
+VIDEO: EP43_V3_GRAFICO_05_PASTEL_Y_DONA_EXCEL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🍩 ¡Deja de arruinar gráficos de pastel! Haz Donas ejecutivas en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Cuándo sí y cuándo NO usar pastel o dona, y cómo crearlos desde Excel con diseño limpio y profesional.
+
+🔥 Comenta "DONA" si prefieres el gráfico de dona.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#GraficoDeDona #DataViz #Python #Excel #BusinessIntelligence #Storytelling
+
+----------------------------------------------------------------------
+
+VIDEO: EP44_V3_GRAFICO_06_DISPERSION_SCATTER_URL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔎 Gráfico #6: Descubre correlaciones reales con Scatter Plot desde una URL
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+¿Dos variables realmente están relacionadas? Un gráfico de dispersión te da la respuesta en 1 segundo.
+
+💾 Guárdalo para tus análisis estadísticos.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ScatterPlot #Estadistica #DataScience #Python #AnalisisDeDatos #Correlacion
+
+----------------------------------------------------------------------
+
+VIDEO: EP45_V3_GRAFICO_07_HISTOGRAMA_DISTRIBUCION_CSV.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📊 Gráfico #7: El Histograma que revela cómo se comportan tus datos
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+No confíes solo en el promedio: mira la distribución real de tus datos con un histograma desde CSV en Python.
+
+👇 ¿Sabes diferenciar un histograma de un gráfico de barras?
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Histograma #Estadistica #DataAnalytics #Python #DataViz #CienciaDeDatos
+
+----------------------------------------------------------------------
+
+VIDEO: EP46_V3_GRAFICO_08_BOXPLOT_OUTLIERS_EXCEL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🚨 Caza valores atípicos (Outliers) al instante con Boxplot en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Los outliers arruinan tus promedios y modelos. Aprende a detectarlos visualmente desde Excel con diagramas de caja.
+
+💾 Guárdalo, es clave en Data Science.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Boxplot #Outliers #DataScience #Python #AnalisisDeDatos #Estadistica
+
+----------------------------------------------------------------------
+
+VIDEO: EP47_V3_GRAFICO_09_HEATMAP_MAPA_DE_CALOR_JSON.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔥 Gráfico #9: Mapas de Calor (Heatmaps) en Python que parecen de revista
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Visualiza matrices y patrones complejos con colores inteligentes leyendo datos desde JSON.
+
+👀 ¿Te gustaría usar esto en tu trabajo? Comenta "HEATMAP".
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Heatmap #Seaborn #DataViz #Python #AnalisisDeDatos #DataScience
+
+----------------------------------------------------------------------
+
+VIDEO: EP48_V3_GRAFICO_10_COMBINADO_Y_PLOTLY_INTERACTIVO_URL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🖱️ ¡Gráficos INTERACTIVOS con Zoom y Hover en Python usando Plotly!
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Pasa de imágenes estáticas a gráficos combinados interactivos listos para web y ejecutivos.
+
+🔥 Guarda este Reel y compártelo con tu equipo de datos.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Plotly #GraficosInteractivos #Python #DataViz #BusinessIntelligence #Tech
+
+----------------------------------------------------------------------
+
+VIDEO: EP49_V3_DASHBOARD_EJECUTIVO_COMERCIAL_EXCEL_BI.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🏆 Crea un Dashboard Ejecutivo Comercial 100% en Python (Nivel BI)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Unimos KPIs, múltiples gráficos y datos de Excel en un tablero gerencial listo para presentar en junta directiva.
+
+👇 Comenta "DASHBOARD" si quieres construir el tuyo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#Dashboard #BusinessIntelligence #Python #DataAnalytics #KPIs #PortafolioData
+
+----------------------------------------------------------------------
+
+VIDEO: EP50_V3_SQL_SERVER_INSTALACION_EXPRESS_SSMS_Y_PERMISOS.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🗄️ Instala SQL Server Express + SSMS SIN errores en 2026 (Paso a paso)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Arrancamos el bloque de Bases de Datos Enterprise: deja SQL Server y permisos configurados correctamente a la primera.
+
+💾 Guárdalo para cuando formatees tu PC.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SQLServer #SSMS #BasesDeDatos #SQL #Backend #IngenieriaDeDatos
+
+----------------------------------------------------------------------
+
+VIDEO: EP51_V3_SQL_DDL_DML_DCL_TCL_ACID_Y_NORMALIZACION.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧠 Todo lo que te preguntan en entrevistas de SQL en 1 solo video (ACID, DDL, DML)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Domina DDL, DML, DCL, TCL, propiedades ACID y Normalización sin memorizar definiciones aburridas.
+
+🔥 Guarda este Reel antes de tu próxima entrevista.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SQL #EntrevistaSQL #BasesDeDatos #ACID #Normalizacion #DataEngineering
+
+----------------------------------------------------------------------
+
+VIDEO: EP52_V3_SQL_CREAR_BD_3_TABLAS_PK_FK_INTEGRIDAD.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🏗️ Diseña una Base de Datos profesional en SQL Server (PK, FK e Integridad)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Creamos 3 tablas relacionales reales con llaves primarias, foráneas e integridad referencial desde cero.
+
+👇 Comenta "SQL" si estás haciendo el proyecto completo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SQLServer #ModeladoDeDatos #PrimaryKey #ForeignKey #BasesDeDatos #Backend
+
+----------------------------------------------------------------------
+
+VIDEO: EP53_V3_SQL_INSERT_UPDATE_Y_TRANSACCIONES_TCL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⏪ ¡Nunca hagas un UPDATE sin BEGIN TRAN! Transacciones en SQL Server
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Aprende INSERT, UPDATE, COMMIT y ROLLBACK para salvar tu empleo cuando te equivoques en producción.
+
+😱 Etiqueta al que hizo un UPDATE sin WHERE.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SQLTips #TransaccionesSQL #SQLServer #Rollback #BasesDeDatos #DevHumor
+
+----------------------------------------------------------------------
+
+VIDEO: EP54_V3_SQL_SELECT_AVANZADO_JOINS_Y_CTES.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚡ Domina JOINs y CTEs en SQL Server y escribe consultas de Senior
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Deja de sufrir con subconsultas ilegibles: usa INNER/LEFT JOIN y WITH (CTE) para análisis limpios y rápidos.
+
+💾 Guárdalo en tu biblioteca SQL.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SQLAvanzado #Joins #CTE #SQLServer #AnalisisDeDatos #DataAnalytics
+
+----------------------------------------------------------------------
+
+VIDEO: EP55_V3_SQL_DELETE_VS_TRUNCATE_VS_DROP.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+💀 DELETE vs TRUNCATE vs DROP: ¡Un error aquí borra toda la empresa!
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+La diferencia exacta entre borrar filas, vaciar la tabla y destruir el objeto completo en SQL Server.
+
+🔥 Comenta cuál de los 3 te da más respeto usar.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#SQLServer #DeleteVsTruncate #BasesDeDatos #SQL #SeguridadDeDatos #Tech
+
+----------------------------------------------------------------------
+
+VIDEO: EP56_V3_SQL_ORDEN_LOGICO_EJECUCION_Y_VISTA_COMERCIAL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🤯 SQL NO se ejecuta de arriba hacia abajo: El orden lógico real + Vistas
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Descubre por qué WHERE va antes que SELECT y crea una Vista Comercial lista para conectar a Python y Power BI.
+
+💾 Guárdalo, esto cambia cómo escribes SQL.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#OrdenLogicoSQL #VistasSQL #SQLServer #BusinessIntelligence #SQL #Data
+
+----------------------------------------------------------------------
+
+VIDEO: EP57_V3_PYTHON_SQL_SERVER_INSTALACION_ENV_Y_SEGURIDAD.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔐 Conecta Python a SQL Server de forma SEGURA (¡Cero contraseñas en el código!)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Usa pyodbc y archivos .env para proteger tus credenciales como exige la industria.
+
+🛡️ Comenta "SEGURO" si nunca más vas a hardcodear contraseñas.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonSQL #Ciberseguridad #PyODBC #SQLServer #DotEnv #BackendDev
+
+----------------------------------------------------------------------
+
+VIDEO: EP58_V3_CRUD_CONSOLA_P1_ARQUITECTURA_CREAR_Y_LISTAR.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+💻 Construye un sistema CRUD real en Python + SQL Server (Parte 1)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Arquitectura limpia en consola: crea registros con consultas parametrizadas (cero SQL Injection) y lístalos en vivo.
+
+🔥 Guarda este proyecto para tu GitHub.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#CRUD #Python #SQLServer #ProyectoReal #DesarrolloSoftware #GitHub
+
+----------------------------------------------------------------------
+
+VIDEO: EP59_V3_CRUD_CONSOLA_P2_ACTUALIZAR_ELIMINAR_Y_VALIDACIONES.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🛠️ CRUD Profesional en Python + SQL Server (Parte 2: Actualizar y Eliminar)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Validaciones estrictas, actualización segura y eliminación controlada para que tu app no falle ante ningún usuario.
+
+💾 Guárdalo y sígueme para los reportes.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonProject #CRUD #SQLServer #CleanCode #Programacion #Backend
+
+----------------------------------------------------------------------
+
+VIDEO: EP60_V3_REPORTES_DESDE_VISTA_SQL_CONSOLA_Y_EXCEL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📊 Exporta reportes de SQL Server directo a Excel con 1 clic en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Conectamos nuestra Vista Comercial de SQL Server a Python para generar reportes ejecutivos en consola y Excel automáticamente.
+
+🔥 Comenta "REPORTE" si te ahorra horas.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ReportesAutomaticos #Python #SQLServer #Excel #BusinessIntelligence #Automatizacion
+
+----------------------------------------------------------------------
+
+VIDEO: EP61_V3_REPORTE_PDF_COMERCIAL_DESDE_VISTA_SQL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+📑 Genera Reportes PDF Comerciales automáticos desde SQL Server con Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Olvídate de diseñar PDFs a mano: extrae datos en vivo de tu base de datos y genera un PDF profesional listo para enviar al cliente.
+
+💾 Guárdalo para tus proyectos freelance.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PDFConPython #Automatizacion #SQLServer #Python #FreelanceTech #DesarrolloSoftware
+
+----------------------------------------------------------------------
+
+VIDEO: EP62_V3_GRAN_FINAL_APP_CRUD_GRAFICA_Y_GRADUACION_62.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🎓 ¡GRAN FINAL! App CRUD Gráfica con Python + SQL Server (62/62 Completados)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+De 0 a construir una aplicación de escritorio real conectada a SQL Server con reportes y gráficos.
+
+🏆 Si llegaste hasta aquí, comenta "GRADUADO 62/62" y comparte este logro.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#CursoPython #Graduacion #PythonGUI #SQLServer #FullStackPython #PortafolioDev #Programacion
+
+----------------------------------------------------------------------

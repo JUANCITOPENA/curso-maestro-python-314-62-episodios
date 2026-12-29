@@ -1,0 +1,15 @@
+VIDEO: EP23_V3_ALGORITMOS_DE_ORDENACION_SORTED_TIMSORT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🤯 El algoritmo SECRETO que usa Python por dentro: TimSort (sorted())
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+No reinventes la rueda en producción: descubre cómo funciona TimSort y cómo ordenar diccionarios complejos con key=lambda.
+
+💾 Guarda este tip de oro.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#TimSort #PythonPro #Algoritmos #SortedPython #DesarrolloSoftware #Programacion

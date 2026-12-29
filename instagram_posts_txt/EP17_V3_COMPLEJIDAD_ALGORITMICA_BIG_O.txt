@@ -1,0 +1,15 @@
+VIDEO: EP17_V3_COMPLEJIDAD_ALGORITMICA_BIG_O.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⏱️ ¿Por qué tu código es LENTO? Notación Big O explicada sin matemática aburrida
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+La diferencia entre que tu app tarde 1 milisegundo o 10 horas está en Big O. Tema obligado en Google, Meta y Amazon.
+
+💾 Guárdalo para tu próxima entrevista técnica.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#BigO #Algoritmos #EntrevistasTech #CienciasDeLaComputacion #Python #Programacion

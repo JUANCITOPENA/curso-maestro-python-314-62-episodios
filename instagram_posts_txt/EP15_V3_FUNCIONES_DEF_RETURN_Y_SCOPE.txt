@@ -1,0 +1,15 @@
+VIDEO: EP15_V3_FUNCIONES_DEF_RETURN_Y_SCOPE.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🧱 Deja de copiar y pegar código: Domina Funciones y Scope en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+def, return y por qué tus variables "desaparecen" fuera de una función explicado en 60 segundos.
+
+💾 Guárdalo y etiqueta a quien todavía escribe todo en un solo bloque.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#FuncionesPython #ProgramacionModular #Python #AprenderAProgramar #DevLife #Tech

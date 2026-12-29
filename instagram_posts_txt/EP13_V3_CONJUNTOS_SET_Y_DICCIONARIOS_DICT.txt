@@ -1,0 +1,15 @@
+VIDEO: EP13_V3_CONJUNTOS_SET_Y_DICCIONARIOS_DICT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🚀 Elimina duplicados en 1 línea y busca datos al instante (set y dict)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Los diccionarios y conjuntos son el arma secreta de los desarrolladores Python más rápidos.
+
+🔖 Guarda este Reel porque lo vas a usar en el 99% de tus proyectos.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#DiccionariosPython #SetsPython #PythonPro #EstructurasDeDatos #Programacion #Tech

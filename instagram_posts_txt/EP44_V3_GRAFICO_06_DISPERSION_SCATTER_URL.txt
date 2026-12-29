@@ -1,0 +1,15 @@
+VIDEO: EP44_V3_GRAFICO_06_DISPERSION_SCATTER_URL.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🔎 Gráfico #6: Descubre correlaciones reales con Scatter Plot desde una URL
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+¿Dos variables realmente están relacionadas? Un gráfico de dispersión te da la respuesta en 1 segundo.
+
+💾 Guárdalo para tus análisis estadísticos.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#ScatterPlot #Estadistica #DataScience #Python #AnalisisDeDatos #Correlacion

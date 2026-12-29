@@ -1,0 +1,15 @@
+VIDEO: EP16_V3_ARGS_KWARGS_LAMBDA_TRY_EXCEPT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+🛡️ 4 poderes ocultos de Python que te separan de un novato (*args, lambda, try)
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Evita que tu programa explote con try/except y crea funciones flexibles con *args, **kwargs y lambda.
+
+👇 ¿Cuál de estos 4 te parece más útil? Comenta abajo.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonIntermedio #LambdaPython #TryExcept #Programacion #CodingTips #SoftwareEngineer

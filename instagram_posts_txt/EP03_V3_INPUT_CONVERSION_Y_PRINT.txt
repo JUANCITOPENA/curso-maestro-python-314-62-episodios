@@ -1,0 +1,15 @@
+VIDEO: EP03_V3_INPUT_CONVERSION_Y_PRINT.mp4
+======================================================================
+
+TITULO (CLICKBAIT):
+⚠️ El error #1 que rompe los programas de principiantes en Python
+
+DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
+Todo lo que entra por input() es texto... ¡y por eso te da error al sumar! Aprende a convertir datos como un pro.
+
+🔥 Comenta "LISTO" si ya te había pasado este bug.
+
+Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+
+HASHTAGS:
+#PythonTips #ErroresDeProgramacion #InputPython #Coding #Programadores #CursoPython
