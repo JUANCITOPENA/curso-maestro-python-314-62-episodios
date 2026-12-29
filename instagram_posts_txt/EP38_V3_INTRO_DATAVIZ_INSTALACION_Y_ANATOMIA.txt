@@ -1,15 +1,9 @@
-VIDEO: EP38_V3_INTRO_DATAVIZ_INSTALACION_Y_ANATOMIA.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🎨 Convierte números aburridos en gráficos de alto impacto con Python
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Arrancamos el módulo de DataViz: instala Matplotlib/Seaborn y entiende la anatomía de un gráfico profesional.
 
 👇 Comenta "DATAVIZ" si amas el análisis de datos.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #DataViz #AnalisisDeDatos #Matplotlib #Python #DataAnalytics #BusinessIntelligence

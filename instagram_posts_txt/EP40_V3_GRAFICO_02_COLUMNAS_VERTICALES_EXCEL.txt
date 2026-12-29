@@ -1,15 +1,9 @@
-VIDEO: EP40_V3_GRAFICO_02_COLUMNAS_VERTICALES_EXCEL.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 📈 Gráfico #2: Columnas Verticales desde Excel listas para presentación
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Conecta un archivo Excel a Python y genera comparativas visuales con etiquetas claras y cero ruido visual.
 
 🔥 Dale like si usas Excel todos los días.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #Excel #Python #DataAnalytics #VisualizacionDeDatos #Matplotlib #BI

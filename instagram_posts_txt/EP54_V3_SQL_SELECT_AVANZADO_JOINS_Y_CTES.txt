@@ -1,15 +1,9 @@
-VIDEO: EP54_V3_SQL_SELECT_AVANZADO_JOINS_Y_CTES.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 ⚡ Domina JOINs y CTEs en SQL Server y escribe consultas de Senior
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Deja de sufrir con subconsultas ilegibles: usa INNER/LEFT JOIN y WITH (CTE) para análisis limpios y rápidos.
 
 💾 Guárdalo en tu biblioteca SQL.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #SQLAvanzado #Joins #CTE #SQLServer #AnalisisDeDatos #DataAnalytics

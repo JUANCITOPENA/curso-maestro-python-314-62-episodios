@@ -1,15 +1,9 @@
-VIDEO: EP18_V3_BUSQUEDA_LINEAL_VS_BINARIA.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 ⚡ Encuentra 1 dato entre 1 MILLÓN en solo 20 pasos (Lineal vs Binaria)
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Buscar uno por uno es cosa del pasado. Mira cómo la Búsqueda Binaria destroza a la Búsqueda Lineal en velocidad.
 
 🔥 Comenta "BINARIA" si te voló la mente.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #BusquedaBinaria #Algoritmos #Python #Optimizacion #Programacion #TechLatam

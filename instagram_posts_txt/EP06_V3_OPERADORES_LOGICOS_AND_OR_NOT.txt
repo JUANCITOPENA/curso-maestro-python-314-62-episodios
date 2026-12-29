@@ -1,15 +1,9 @@
-VIDEO: EP06_V3_OPERADORES_LOGICOS_AND_OR_NOT.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 ⚡ El secreto de la lógica de programación: and, or y not explicados FÁCIL
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Si dominas estas 3 palabras, puedes construir cualquier regla de negocio. ¿Qué devuelve True and not False?
 
 👇 Responde en comentarios sin ejecutarlo.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #LogicaDeProgramacion #PythonTips #OperadoresLogicos #Programadores #CodingChallenge #Tech

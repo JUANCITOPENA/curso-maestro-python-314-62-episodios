@@ -1,15 +1,9 @@
-VIDEO: EP56_V3_SQL_ORDEN_LOGICO_EJECUCION_Y_VISTA_COMERCIAL.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🤯 SQL NO se ejecuta de arriba hacia abajo: El orden lógico real + Vistas
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Descubre por qué WHERE va antes que SELECT y crea una Vista Comercial lista para conectar a Python y Power BI.
 
 💾 Guárdalo, esto cambia cómo escribes SQL.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #OrdenLogicoSQL #VistasSQL #SQLServer #BusinessIntelligence #SQL #Data

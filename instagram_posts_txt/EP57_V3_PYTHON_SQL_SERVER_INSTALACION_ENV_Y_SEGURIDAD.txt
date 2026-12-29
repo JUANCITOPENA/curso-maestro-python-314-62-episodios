@@ -1,15 +1,9 @@
-VIDEO: EP57_V3_PYTHON_SQL_SERVER_INSTALACION_ENV_Y_SEGURIDAD.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🔐 Conecta Python a SQL Server de forma SEGURA (¡Cero contraseñas en el código!)
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Usa pyodbc y archivos .env para proteger tus credenciales como exige la industria.
 
 🛡️ Comenta "SEGURO" si nunca más vas a hardcodear contraseñas.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #PythonSQL #Ciberseguridad #PyODBC #SQLServer #DotEnv #BackendDev

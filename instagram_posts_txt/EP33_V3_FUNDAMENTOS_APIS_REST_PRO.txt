@@ -1,15 +1,9 @@
-VIDEO: EP33_V3_FUNDAMENTOS_APIS_REST_PRO.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🌐 ¿Qué es una API REST y cómo conectarte desde Python en 5 líneas?
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 GET, POST, Status Codes y JSON explicados sin rodeos para que conectes tu código con el mundo real.
 
 💾 Guarda este Reel, es oro puro.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #APIRest #Python #Backend #RequestsPython #DesarrolloWeb #Programacion

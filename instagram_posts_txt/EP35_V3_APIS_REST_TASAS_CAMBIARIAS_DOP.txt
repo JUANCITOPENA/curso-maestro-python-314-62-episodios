@@ -1,15 +1,9 @@
-VIDEO: EP35_V3_APIS_REST_TASAS_CAMBIARIAS_DOP.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 💵 Automatiza las tasas de cambio (USD/EUR a DOP) en vivo con Python
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Conecta Python a una API de divisas y calcula conversiones actualizadas al instante para negocios reales.
 
 🔥 Guárdalo y compártelo con emprendedores y devs.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #TasasDeCambio #Python #APIRest #Finanzas #Automatizacion #TechRD #Programacion

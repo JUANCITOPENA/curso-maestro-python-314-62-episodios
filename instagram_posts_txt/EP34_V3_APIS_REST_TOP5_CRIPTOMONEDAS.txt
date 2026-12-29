@@ -1,15 +1,9 @@
-VIDEO: EP34_V3_APIS_REST_TOP5_CRIPTOMONEDAS.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 💰 Trae el precio de las TOP 5 Criptomonedas en vivo con Python
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Proyecto real consumiendo una API financiera en tiempo real para monitorear Bitcoin, Ethereum y más.
 
 👇 Comenta "CRIPTO" si quieres el código en el repo.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #Criptomonedas #PythonProyecto #APIs #FinanzasTech #Programacion #Data

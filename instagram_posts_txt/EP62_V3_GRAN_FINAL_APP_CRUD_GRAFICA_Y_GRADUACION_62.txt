@@ -1,15 +1,9 @@
-VIDEO: EP62_V3_GRAN_FINAL_APP_CRUD_GRAFICA_Y_GRADUACION_62.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🎓 ¡GRAN FINAL! App CRUD Gráfica con Python + SQL Server (62/62 Completados)
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 De 0 a construir una aplicación de escritorio real conectada a SQL Server con reportes y gráficos.
 
 🏆 Si llegaste hasta aquí, comenta "GRADUADO 62/62" y comparte este logro.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #CursoPython #Graduacion #PythonGUI #SQLServer #FullStackPython #PortafolioDev #Programacion

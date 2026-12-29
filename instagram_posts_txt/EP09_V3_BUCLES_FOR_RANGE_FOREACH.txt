@@ -1,15 +1,9 @@
-VIDEO: EP09_V3_BUCLES_FOR_RANGE_FOREACH.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🔁 Automatiza 1,000 tareas en 3 líneas de código con el bucle for
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Si sigues repitiendo código a mano, necesitas ver esto YA. Domina for y range() de una vez por todas.
 
 🔥 Guarda este Reel y compártelo con alguien que esté aprendiendo Python.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #BucleFor #Automatizacion #Python #Programacion #AprenderAProgramar #CodigoLimpio

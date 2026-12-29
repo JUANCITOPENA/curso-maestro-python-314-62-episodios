@@ -1,15 +1,9 @@
-VIDEO: EP59_V3_CRUD_CONSOLA_P2_ACTUALIZAR_ELIMINAR_Y_VALIDACIONES.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🛠️ CRUD Profesional en Python + SQL Server (Parte 2: Actualizar y Eliminar)
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Validaciones estrictas, actualización segura y eliminación controlada para que tu app no falle ante ningún usuario.
 
 💾 Guárdalo y sígueme para los reportes.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #PythonProject #CRUD #SQLServer #CleanCode #Programacion #Backend

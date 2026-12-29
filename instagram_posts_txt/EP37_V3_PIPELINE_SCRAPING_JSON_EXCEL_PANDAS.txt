@@ -1,15 +1,9 @@
-VIDEO: EP37_V3_PIPELINE_SCRAPING_JSON_EXCEL_PANDAS.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 ⚙️ Pipeline REAL: De Web Scraping a JSON y Excel automático con Pandas
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Esto ya es Ingeniería de Datos real: extrae, limpia y exporta un reporte listo para gerencia con un solo script.
 
 💾 Guárdalo para tu portafolio.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #DataPipeline #IngenieriaDeDatos #WebScraping #Pandas #Python #PortafolioTech

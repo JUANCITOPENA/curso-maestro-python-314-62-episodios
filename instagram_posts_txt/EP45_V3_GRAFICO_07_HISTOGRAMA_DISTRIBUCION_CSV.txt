@@ -1,15 +1,9 @@
-VIDEO: EP45_V3_GRAFICO_07_HISTOGRAMA_DISTRIBUCION_CSV.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 📊 Gráfico #7: El Histograma que revela cómo se comportan tus datos
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 No confíes solo en el promedio: mira la distribución real de tus datos con un histograma desde CSV en Python.
 
 👇 ¿Sabes diferenciar un histograma de un gráfico de barras?
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #Histograma #Estadistica #DataAnalytics #Python #DataViz #CienciaDeDatos

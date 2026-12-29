@@ -1,15 +1,9 @@
-VIDEO: EP24_V3_POO_CLASES_OBJETOS_ENCAPSULAMIENTO.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🏗️ Si no sabes POO, no podrás trabajar en proyectos reales (Clases y Objetos)
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Aprende Programación Orientada a Objetos en Python sin dolor de cabeza: clases, __init__, self y objetos reales.
 
 👇 Comenta "POO" si quieres dominar este bloque.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #POO #OOP #Python #ProgramacionOrientadaAObjetos #DesarrolloSoftware #Coding

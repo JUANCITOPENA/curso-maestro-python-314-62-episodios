@@ -1,15 +1,9 @@
-VIDEO: EP58_V3_CRUD_CONSOLA_P1_ARQUITECTURA_CREAR_Y_LISTAR.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 💻 Construye un sistema CRUD real en Python + SQL Server (Parte 1)
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Arquitectura limpia en consola: crea registros con consultas parametrizadas (cero SQL Injection) y lístalos en vivo.
 
 🔥 Guarda este proyecto para tu GitHub.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #CRUD #Python #SQLServer #ProyectoReal #DesarrolloSoftware #GitHub

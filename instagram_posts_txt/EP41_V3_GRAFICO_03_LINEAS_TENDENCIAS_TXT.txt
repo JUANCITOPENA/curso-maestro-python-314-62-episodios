@@ -1,15 +1,9 @@
-VIDEO: EP41_V3_GRAFICO_03_LINEAS_TENDENCIAS_TXT.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 📉 Gráfico #3: Detecta tendencias ocultas con Gráficos de Líneas en Python
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Ideal para ventas, tráfico y series de tiempo. Aquí leemos datos desde TXT y revelamos la historia detrás de los números.
 
 💾 Guárdalo en tu colección.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #SeriesDeTiempo #Tendencias #DataViz #Python #AnalisisDeDatos #Tech

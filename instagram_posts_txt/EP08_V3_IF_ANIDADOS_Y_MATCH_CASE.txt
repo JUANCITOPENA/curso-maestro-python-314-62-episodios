@@ -1,15 +1,9 @@
-VIDEO: EP08_V3_IF_ANIDADOS_Y_MATCH_CASE.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 😱 ¡Deja de hacer 10 if anidados! Usa match-case en Python moderno
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Tu código se ve sucio cuando anidas demasiados if. Descubre match-case y programa como un Senior.
 
 👇 ¿Team if-elif o Team match-case? Te leo.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #CleanCode #PythonModerno #MatchCase #Programacion #SeniorDev #TipsPython

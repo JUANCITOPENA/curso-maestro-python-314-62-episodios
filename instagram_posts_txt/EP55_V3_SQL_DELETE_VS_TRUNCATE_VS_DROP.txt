@@ -1,15 +1,9 @@
-VIDEO: EP55_V3_SQL_DELETE_VS_TRUNCATE_VS_DROP.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 💀 DELETE vs TRUNCATE vs DROP: ¡Un error aquí borra toda la empresa!
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 La diferencia exacta entre borrar filas, vaciar la tabla y destruir el objeto completo en SQL Server.
 
 🔥 Comenta cuál de los 3 te da más respeto usar.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #SQLServer #DeleteVsTruncate #BasesDeDatos #SQL #SeguridadDeDatos #Tech

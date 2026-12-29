@@ -1,15 +1,9 @@
-VIDEO: EP25_V3_POO_2_ENCAPSULAMIENTO_Y_PROPERTY.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🔒 ¡Protege tus datos! Deja de usar getters/setters estilo Java en Python
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 En Python profesional se usa @property para encapsular y validar atributos con elegancia.
 
 🔥 Guarda este Reel y mejora tu código hoy mismo.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #Encapsulamiento #Pythonic #PropertyPython #POO #CleanCode #Programadores

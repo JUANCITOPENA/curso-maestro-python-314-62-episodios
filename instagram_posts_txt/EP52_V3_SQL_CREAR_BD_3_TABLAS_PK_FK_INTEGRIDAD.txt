@@ -1,15 +1,9 @@
-VIDEO: EP52_V3_SQL_CREAR_BD_3_TABLAS_PK_FK_INTEGRIDAD.mp4
-======================================================================
-
-TITULO (CLICKBAIT):
 🏗️ Diseña una Base de Datos profesional en SQL Server (PK, FK e Integridad)
 
-DESCRIPCION CORTA + ENGAGEMENT (INSTAGRAM):
 Creamos 3 tablas relacionales reales con llaves primarias, foráneas e integridad referencial desde cero.
 
 👇 Comenta "SQL" si estás haciendo el proyecto completo.
 
-Repositorio del curso: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
+🔗 Código gratis en GitHub: https://github.com/JUANCITOPENA/curso-maestro-python-314-62-episodios
 
-HASHTAGS:
 #SQLServer #ModeladoDeDatos #PrimaryKey #ForeignKey #BasesDeDatos #Backend
